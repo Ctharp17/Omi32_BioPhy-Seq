@@ -1,6 +1,6 @@
 # Omi32_BioPhy-Seq
 
-Analysis and figure-generation code for Tharp et al. 2026, "Biophysical trade-offs in antibody evolution are resolved by conformation-mediated epistasis".
+Analysis and figure-generation code for Tharp et al. 2026, "Biophysical constraints on antibody evolution are resolved by conformational rearrangements".
 
 The paper measures affinity (Wuhan-Hu-1, BA.1 and BA.4 spike RBD), antibody expression and polyreactivity for all 2^13 = 8,192 variants of a 13-mutation combinatorial library of the antibody Omi-32 (BioPhy-Seq), infers the epistatic interactions between the mutations, simulates evolutionary pathways on the resulting landscapes, asks whether the same mutations and pairs recur in public repertoires, and relates the epistasis to the structure and dynamics of the HCDR2 loop. All analysis is in Python (notebooks and scripts).
 
