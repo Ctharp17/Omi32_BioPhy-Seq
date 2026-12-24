@@ -1,0 +1,22 @@
+# not versioned: large / regenerable / machine-specific
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# raw reads and bulk inputs are fetched by envs/fetch_data.sh, never committed
+**/fastq/
+**/*.fastq.gz
+**/*.mrc
+**/*.map
+**/*.map.gz
+**/emdb_maps/
+**/oas_downloads/
+# regenerable recurrence parquet intermediates
+recurrence/**/*.parquet
+# scratch figures written by the recurrence pipeline scripts (cfg.FIGURES); recreated by ensure_dirs()
+recurrence/pipeline/figures/
+# scratch run trees from the consolidation
+_p3_run/
+_p3_base/
+_p4_run/
+.p2_tmp/

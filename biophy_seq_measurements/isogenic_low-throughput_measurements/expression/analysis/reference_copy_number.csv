@@ -1,0 +1,2 @@
+reference_antibody,reference_geno,stain,copy_definition,runs,n_runs,igg_copies,log10_igg_copies,log10_sd_across_runs,igg_copies_min,igg_copies_max,created
+5173,1010001000100,miltenyi-mono,ABC/2,r1;r2,2,1620898.792870779,6.2097558988275825,0.02002812433737808,1568894.9904775352,1674626.3533738877,2026-11-24

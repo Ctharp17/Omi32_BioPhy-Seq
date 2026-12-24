@@ -1,0 +1,49 @@
+table	chain	scope	metric	item	imgt_pos	dest_aa	region	region_class	value	rank_set_n	pctile_overall	pctile_overall_ci_low	pctile_overall_ci_high	pctile_within_class	pctile_within_class_ci_low	pctile_within_class_ci_high	pctile_within_region	pctile_within_region_ci_low	pctile_within_region_ci_high	item_in_rank_set	rank
+omi32	LC	broad	positional_glmm_marginal	LC28	29		CDR1	CDR	1.646986918092747	69.0	72.05882352941177	69.11764705882352	79.41176470588235	35.714285714285715	28.57142857142857	50.0	27.27272727272727	27.27272727272727	36.36363636363637	True	
+omi32	LC	broad	positional_glmm_marginal	LC32	38		CDR1	CDR	1.6860573678739001	69.0	73.52941176470588	72.05882352941177	77.9779411764706	42.857142857142854	35.714285714285715	50.0	36.36363636363637	27.27272727272727	36.36363636363637	True	
+omi32	LC	broad	positional_clone_pooled	LC28	29		CDR1	CDR	1.564263247207402	69.0	72.05882352941177			28.57142857142857			27.27272727272727			True	
+omi32	LC	broad	positional_clone_pooled	LC32	38		CDR1	CDR	1.6344566185515605	69.0	76.47058823529412			42.857142857142854			36.36363636363637			True	
+omi32	LC	broad	specific_glmm_marginal	V28I	29	I	CDR1	CDR	3.8924461765123874	793.0	90.9090909090909	88.24981826801518	92.4630191005088	87.62886597938144	84.57350844483439	89.69072164948454	88.0794701986755	84.76821192052981	90.06622516556291	True	
+omi32	LC	broad	specific_glmm_marginal	Y32F	38	F	CDR1	CDR	1.4001757936850332	793.0	62.247474747474755	55.99696586599242	70.23318777892915	50.51546391752577	45.64489018377409	59.80670103092784	49.668874172185426	43.70860927152318	57.75977054379256	True	
+omi32	LC	broad	specific_normalized_glmm_marginal	V28I	29	I	CDR1	CDR	2.363374070402417	793.0	86.11111111111111	82.15920366162021	87.47110604640821	94.3298969072165	89.66144666069027	94.84536082474226	97.35099337748345	92.04038802350527	97.35099337748345	True	
+omi32	LC	broad	specific_normalized_glmm_marginal	Y32F	38	F	CDR1	CDR	0.8304437443019151	793.0	48.358585858585855	42.905365283683864	55.55018099208202	56.18556701030928	49.4498384253819	67.0360824742268	59.60264900662252	52.104185396064324	71.53366048882748	True	
+top10	LC	broad	positional_glmm_marginal	IMGT 33	33		CDR1	CDR	7.0559692194302155												1.0
+top10	LC	broad	positional_glmm_marginal	IMGT 28	28		CDR1	CDR	3.2289678796282746												2.0
+top10	LC	broad	positional_glmm_marginal	IMGT 66	66		FR3	FR	2.4351314867893117												3.0
+top10	LC	broad	positional_glmm_marginal	IMGT 31	31		CDR1	CDR	2.2981542351093975												4.0
+top10	LC	broad	positional_glmm_marginal	IMGT 30	30		CDR1	CDR	2.2981434687124467												5.0
+top10	LC	broad	positional_glmm_marginal	IMGT 27	27		CDR1	CDR	2.2449087002287396												6.0
+top10	LC	broad	positional_glmm_marginal	IMGT 25	25		FR1	FR	2.192388995985488												7.0
+top10	LC	broad	positional_glmm_marginal	IMGT 24	24		FR1	FR	2.1088491753276113												8.0
+top10	LC	broad	positional_glmm_marginal	IMGT 36	36		CDR1	CDR	2.0301712991750893												9.0
+top10	LC	broad	positional_glmm_marginal	IMGT 69	69		FR3	FR	1.9753504043026138												10.0
+top10	LC	broad	positional_clone_pooled	IMGT 33	33		CDR1	CDR	7.033040607690941												1.0
+top10	LC	broad	positional_clone_pooled	IMGT 28	28		CDR1	CDR	3.189932335584827												2.0
+top10	LC	broad	positional_clone_pooled	IMGT 66	66		FR3	FR	2.487497974393223												3.0
+top10	LC	broad	positional_clone_pooled	IMGT 31	31		CDR1	CDR	2.20271670988211												4.0
+top10	LC	broad	positional_clone_pooled	IMGT 30	30		CDR1	CDR	2.2014680792660024												5.0
+top10	LC	broad	positional_clone_pooled	IMGT 27	27		CDR1	CDR	2.199950957861565												6.0
+top10	LC	broad	positional_clone_pooled	IMGT 68	68		FR3	FR	2.008969879141744												7.0
+top10	LC	broad	positional_clone_pooled	IMGT 36	36		CDR1	CDR	1.9973918688612333												8.0
+top10	LC	broad	positional_clone_pooled	IMGT 65	65		CDR2	CDR	1.9817757960380424												9.0
+top10	LC	broad	positional_clone_pooled	IMGT 69	69		FR3	FR	1.957527176079905												10.0
+top10	LC	broad	specific_glmm_marginal	IMGT 56>L	56	L	CDR2	CDR	27.129797577216124												1.0
+top10	LC	broad	specific_glmm_marginal	IMGT 33>T	33	T	CDR1	CDR	15.398855281994482												2.0
+top10	LC	broad	specific_glmm_marginal	IMGT 66>E	66	E	FR3	FR	14.009057640068294												3.0
+top10	LC	broad	specific_glmm_marginal	IMGT 33>A	33	A	CDR1	CDR	12.386225545329005												4.0
+top10	LC	broad	specific_glmm_marginal	IMGT 42>Y	42	Y	FR2	FR	10.946821987489718												5.0
+top10	LC	broad	specific_glmm_marginal	IMGT 97>E	97	E	FR3	FR	10.541783135129936												6.0
+top10	LC	broad	specific_glmm_marginal	IMGT 25>G	25	G	FR1	FR	10.001959763185862												7.0
+top10	LC	broad	specific_glmm_marginal	IMGT 100>A	100	A	FR3	FR	9.767486132029369												8.0
+top10	LC	broad	specific_glmm_marginal	IMGT 47>N	47	N	FR2	FR	9.345393300318689												9.0
+top10	LC	broad	specific_glmm_marginal	IMGT 50>P	50	P	FR2	FR	8.847894256711054												10.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 50>P	50	P	FR2	FR	34.42007694431046												1.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 42>Y	42	Y	FR2	FR	29.747384096808513												2.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 43>V	43	V	FR2	FR	24.520857602530043												3.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 47>N	47	N	FR2	FR	20.652904961470867												4.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 100>A	100	A	FR3	FR	20.19624670870911												5.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 47>H	47	H	FR2	FR	19.35674774232969												6.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 47>Q	47	Q	FR2	FR	17.24937857488994												7.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 56>L	56	L	CDR2	CDR	16.817622039102112												8.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 87>Y	87	Y	FR3	FR	16.055848473620298												9.0
+top10	LC	broad	specific_normalized_glmm_marginal	IMGT 100>W	100	W	FR3	FR	15.263996460398754												10.0

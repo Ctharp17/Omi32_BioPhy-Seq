@@ -1,0 +1,299 @@
+chain	allele	source	skipped_core_labels	decreasing	tail_jumps_not_flagged	last_label	defect_in
+HC	IGHV1/OR15-2*01	wu_ref_csv	39			94	both
+HC	IGHV1/OR15-2*02	wu_ref_csv	39			94	both
+HC	IGHV1/OR15-2*03	wu_ref_csv	39			94	both
+HC	IGHV1/OR15-4*01	wu_ref_csv	39			94	both
+HC	IGHV3-38*01	wu_ref_csv	52			94	both
+HC	IGHV3-38*02	wu_ref_csv	52			94	both
+HC	IGHV3-38*03	wu_ref_csv	52			94	both
+HC	IGHV3-38-3*01	wu_ref_csv	52			94	both
+HC	IGHV3-41*02	wu_ref_csv	48			94	both
+HC	IGHV3-52*01	wu_ref_csv	10			94	both
+HC	IGHV3-52*02	wu_ref_csv	10			94	both
+HC	IGHV3-52*03	wu_ref_csv	10			94	both
+HC	IGHV3-62*01	wu_ref_csv	45			94	both
+HC	IGHV3-62*03	wu_ref_csv	45			94	both
+HC	IGHV3-72*01	wu_ref_csv	15,35,66		94->101	102	wu_ref_csv
+HC	IGHV3-73*01	wu_ref_csv	15,35,66		94->101	102	wu_ref_csv
+HC	IGHV3-73*02	wu_ref_csv	15,35,66		94->101	102	wu_ref_csv
+HC	IGHV3/OR15-7*01	wu_ref_csv	15,35,66		94->101	102	wu_ref_csv
+HC	IGHV3/OR15-7*02	wu_ref_csv	15,35,66		94->101	102	wu_ref_csv
+HC	IGHV3/OR15-7*03	wu_ref_csv	15,35,66		94->101	102	wu_ref_csv
+HC	IGHV3/OR15-7*05	wu_ref_csv	15,35,66		94->101	102	wu_ref_csv
+HC	IGHV3/OR16-14*01	wu_ref_csv	46			94	both
+HC	IGHV3/OR16-15*01	wu_ref_csv	38			94	both
+HC	IGHV3/OR16-15*02	wu_ref_csv	38			94	both
+HC	IGHV3/OR16-16*01	wu_ref_csv	38			94	both
+HC	IGHV3/OR16-18*01	wu_ref_csv	38			94	both
+HC	IGHV4-31*05	wu_ref_csv	85			90	both
+HC	IGHV4-34*13	wu_ref_csv	33,34,35			94	both
+HC	IGHV4-39*04	wu_ref_csv	31,32,33,34,35			86	both
+HC	IGHV4-4*06	wu_ref_csv	35			94	both
+HC	IGHV4-59*09	wu_ref_csv	34,35			94	both
+HC	IGHV4-61*04	wu_ref_csv	85			90	both
+HC	IGHV6-1*03	wu_ref_csv	65			94	both
+HC	IGHV7-34-1*01	wu_ref_csv	39,40			94	both
+HC	IGHV7-34-1*02	wu_ref_csv	39,40			94	both
+HC	IGHV8-51-1*01	wu_ref_csv	15			90	both
+HC	IGHV8-51-1*03	wu_ref_csv	15			90	both
+HC	IGHV1/OR15-2*01	anarci_rerun	39			94	both
+HC	IGHV1/OR15-2*02	anarci_rerun	39			94	both
+HC	IGHV1/OR15-2*03	anarci_rerun	39			94	both
+HC	IGHV1/OR15-4*01	anarci_rerun	39			94	both
+HC	IGHV3-38*01	anarci_rerun	52			94	both
+HC	IGHV3-38*02	anarci_rerun	52			94	both
+HC	IGHV3-38*03	anarci_rerun	52			94	both
+HC	IGHV3-38-3*01	anarci_rerun	52			94	both
+HC	IGHV3-41*02	anarci_rerun	48			94	both
+HC	IGHV3-52*01	anarci_rerun	10			94	both
+HC	IGHV3-52*02	anarci_rerun	10			94	both
+HC	IGHV3-52*03	anarci_rerun	10			94	both
+HC	IGHV3-62*01	anarci_rerun	45			94	both
+HC	IGHV3-62*03	anarci_rerun	45			94	both
+HC	IGHV3/OR16-14*01	anarci_rerun	46			94	both
+HC	IGHV3/OR16-15*01	anarci_rerun	38			94	both
+HC	IGHV3/OR16-15*02	anarci_rerun	38			94	both
+HC	IGHV3/OR16-16*01	anarci_rerun	38			94	both
+HC	IGHV3/OR16-18*01	anarci_rerun	38			94	both
+HC	IGHV4-31*05	anarci_rerun	85			90	both
+HC	IGHV4-34*13	anarci_rerun	33,34,35			94	both
+HC	IGHV4-39*04	anarci_rerun	30,31,32,33,34,35			86	both
+HC	IGHV4-4*06	anarci_rerun	35			94	both
+HC	IGHV4-59*09	anarci_rerun	34,35			94	both
+HC	IGHV4-61*04	anarci_rerun	85			90	both
+HC	IGHV6-1*03	anarci_rerun	65			94	both
+HC	IGHV7-34-1*01	anarci_rerun	39,40			94	both
+HC	IGHV7-34-1*02	anarci_rerun	39,40			94	both
+HC	IGHV8-51-1*01	anarci_rerun	16			89	both
+HC	IGHV8-51-1*03	anarci_rerun	16			89	both
+LC	IGKV1-13*01	wu_ref_csv	28		90->96	97	both
+LC	IGKV1/OR2-11*01	wu_ref_csv	21,52,60,67			86	wu_ref_csv
+LC	IGKV1/OR2-3*01	wu_ref_csv	21,52,60,67			86	wu_ref_csv
+LC	IGKV1/OR2-9*01	wu_ref_csv	21,52,60,67			86	wu_ref_csv
+LC	IGKV1/OR22-5*01	wu_ref_csv	72		90->96	97	both
+LC	IGKV1/OR22-5*02	wu_ref_csv	72		90->96	97	both
+LC	IGKV2-18*01	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2-29*01	wu_ref_csv	21,52,60,67			86	wu_ref_csv
+LC	IGKV2-29*02	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2-29*03	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2-30*02	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2-4*01	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2-40*01	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2-40*02	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2/OR2-7D*01	wu_ref_csv	37			86	both
+LC	IGKV2/OR22-4*01	wu_ref_csv	21,52,60,67,81		90->96	97	both
+LC	IGKV2D-18*01	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2D-29*01	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2D-29*02	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGKV2D-40*01	wu_ref_csv	21,52,60,67		90->96	97	wu_ref_csv
+LC	IGLV1-36*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-40*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-40*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-40*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-41*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-41*02	wu_ref_csv	10,82		90->96	97	both
+LC	IGLV1-44*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-44*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-44*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-47*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-47*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-47*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-50*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-51*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV1-51*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV10-54*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV10-54*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV10-54*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV10-54*04	wu_ref_csv	10		90->96	97	both
+LC	IGLV11-55*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV11-55*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-11*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-11*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-11*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-14*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-14*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-14*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-14*04	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-14*05	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-18*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-18*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-18*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-18*04	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-23*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-23*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-23*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-33*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-33*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-33*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-34*01	wu_ref_csv	10,17,37		90->96	97	both
+LC	IGLV2-34*02	wu_ref_csv	10,17,37		90->96	97	both
+LC	IGLV2-5*01	wu_ref_csv	10			86	both
+LC	IGLV2-5*02	wu_ref_csv	10			86	both
+LC	IGLV2-8*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-8*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV2-8*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-1*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-10*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-10*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-10*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-12*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-12*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-13*01	wu_ref_csv	10		90->97	97	both
+LC	IGLV3-13*02	wu_ref_csv	10		90->97	97	both
+LC	IGLV3-16*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-19*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-19*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-21*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-21*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-21*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-21*04	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-22*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-22*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-25*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-25*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-25*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-27*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-31*01	wu_ref_csv	10,18,52		90->96	97	both
+LC	IGLV3-31*02	wu_ref_csv	10,18,52		90->96	97	both
+LC	IGLV3-32*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-9*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV3-9*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV4-3*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV4-60*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV4-60*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV4-60*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV4-69*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV4-69*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-37*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-39*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-39*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-45*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-45*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-45*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-45*04	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-48*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV5-48*02	wu_ref_csv	10,80		90->96	97	both
+LC	IGLV5-52*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV6-57*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV6-57*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV6-57*03	wu_ref_csv	10		90->96	97	both
+LC	IGLV6-57*04	wu_ref_csv	10		90->96	97	both
+LC	IGLV7-43*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV7-46*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV7-46*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV7-46*04	wu_ref_csv	10		90->96	97	both
+LC	IGLV8-61*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV8-61*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV8-61*03	wu_ref_csv	10			83	both
+LC	IGLV8/OR8-1*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV9-49*01	wu_ref_csv	10		90->96	97	both
+LC	IGLV9-49*02	wu_ref_csv	10		90->96	97	both
+LC	IGLV9-49*03	wu_ref_csv	10		90->96	97	both
+LC	IGKV1-13*01	anarci_rerun	28		90->96	97	both
+LC	IGKV1/OR22-5*01	anarci_rerun	72		90->96	97	both
+LC	IGKV1/OR22-5*02	anarci_rerun	72		90->96	97	both
+LC	IGKV2/OR2-7D*01	anarci_rerun	37			86	both
+LC	IGKV2/OR22-4*01	anarci_rerun	80			90	both
+LC	IGLV1-36*01	anarci_rerun	10		90->96	97	both
+LC	IGLV1-40*01	anarci_rerun	10		90->96	97	both
+LC	IGLV1-40*02	anarci_rerun	10		90->96	97	both
+LC	IGLV1-40*03	anarci_rerun	10		90->96	97	both
+LC	IGLV1-41*01	anarci_rerun	10		90->96	97	both
+LC	IGLV1-41*02	anarci_rerun	10,82		90->96	97	both
+LC	IGLV1-44*01	anarci_rerun	10		90->96	97	both
+LC	IGLV1-44*02	anarci_rerun	10		90->96	97	both
+LC	IGLV1-44*03	anarci_rerun	10		90->96	97	both
+LC	IGLV1-47*01	anarci_rerun	10		90->96	97	both
+LC	IGLV1-47*02	anarci_rerun	10		90->96	97	both
+LC	IGLV1-47*03	anarci_rerun	10		90->96	97	both
+LC	IGLV1-50*01	anarci_rerun	10		90->96	97	both
+LC	IGLV1-51*01	anarci_rerun	10		90->96	97	both
+LC	IGLV1-51*02	anarci_rerun	10		90->96	97	both
+LC	IGLV10-54*01	anarci_rerun	10		90->96	97	both
+LC	IGLV10-54*02	anarci_rerun	10		90->96	97	both
+LC	IGLV10-54*03	anarci_rerun	10		90->96	97	both
+LC	IGLV10-54*04	anarci_rerun	10		90->96	97	both
+LC	IGLV11-55*01	anarci_rerun	10		90->96	97	both
+LC	IGLV11-55*02	anarci_rerun	10		90->96	97	both
+LC	IGLV2-11*01	anarci_rerun	10		90->96	97	both
+LC	IGLV2-11*02	anarci_rerun	10		90->96	97	both
+LC	IGLV2-11*03	anarci_rerun	10		90->96	97	both
+LC	IGLV2-14*01	anarci_rerun	10		90->96	97	both
+LC	IGLV2-14*02	anarci_rerun	10		90->96	97	both
+LC	IGLV2-14*03	anarci_rerun	10		90->96	97	both
+LC	IGLV2-14*04	anarci_rerun	10		90->96	97	both
+LC	IGLV2-14*05	anarci_rerun	10		90->96	97	both
+LC	IGLV2-18*01	anarci_rerun	10		90->96	97	both
+LC	IGLV2-18*02	anarci_rerun	10		90->96	97	both
+LC	IGLV2-18*03	anarci_rerun	10		90->96	97	both
+LC	IGLV2-18*04	anarci_rerun	10		90->96	97	both
+LC	IGLV2-23*01	anarci_rerun	10		90->96	97	both
+LC	IGLV2-23*02	anarci_rerun	10		90->96	97	both
+LC	IGLV2-23*03	anarci_rerun	10		90->96	97	both
+LC	IGLV2-33*01	anarci_rerun	10		90->96	97	both
+LC	IGLV2-33*02	anarci_rerun	10		90->96	97	both
+LC	IGLV2-33*03	anarci_rerun	10		90->96	97	both
+LC	IGLV2-34*01	anarci_rerun	10,17,37		90->96	97	both
+LC	IGLV2-34*02	anarci_rerun	10,17,37		90->96	97	both
+LC	IGLV2-5*01	anarci_rerun	10			86	both
+LC	IGLV2-5*02	anarci_rerun	10			86	both
+LC	IGLV2-8*01	anarci_rerun	10		90->96	97	both
+LC	IGLV2-8*02	anarci_rerun	10		90->96	97	both
+LC	IGLV2-8*03	anarci_rerun	10		90->96	97	both
+LC	IGLV3-1*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-10*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-10*02	anarci_rerun	10		90->96	97	both
+LC	IGLV3-10*03	anarci_rerun	10		90->96	97	both
+LC	IGLV3-12*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-12*02	anarci_rerun	10		90->96	97	both
+LC	IGLV3-13*01	anarci_rerun	10			86	both
+LC	IGLV3-13*02	anarci_rerun	10			86	both
+LC	IGLV3-16*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-19*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-19*02	anarci_rerun	10		90->96	97	both
+LC	IGLV3-21*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-21*02	anarci_rerun	10		90->96	97	both
+LC	IGLV3-21*03	anarci_rerun	10		90->96	97	both
+LC	IGLV3-21*04	anarci_rerun	10		90->96	97	both
+LC	IGLV3-22*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-22*03	anarci_rerun	10			90	both
+LC	IGLV3-25*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-25*02	anarci_rerun	10		90->96	97	both
+LC	IGLV3-25*03	anarci_rerun	10		90->96	97	both
+LC	IGLV3-27*01	anarci_rerun	10		90->97	97	both
+LC	IGLV3-31*01	anarci_rerun	10,18,52,53		90->96	97	both
+LC	IGLV3-31*02	anarci_rerun	10,18,52,53		90->96	97	both
+LC	IGLV3-32*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-9*01	anarci_rerun	10		90->96	97	both
+LC	IGLV3-9*02	anarci_rerun	10		90->96	97	both
+LC	IGLV4-3*01	anarci_rerun	10		90->97	97	both
+LC	IGLV4-60*01	anarci_rerun	10		90->96	97	both
+LC	IGLV4-60*02	anarci_rerun	10		90->96	97	both
+LC	IGLV4-60*03	anarci_rerun	10		90->96	97	both
+LC	IGLV4-69*01	anarci_rerun	10		90->96	97	both
+LC	IGLV4-69*02	anarci_rerun	10		90->96	97	both
+LC	IGLV5-37*01	anarci_rerun	10		90->96	97	both
+LC	IGLV5-39*01	anarci_rerun	10		90->96	97	both
+LC	IGLV5-39*02	anarci_rerun	10		90->96	97	both
+LC	IGLV5-45*01	anarci_rerun	10		90->96	97	both
+LC	IGLV5-45*02	anarci_rerun	10		90->96	97	both
+LC	IGLV5-45*03	anarci_rerun	10		90->96	97	both
+LC	IGLV5-45*04	anarci_rerun	10		90->96	97	both
+LC	IGLV5-48*01	anarci_rerun	10		90->96	97	both
+LC	IGLV5-48*02	anarci_rerun	10,80		90->96	97	both
+LC	IGLV5-52*01	anarci_rerun	10		90->96	97	both
+LC	IGLV6-57*01	anarci_rerun	10		90->96	97	both
+LC	IGLV6-57*02	anarci_rerun	10		90->96	97	both
+LC	IGLV6-57*03	anarci_rerun	10		90->96	97	both
+LC	IGLV6-57*04	anarci_rerun	10		90->96	97	both
+LC	IGLV7-43*01	anarci_rerun	10		90->96	97	both
+LC	IGLV7-46*01	anarci_rerun	10		90->97	97	both
+LC	IGLV7-46*02	anarci_rerun	10		90->97	97	both
+LC	IGLV7-46*04	anarci_rerun	10		90->97	97	both
+LC	IGLV8-61*01	anarci_rerun	10		90->96	97	both
+LC	IGLV8-61*02	anarci_rerun	10		90->96	97	both
+LC	IGLV8-61*03	anarci_rerun	10			83	both
+LC	IGLV8/OR8-1*02	anarci_rerun	10		90->96	97	both
+LC	IGLV9-49*01	anarci_rerun	10			90	both
+LC	IGLV9-49*02	anarci_rerun	10			90	both
+LC	IGLV9-49*03	anarci_rerun	10			90	both

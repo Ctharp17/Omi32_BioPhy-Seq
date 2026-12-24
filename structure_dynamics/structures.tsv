@@ -1,0 +1,7 @@
+canonical_name	geno	pdb_id	emdb_id	aliases	notes	sequence_files
+germline	0000000000000	11OU	EMD-75893	GERMLINE;gl;germline_unbound;Omi32_germline	unbound Fab	../recurrence/sequences/Omi32_germline_HC.rtf;../recurrence/sequences/Omi32_germline_LC.rtf
+omi32	1111111111111	11OR	EMD-75892	OMI32;Omi-32;omi;Omi32_unbound;Omi32_somatic	unbound Fab	../recurrence/sequences/Omi32_somatic_HC.rtf;../recurrence/sequences/Omi32_somatic_LC.rtf
+I51Y	0010000000000	40PU	EMD-90360	I51Y_unbound	unbound Fab; maps and models in structure_dynamics/qfactor/I51Y/; maps downloadable once released	
+I51Y-S56G-Y59F	0011100000000	40PW	EMD-90362	triple;triple_unbound;I51Y/S56G/Y59F	unbound Fab; maps downloadable once released	
+germline_BA4_complex	0000000000000	11OO	EMD-75889	germline_BA4	germline Fab bound to BA.4 RBD; accessions agree with _pdbx_database_related in the shipped mmCIFs	../recurrence/sequences/Omi32_germline_HC.rtf;../recurrence/sequences/Omi32_germline_LC.rtf
+omi32_BA4_complex	1111111111111	11OL	EMD-75887	Omi32_BA4	Omi-32 Fab bound to BA.4 RBD; accessions agree with _pdbx_database_related in the shipped mmCIFs	../recurrence/sequences/Omi32_somatic_HC.rtf;../recurrence/sequences/Omi32_somatic_LC.rtf

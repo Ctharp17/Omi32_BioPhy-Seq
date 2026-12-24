@@ -1,0 +1,16 @@
+reference,statement,n_measured,n_point,n_FDR5,pct_FDR5,n_FDR1,pct_FDR1
+measured germline,"better BA.1 affinity, worse expression",7036,4110,270,0.038374076179647526,182,0.02586696986924389
+measured germline,"better BA.1 affinity, worse specificity (higher PSR)",7002,2620,0,0.0,0,0.0
+measured germline,"better specificity (lower PSR), worse expression",8096,2852,0,0.0,0,0.0
+measured germline,worse expression than germline,8149,4947,409,0.0501902073874095,281,0.034482758620689655
+measured germline,worse specificity than germline (higher PSR),8126,3365,0,0.0,0,0.0
+model germline (2nd order),"better BA.1 affinity, worse expression",7036,2080,258,0.036668561682774305,193,0.027430358158044343
+model germline (2nd order),"better BA.1 affinity, worse specificity (higher PSR)",7002,1298,0,0.0,0,0.0
+model germline (2nd order),"better specificity (lower PSR), worse expression",8096,2005,2,0.00024703557312252963,0,0.0
+model germline (2nd order),worse expression than germline,8149,2532,371,0.04552705853478955,293,0.03595533194256964
+model germline (2nd order),worse specificity than germline (higher PSR),8126,1733,1,0.00012306177701206005,1,0.00012306177701206005
+model germline (3rd order),"better BA.1 affinity, worse expression",7036,1614,200,0.028425241614553724,152,0.02160318362706083
+model germline (3rd order),"better BA.1 affinity, worse specificity (higher PSR)",7002,1623,0,0.0,0,0.0
+model germline (3rd order),"better specificity (lower PSR), worse expression",8096,1467,0,0.0,0,0.0
+model germline (3rd order),worse expression than germline,8149,1978,292,0.03583261749907964,224,0.027488035341759726
+model germline (3rd order),worse specificity than germline (higher PSR),8126,2156,1,0.00012306177701206005,1,0.00012306177701206005

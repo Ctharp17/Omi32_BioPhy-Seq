@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ForteBioExtendedExperiment Version="1">
+  <DataSegment>
+    <Segment>
+      <Path>.</Path>
+    </Segment>
+  </DataSegment>
+  <WorkspaceId>8016c122-2387-4c3a-9461-eacec4339bbb</WorkspaceId>
+  <WritingSW>OctetAnalysisStudio.exe 13.0.3.52</WritingSW>
+  <WorkspaceSettings Version="1">
+    <AnalysisType>Kinetic</AnalysisType>
+  </WorkspaceSettings>
+  <CommonSettings>
+    <ExperimentSettings>
+      <ExperimentPath>C:\Users\Labuser\Desktop\Phillips\Angela\20260902\Experiment_6</ExperimentPath>
+      <RunID>5D00F101-987F-416F-BDF6-F3750E1FF80F</RunID>
+      <NumSamplePlates>1</NumSamplePlates>
+      <CustomTraceColors />
+      <KineticReportPoints />
+      <FullTraceReportPoints />
+      <AssayInfo />
+    </ExperimentSettings>
+  </CommonSettings>
+  <KineticSettings>
+    <Version>1</Version>
+    <GroupViewOptions>
+      <DataSource>AllData</DataSource>
+      <ShowCurveFits>true</ShowCurveFits>
+      <GroupByCols>
+        <int>11</int>
+        <int>-1</int>
+        <int>-1</int>
+      </GroupByCols>
+      <Legends>
+        <int>4</int>
+        <int>-1</int>
+      </Legends>
+      <GraphsPerRow>3</GraphsPerRow>
+      <AutoSizeOn>true</AutoSizeOn>
+      <AutoSizeWidthRatio>1.5</AutoSizeWidthRatio>
+      <FixedSizeWidth>400</FixedSizeWidth>
+      <FixedSizeHeight>300</FixedSizeHeight>
+      <ShowTitle>true</ShowTitle>
+      <IncludeColName>true</IncludeColName>
+      <IncludeLegendByInfo>false</IncludeLegendByInfo>
+      <IncludeGroupNumber>false</IncludeGroupNumber>
+      <XAxisScaleVisible>true</XAxisScaleVisible>
+      <XAxisLabelVisible>true</XAxisLabelVisible>
+      <YAxisScaleVisible>true</YAxisScaleVisible>
+      <YAxisLabelVisible>true</YAxisLabelVisible>
+      <ShowGridLines>true</ShowGridLines>
+      <ShowStepDividers>true</ShowStepDividers>
+      <ShowZebraStripes>false</ShowZebraStripes>
+      <ShowLegend>false</ShowLegend>
+      <ShowDistinctColors>false</ShowDistinctColors>
+      <IncludedTracesOnly>false</IncludedTracesOnly>
+      <AdditionalGraphs>None</AdditionalGraphs>
+    </GroupViewOptions>
+    <KineticParameters>
+      <FitViewMode>Stacked</FitViewMode>
+    </KineticParameters>
+    <KineticFitParams AssayIndex="0">
+      <Version>2</Version>
+      <FitType>Global</FitType>
+      <ReportPoints>
+        <ReportPointCollection />
+      </ReportPoints>
+      <StepsToAnalyze>Both</StepsToAnalyze>
+      <BindingModel>FastOne2One</BindingModel>
+      <FitDataIncrement>1</FitDataIncrement>
+      <DissocToPreAssocBaseline>false</DissocToPreAssocBaseline>
+      <PartialFit>false</PartialFit>
+      <FitGroupBy>Cycle</FitGroupBy>
+      <FitGroupByList>Cycle</FitGroupByList>
+      <RmaxUnlink>Sensor</RmaxUnlink>
+      <AssocStartTime>0</AssocStartTime>
+      <AssocEndTime>7200.00078125</AssocEndTime>
+      <DissocStartTime>0</DissocStartTime>
+      <DissocEndTime>600.00078125</DissocEndTime>
+      <AssocStartPt>0</AssocStartPt>
+      <AssocEndPt>36000</AssocEndPt>
+      <DissocStartPt>0</DissocStartPt>
+      <DissocEndPt>3000</DissocEndPt>
+      <ExportOptions>
+        <ReportOption>StackedView GroupView IndividualView ResultTable KineticGroupResultTable SteadyState KineticGroupViewSteadyState XYView KineticAnalysisSettings ExperimentSummary PreprocessParameters RawAndAlignedData SensorTrayImage SamplePlateImage SensorTrayTable SamplePlateTable</ReportOption>
+        <ExportPath>C:\Users\Labuser\Desktop\Phillips\Angela\20260902\Experiment_6\Results\ExcelReport_2026_09_03 07_58_12_goodfits_Req.xlsx</ExportPath>
+        <CustomColumns>
+          <string>Index,Color,Sensor Location,Sensor Type,Sensor Lot No,Sensor Info,Replicate Group,Baseline Loc.,Assoc. (Sample) Loc.,Sample ID,Sample Info,Dissoc. Loc.,Loading Loc.,Loading Sample ID,Loading Conc. (ug/ml),Loading Response,Cycle,Conc. (nM),Response,KD (M),KD Error,ka (1/Ms),ka Error,kdis (1/s),kdis Error,Rmax,Rmax Error,kobs (1/s),kobs Error,Req,Req/Rmax(%),RSS,Full R^2,File location,</string>
+        </CustomColumns>
+      </ExportOptions>
+      <DeltaT>0.20000000298023224</DeltaT>
+      <ExcludedEpisode>
+        <int>1</int>
+        <int>2</int>
+        <int>8</int>
+        <int>9</int>
+      </ExcludedEpisode>
+      <SSResponse>false</SSResponse>
+      <SSResponseFrom>7190</SSResponseFrom>
+      <SSResponseTo>7195</SSResponseTo>
+      <CustomCycleColors />
+      <FitGraphOptions>
+        <GraphTitle Title="" Show="false" Fontsize="10" FontFamily="Arial" FontStyle="" ShowGridline="true" ShowZebraStripe="false" ShowLegend="false" />
+        <XAxis Label="Time (s)" ShowLabel="true" ShowTicMarks="true" ShowZero="false" ShowLogscale="false" />
+        <YAxis Label="nm" ShowLabel="true" ShowTicMarks="true" ShowZero="false" ShowLogscale="false" />
+        <Legend Show="false">
+          <FirstLegend Index="-1" Name="None" />
+          <SecondLegend Index="-1" Name="None" />
+        </Legend>
+        <ShowSteps>true</ShowSteps>
+      </FitGraphOptions>
+      <GroupGraphOptions>
+        <GraphTitle Title="" Show="false" Fontsize="10" FontFamily="Arial" FontStyle="" ShowGridline="true" ShowZebraStripe="false" ShowLegend="false" />
+        <XAxis Label="Time (s)" ShowLabel="true" ShowTicMarks="true" ShowZero="false" ShowLogscale="false" />
+        <YAxis Label="nm" ShowLabel="true" ShowTicMarks="true" ShowZero="false" ShowLogscale="false" />
+        <Legend Show="false">
+          <FirstLegend Index="-1" Name="None" />
+          <SecondLegend Index="-1" Name="None" />
+        </Legend>
+        <ShowSteps>true</ShowSteps>
+      </GroupGraphOptions>
+      <IndividualGraphOptions>
+        <GraphTitle Title="" Show="false" Fontsize="10" FontFamily="Arial" FontStyle="" ShowGridline="true" ShowZebraStripe="false" ShowLegend="false" />
+        <XAxis Label="Time (s)" ShowLabel="true" ShowTicMarks="true" ShowZero="false" ShowLogscale="false" />
+        <YAxis Label="nm" ShowLabel="true" ShowTicMarks="true" ShowZero="false" ShowLogscale="false" />
+        <Legend Show="false">
+          <FirstLegend Index="-1" Name="None" />
+          <SecondLegend Index="-1" Name="None" />
+        </Legend>
+        <ShowSteps>true</ShowSteps>
+      </IndividualGraphOptions>
+      <SavedColOrders>
+        <string />
+      </SavedColOrders>
+      <SuspendCalc>false</SuspendCalc>
+    </KineticFitParams>
+  </KineticSettings>
+  <PreprocessSettings>
+    <Version>1</Version>
+    <CorrectionSettings>
+      <SampleReference>
+        <Plate Index="0" Size="96">
+          <RefWells>A3, B3</RefWells>
+          <RefLoadWells />
+          <RefDetectionWells />
+          <RefGroup>
+            <RefWells>A3</RefWells>
+            <RelatedWells>A4, A5, A6, A7</RelatedWells>
+          </RefGroup>
+          <RefGroup>
+            <RefWells>B3</RefWells>
+            <RelatedWells>B4, B5, B6, B7</RelatedWells>
+          </RefGroup>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="2">
+            <ID />
+            <Description />
+            <Molar>0</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="3">
+            <ID />
+            <Description />
+            <Molar>1.5600000000000002E-09</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="4">
+            <ID />
+            <Description />
+            <Molar>3.13E-09</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="5">
+            <ID />
+            <Description />
+            <Molar>6.2500000000000005E-09</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="6">
+            <ID />
+            <Description />
+            <Molar>1.2500000000000001E-08</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="14">
+            <ID />
+            <Description />
+            <Molar>0</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="15">
+            <ID />
+            <Description />
+            <Molar>2.5000000000000002E-08</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="16">
+            <ID />
+            <Description />
+            <Molar>5.0000000000000004E-08</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="17">
+            <ID />
+            <Description />
+            <Molar>1.0000000000000001E-07</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <EditedSampleInfo MolarUnit="nM" ConcentrationUnit="µg/ml" WellNumber="18">
+            <ID />
+            <Description />
+            <Molar>2.0000000000000002E-07</Molar>
+            <Concentration>-1</Concentration>
+            <DillutionFactor>NaN</DillutionFactor>
+            <WellType>Sample</WellType>
+            <ReplicateGroup />
+          </EditedSampleInfo>
+          <ExcludeWells />
+        </Plate>
+        <GroupRefByPlate>false</GroupRefByPlate>
+      </SampleReference>
+      <ExportOptions>
+        <ReportOption>StackedView GroupView IndividualView ResultTable KineticGroupResultTable SteadyState KineticGroupViewSteadyState XYView KineticAnalysisSettings ExperimentSummary PreprocessParameters RawAndAlignedData SensorTrayImage SamplePlateImage SensorTrayTable SamplePlateTable</ReportOption>
+      </ExportOptions>
+      <RootSensorByLocation>false</RootSensorByLocation>
+      <SensorReference>
+        <Plate Index="0" Size="96">
+          <RefWells />
+          <RefLoadWells />
+          <RefDetectionWells />
+          <ExcludeWells />
+        </Plate>
+        <GroupRefByPlate>false</GroupRefByPlate>
+      </SensorReference>
+      <AlignmentSettings>
+        <AlignYCorrection>AverageBaseline</AlignYCorrection>
+        <AlignYStart>55.0000030517578</AlignYStart>
+        <AlignYEnd>60.0000030517578</AlignYEnd>
+        <InterstepCorrection>Dissociation</InterstepCorrection>
+        <InterstepCorrectionTime>0</InterstepCorrectionTime>
+        <SavitzkyGolayFilter>true</SavitzkyGolayFilter>
+      </AlignmentSettings>
+      <QuantSettings>
+        <AnalysisStepv2>-1</AnalysisStepv2>
+        <SampleStep>-1</SampleStep>
+        <LoadingStep>-1</LoadingStep>
+        <FlipData>false</FlipData>
+        <IgnoreError>false</IgnoreError>
+        <AlignXStart>0</AlignXStart>
+        <AlignX>false</AlignX>
+      </QuantSettings>
+      <ReportPoints>
+        <ReportPointCollection />
+      </ReportPoints>
+    </CorrectionSettings>
+  </PreprocessSettings>
+</ForteBioExtendedExperiment>

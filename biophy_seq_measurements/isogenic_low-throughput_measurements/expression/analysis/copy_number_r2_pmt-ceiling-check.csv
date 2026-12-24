@@ -1,0 +1,16 @@
+voltage,lot,metric,n_events,n_at_ceiling,frac_at_ceiling,max_linear
+lp-volt,1,area,2049,0,0.0,458.18
+lp-volt,2,area,2054,0,0.0,1386.94
+lp-volt,3,area,2140,0,0.0,548.08
+lp-volt,4,area,2021,0,0.0,2662.28
+lp-volt,blank,area,2041,0,0.0,1437.78
+med-volt,1,area,2022,0,0.0,9836.92
+med-volt,2,area,2026,0,0.0,11854.4
+med-volt,3,area,2031,0,0.0,12184.9
+med-volt,4,area,2051,0,0.0,38554.7
+med-volt,blank,area,2053,0,0.0,11139.5
+high-volt,1,area,2073,0,0.0,52098.6
+high-volt,2,area,2032,0,0.0,64372.7
+high-volt,3,area,2052,0,0.0,105958.0
+high-volt,4,area,2053,0,0.0,90512.6
+high-volt,blank,area,2047,0,0.0,61920.0

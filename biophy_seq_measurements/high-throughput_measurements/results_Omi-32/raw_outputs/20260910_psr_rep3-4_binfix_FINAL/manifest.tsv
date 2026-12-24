@@ -1,0 +1,2 @@
+run_label	config_path	results_dir	fit_hill	p0_logEC50	corrections_applied	kd_tsv_paths	wall_seconds	snakemake_exit_code
+psr_3p_p0-3_binfix2	metadata/sweep/config_psr_3p_p0-3_binfix2.yaml	results_Omi-32/psr_3p_p0-3_binfix2	false	-3	rep_j_conc5_bin2x4	results_Omi-32/psr_3p_p0-3_binfix2/Kds/Kds_Omi32j.tsv,results_Omi-32/psr_3p_p0-3_binfix2/Kds/Kds_Omi32k.tsv,results_Omi-32/psr_3p_p0-3_binfix2/Kds/Kds_Omi32l.tsv	12	0

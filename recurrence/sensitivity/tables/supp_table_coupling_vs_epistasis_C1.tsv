@@ -1,0 +1,121 @@
+calldef	coupling_metric	scope	weighting	phenotype	i51y_pairs_excluded	n_pairs	r_spearman	naive_p_spearman	perm_p_position_aware
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	wuhan	False	11	0.30000000000000004	0.37008312228206786	0.37936206379362064
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	expression	False	11	-0.22727272727272727	0.501535667604937	0.5070492950704929
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	psr_halflog	False	11	0.03636363636363637	0.9154683168905347	0.9267073292670733
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	ba1	False	11	0.6363636363636364	0.03528698122006226	0.0438956104389561
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	ba4	False	11	-0.14545454545454548	0.6695786456420787	0.6637336266373363
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	wuhan	True	7	-0.10714285714285716	0.8191508555699912	0.8362163783621638
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	expression	True	7	0.28571428571428575	0.5345092286010406	0.5030496950304969
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	psr_halflog	True	7	-0.21428571428571433	0.6445115810207203	0.670932906709329
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	ba1	True	7	0.4642857142857144	0.2939341076002517	0.30826917308269175
+C1	L_bg offset-Ising J (primary) [C1]	broad	clone_pooled	ba4	True	7	-0.28571428571428575	0.5345092286010406	0.5044495550444955
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	wuhan	False	11	-0.10909090909090911	0.7495085962341482	0.76992300769923
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	expression	False	11	0.15454545454545454	0.65003396549758	0.6582341765823417
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	psr_halflog	False	11	0.3545454545454546	0.2846927409558867	0.3003699630036996
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	ba1	False	11	-0.05454545454545456	0.8734465775233149	0.8826117388261174
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	ba4	False	11	-0.3272727272727273	0.32589494101284167	0.2893710628937106
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	wuhan	True	7	0.21428571428571433	0.6445115810207203	0.674032596740326
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	expression	True	7	0.10714285714285716	0.8191508555699912	0.8263173682631737
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	psr_halflog	True	7	-0.07142857142857144	0.8790481931481541	0.9254074592540746
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	ba1	True	7	0.28571428571428575	0.5345092286010406	0.5689431056894311
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	clone_pooled	ba4	True	7	-0.5	0.2531699951003227	0.21157884211578842
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	wuhan	False	11	0.30000000000000004	0.37008312228206786	0.36966303369663034
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	expression	False	11	-0.22727272727272727	0.501535667604937	0.49955004499550043
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	psr_halflog	False	11	0.03636363636363637	0.9154683168905347	0.9262073792620737
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	ba1	False	11	0.6363636363636364	0.03528698122006226	0.0438956104389561
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	ba4	False	11	-0.14545454545454548	0.6695786456420787	0.6747325267473253
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	wuhan	True	7	-0.10714285714285716	0.8191508555699912	0.837016298370163
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	expression	True	7	0.28571428571428575	0.5345092286010406	0.5076492350764924
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	psr_halflog	True	7	-0.21428571428571433	0.6445115810207203	0.6837316268373163
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	ba1	True	7	0.4642857142857144	0.2939341076002517	0.29957004299570045
+C1	L_bg offset-Ising J (primary) [C1]	broad	donor_balanced	ba4	True	7	-0.28571428571428575	0.5345092286010406	0.5090490950904909
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	wuhan	False	11	-0.10909090909090911	0.7495085962341482	0.7606239376062394
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	expression	False	11	0.15454545454545454	0.65003396549758	0.6688331166883311
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	psr_halflog	False	11	0.3545454545454546	0.2846927409558867	0.31496850314968505
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	ba1	False	11	-0.05454545454545456	0.8734465775233149	0.8911108889111089
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	ba4	False	11	-0.3272727272727273	0.32589494101284167	0.2786721327867213
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	wuhan	True	7	0.21428571428571433	0.6445115810207203	0.6755324467553244
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	expression	True	7	0.10714285714285716	0.8191508555699912	0.8225177482251775
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	psr_halflog	True	7	-0.07142857142857144	0.8790481931481541	0.9214078592140786
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	ba1	True	7	0.28571428571428575	0.5345092286010406	0.5755424457554245
+C1	L_bg-stratified MH log OR [C1, D1 strata]	broad	donor_balanced	ba4	True	7	-0.5	0.2531699951003227	0.20907909209079092
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	wuhan	False	11	0.4909090909090909	0.12520440713849534	0.14088591140885912
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	expression	False	11	-0.5181818181818182	0.10249153979096379	0.1126887311268873
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	psr_halflog	False	11	0.10000000000000002	0.7698749998921366	0.7867213278672133
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	ba1	False	11	0.7363636363636363	0.009759535959916903	0.015798420157984203
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	ba4	False	11	-0.11818181818181818	0.72928477951978	0.7249275072492751
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	wuhan	True	7	0.28571428571428575	0.5345092286010406	0.5973402659734026
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	expression	True	7	-0.4642857142857144	0.2939341076002517	0.22967703229677033
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	psr_halflog	True	7	0.5357142857142858	0.21521745567801273	0.2755724427557244
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	ba1	True	7	0.7142857142857144	0.0713435614675376	0.0826917308269173
+C1	L_bg offset-Ising J (primary) [C1]	family	clone_pooled	ba4	True	7	-0.03571428571428572	0.9394082054712856	0.9534046595340466
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	wuhan	False	11	0.20000000000000004	0.5554454421055854	0.5782421757824218
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	expression	False	11	0.05454545454545456	0.8734465775233149	0.8848115188481152
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	psr_halflog	False	11	0.11818181818181818	0.72928477951978	0.7405259474052595
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	ba1	False	11	0.21818181818181823	0.519248247554982	0.5334466553344666
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	ba4	False	11	-0.24545454545454545	0.4669223669820163	0.43655634436556345
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	wuhan	True	7	0.39285714285714296	0.38331687042697266	0.41585841415858416
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	expression	True	7	0.03571428571428572	0.9394082054712856	0.9661033896610339
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	psr_halflog	True	7	-0.28571428571428575	0.5345092286010406	0.5782421757824218
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	ba1	True	7	0.5714285714285715	0.1802019889115274	0.20237976202379762
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	clone_pooled	ba4	True	7	-0.39285714285714296	0.38331687042697266	0.34406559344065596
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	wuhan	False	11	0.4909090909090909	0.12520440713849534	0.13738626137386262
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	expression	False	11	-0.5181818181818182	0.10249153979096379	0.11538846115388461
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	psr_halflog	False	11	0.10000000000000002	0.7698749998921366	0.7771222877712228
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	ba1	False	11	0.7363636363636363	0.009759535959916903	0.013998600139986002
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	ba4	False	11	-0.11818181818181818	0.72928477951978	0.7225277472252775
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	wuhan	True	7	0.28571428571428575	0.5345092286010406	0.5972402759724028
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	expression	True	7	-0.4642857142857144	0.2939341076002517	0.22947705229477053
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	psr_halflog	True	7	0.5357142857142858	0.21521745567801273	0.27747225277472254
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	ba1	True	7	0.7142857142857144	0.0713435614675376	0.08099190080991901
+C1	L_bg offset-Ising J (primary) [C1]	family	donor_balanced	ba4	True	7	-0.03571428571428572	0.9394082054712856	0.9515048495150485
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	wuhan	False	11	0.20000000000000004	0.5554454421055854	0.5665433456654334
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	expression	False	11	0.05454545454545456	0.8734465775233149	0.882011798820118
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	psr_halflog	False	11	0.11818181818181818	0.72928477951978	0.7475252474752525
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	ba1	False	11	0.21818181818181823	0.519248247554982	0.5353464653534646
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	ba4	False	11	-0.24545454545454545	0.4669223669820163	0.44015598440155984
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	wuhan	True	7	0.39285714285714296	0.38331687042697266	0.41785821417858215
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	expression	True	7	0.03571428571428572	0.9394082054712856	0.9661033896610339
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	psr_halflog	True	7	-0.28571428571428575	0.5345092286010406	0.5705429457054294
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	ba1	True	7	0.5714285714285715	0.1802019889115274	0.20257974202579743
+C1	L_bg-stratified MH log OR [C1, D1 strata]	family	donor_balanced	ba4	True	7	-0.39285714285714296	0.38331687042697266	0.35306469353064696
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	wuhan	False	11	-0.045454545454545456	0.8944269969053026	0.9019098090190981
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	expression	False	11	-0.07272727272727274	0.831716405381337	0.8348165183481652
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	psr_halflog	False	11	0.43636363636363645	0.17966487658001123	0.1755824417558244
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	ba1	False	11	0.3272727272727273	0.32589494101284167	0.31086891310868914
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	ba4	False	11	0.48181818181818187	0.1334338382568288	0.1573842615738426
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	wuhan	True	7	0.10714285714285716	0.8191508555699912	0.8043195680431957
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	expression	True	7	-0.7500000000000002	0.05218140045705776	0.12388761123887611
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	psr_halflog	True	7	0.4642857142857144	0.2939341076002517	0.2273772622737726
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	ba1	True	7	0.7500000000000002	0.05218140045705776	0.0761923807619238
+C1	L_bg offset-Ising J (primary) [C1]	germline	clone_pooled	ba4	True	7	0.39285714285714296	0.38331687042697266	0.5053494650534947
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	wuhan	False	11	-0.07272727272727274	0.831716405381337	0.8315168483151685
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	expression	False	11	0.22727272727272727	0.501535667604937	0.5021497850214979
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	psr_halflog	False	11	0.16363636363636366	0.6306852146425357	0.6301369863013698
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	ba1	False	11	-0.018181818181818184	0.9576852410216187	0.963003699630037
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	ba4	False	11	0.21818181818181823	0.519248247554982	0.5428457154284572
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	wuhan	True	7	0.42857142857142866	0.337368311085824	0.28847115288471153
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	expression	True	7	-0.5714285714285715	0.1802019889115274	0.27747225277472254
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	psr_halflog	True	7	0.1785714285714286	0.7016579425162729	0.6775322467753224
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	ba1	True	7	0.6071428571428572	0.1482311614811614	0.17248275172482752
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	clone_pooled	ba4	True	7	0.10714285714285716	0.8191508555699912	0.8755124487551245
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	wuhan	False	11	-0.045454545454545456	0.8944269969053026	0.9075092490750925
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	expression	False	11	-0.07272727272727274	0.831716405381337	0.8311168883111689
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	psr_halflog	False	11	0.43636363636363645	0.17966487658001123	0.1678832116788321
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	ba1	False	11	0.3272727272727273	0.32589494101284167	0.31386861313868614
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	ba4	False	11	0.48181818181818187	0.1334338382568288	0.16058394160583941
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	wuhan	True	7	0.10714285714285716	0.8191508555699912	0.815018498150185
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	expression	True	7	-0.7500000000000002	0.05218140045705776	0.11578842115788421
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	psr_halflog	True	7	0.4642857142857144	0.2939341076002517	0.2233776622337766
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	ba1	True	7	0.7500000000000002	0.05218140045705776	0.06679332066793321
+C1	L_bg offset-Ising J (primary) [C1]	germline	donor_balanced	ba4	True	7	0.39285714285714296	0.38331687042697266	0.5085491450854914
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	wuhan	False	11	-0.07272727272727274	0.831716405381337	0.837016298370163
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	expression	False	11	0.22727272727272727	0.501535667604937	0.5055494450554945
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	psr_halflog	False	11	0.16363636363636366	0.6306852146425357	0.6283371662833717
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	ba1	False	11	-0.018181818181818184	0.9576852410216187	0.9674032596740326
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	ba4	False	11	0.21818181818181823	0.519248247554982	0.5386461353864613
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	wuhan	True	7	0.42857142857142866	0.337368311085824	0.2896710328967103
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	expression	True	7	-0.5714285714285715	0.1802019889115274	0.28157184281571845
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	psr_halflog	True	7	0.1785714285714286	0.7016579425162729	0.6664333566643336
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	ba1	True	7	0.6071428571428572	0.1482311614811614	0.16968303169683033
+C1	L_bg-stratified MH log OR [C1, D1 strata]	germline	donor_balanced	ba4	True	7	0.10714285714285716	0.8191508555699912	0.8727127287271272

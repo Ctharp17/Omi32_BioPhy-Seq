@@ -1,0 +1,8 @@
+chain	kabat_pos	region	substitution	germline_codon	somatic_codon	codon_base_mutated	nt_change	germline_5mer	motif_of_mutated_base	codon_strongest_motif	hotspot_bases_in_codon	hotspot_can_produce_this_substitution	observed_donor_frac_at_position	class_mean_donor_frac
+HC	51	CDR-H2	I51Y	ATA	TAT	1	A->T	TTATA	polEta_WA	polEta_WA	base1:polEta_WA;base2:polEta_WA;base3:polEta_WA	True	0.1111111111111111	0.1332
+HC	51	CDR-H2	I51Y	ATA	TAT	2	T->A	TATAT	polEta_WA	polEta_WA	base1:polEta_WA;base2:polEta_WA;base3:polEta_WA	True	0.1111111111111111	0.1332
+HC	51	CDR-H2	I51Y	ATA	TAT	3	A->T	ATATG	polEta_WA	polEta_WA	base1:polEta_WA;base2:polEta_WA;base3:polEta_WA	True	0.1111111111111111	0.1332
+HC	55	CDR-H2	S55G	AGT	GGT	1	A->G	GAAGT	polEta_WA	AID_strong	base1:polEta_WA;base2:AID_strong;base3:polEta_WA	True	0.375	0.184
+HC	58	CDR-H2	Y58F	TAC	TTC	2	A->T	ATACT	polEta_WA	AID_strong	base1:polEta_WA;base2:polEta_WA;base3:AID_strong (SILENT-ONLY)	True	0.3611111111111111	0.184
+LC	28	CDR-L1	V28I	GTT	ATT	1	G->A	GTGTT	AID_weak	polEta_WA	base2:polEta_WA;base3:polEta_WA (SILENT-ONLY)	False	0.34375	0.1034
+LC	32	CDR-L1	Y32F	TAC	TTC	2	A->T	CTACT	polEta_WA	AID_strong	base1:polEta_WA;base2:polEta_WA;base3:AID_strong (SILENT-ONLY)	True	0.28125	0.1476

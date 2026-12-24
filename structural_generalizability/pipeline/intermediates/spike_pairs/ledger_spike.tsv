@@ -1,0 +1,15 @@
+item	outcome	detail
+8DXS_F	no_bound_structure	no entry shares CDR-H3 (P2B4)
+8F2V_F	no_bound_structure	no entry shares CDR-H3
+7N3F_H	no_bound_structure	CDR-H3 shared with 7N3E/7R8M but VH identity <0.95 vs 7R8M (related, distinct antibody)
+9NQ3_A	excluded_non_sarbecovirus	only bound entry 9NQZ is OC43 (see NOTES)
+6W7Y_A	flag	7KZA/7KZB dropped: VL identity 0.69 (different light chain); 8FAH kept as sensitivity row (EM 4.22); 7LOP accepted with VH 1:E>Q,2:V>M and VL 3:V>Q,4:M>L (N-terminal, outside window/H3)
+7JXE_H	merge_check	not the same antibody as 6WS6_E (CDR-H3 differs); both bound in 7R6W: Fab A/B = 6WS6_E, Fab H/L = 7JXE_H (each 1.0/1.0, mutually exclusive, no ties)
+9Z1G_K	flag	8SDF and 8YUB both pass the rule (1.0/1.0); kept as two flagged pairs; SAbDab labels 8YUB antigen S2prime but its epitope is in the RBD (spike 355-518)
+9ECX_C	epitope_NTD	9MI3 epitope = spike 144-152, 246-249 (NTD supersite); no RBD contact -> kept in unbound->bound table, excluded from RBD session
+7WS1_K	partner_screen_ok	partner_at_paratope=0 (min partner 5.68 A): valid unbound side
+9Z1G_K	partner_screen_ok	partner_at_paratope=0: valid unbound side
+6NB8_H	flag_gt3.5A	only bound partners EM 4.2/4.5 A
+7K8P_H	flag_gt3.5A	7K8V EM 3.8
+7K8Q_H	flag_gt3.5A	7K8X EM 3.9 (7K8Y 4.4)
+7SOB	rule_artifact	6WS6_E vs 7SOB fails only from unmodeled termini (VH Q1, VL E1-I2, 123-127); not used

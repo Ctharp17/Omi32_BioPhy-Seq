@@ -1,0 +1,8 @@
+{
+ "germline_unbound": "../structure_dynamics/af3/11OU.cif",
+ "I51Y_unbound": "pdb_germline_scan/structures/Fab100_real_space_refined_215-GS.pdb",
+ "triple_unbound": "pdb_germline_scan/structures/Fab111_real_space_refined_218_GS.pdb",
+ "Omi32_unbound": "../structure_dynamics/af3/11OR.cif",
+ "germline_BA4": "../structure_dynamics/af3/11OO.cif",
+ "Omi32_BA4": "../structure_dynamics/af3/11OL.cif"
+}

@@ -1,0 +1,11 @@
+name,geno,predicted_phenotype,concat_muts,fragment_1,fragment_2,fragment_3,fragment_4,fragment_5,fragment_6,fragment_7,fragment_8
+1131,0010001101011,3.8840889593638943,WT_WT_I51Y_WT_WT_WT_E1A_V3R_WT_V29I_WT_S94T_E107D,f1-fa+ra,f2-fa+rb,f3-fa+ra,f4-fa+ra,f5-fe+ra,f6-fb+rb,f7-fb+ra,f8-fa+ra
+5171,1010000110011,3.8976380830564414,Q1E_WT_I51Y_WT_WT_WT_WT_V3R_L4M_WT_WT_S94T_E107D,f1-fb+ra,f2-fa+rb,f3-fa+ra,f4-fa+ra,f5-fg+ra,f6-fa+rb,f7-fb+ra,f8-fa+ra
+1170,0010010010010,3.939078268576259,WT_WT_I51Y_WT_WT_A88V_WT_WT_L4M_WT_WT_S94T_WT,f1-fa+ra,f2-fa+rb,f3-fa+rb,f4-fa+ra,f5-fd+ra,f6-fa+rb,f7-fa+ra,f8-fa+ra
+1278,0010011111110,3.9576602841768778,WT_WT_I51Y_WT_WT_A88V_E1A_V3R_L4M_V29I_Y33F_S94T_WT,f1-fa+ra,f2-fa+rb,f3-fa+rb,f4-fa+ra,f5-fh+ra,f6-fd+rb,f7-fa+ra,f8-fa+ra
+5546,1010110101010,4.035402449719897,Q1E_WT_I51Y_WT_Y59F_A88V_WT_V3R_WT_V29I_WT_S94T_WT,f1-fb+ra,f2-fa+rf,f3-fa+rb,f4-fa+ra,f5-fc+ra,f6-fb+rb,f7-fa+ra,f8-fa+ra
+1165,0010010001101,4.077885804637751,WT_WT_I51Y_WT_WT_A88V_WT_WT_WT_V29I_Y33F_WT_E107D,f1-fa+ra,f2-fa+rb,f3-fa+rb,f4-fa+ra,f5-fa+ra,f6-fd+ra,f7-fb+ra,f8-fa+ra
+5178,1010000111010,3.816843864,Q1E_WT_I51Y_WT_WT_WT_WT_V3R_L4M_V29I_WT_S94T_WT,f1-fb+ra,f2-fa+rb,f3-fa+ra,f4-fa+ra,f5-fg+ra,f6-fb+rb,f7-fa+ra,f8-fa+ra
+6483,1100101010011,4.421972789260705,Q1E_S31N_WT_WT_Y59F_WT_E1A_WT_L4M_WT_WT_S94T_E107D,f1-fb+rb,f2-fa+rd,f3-fa+ra,f4-fa+ra,f5-ff+ra,f6-fa+rb,f7-fb+ra,f8-fa+ra
+1024,0010000000000,4.0239083080847315,WT_WT_I51Y_WT_WT_WT_WT_WT_WT_WT_WT_WT_WT,f1-fa+ra,f2-fa+rb,f3-fa+ra,f4-fa+ra,f5-fa+ra,f6-fa+ra,f7-fa+ra,f8-fa+ra
+1792,0011100000000,4.274049406008011,WT_WT_I51Y_S56G_Y59F_WT_WT_WT_WT_WT_WT_WT_WT,f1-fa+ra,f2-fa+rh,f3-fa+ra,f4-fa+ra,f5-fa+ra,f6-fa+ra,f7-fa+ra,f8-fa+ra

@@ -1,0 +1,20 @@
+panel_or_table	inputs	calldef_now	producer	C1_restriction_possible_without_rewalk
+1a_position_enrichment	estimates.tsv; estimates_empirical_positional.tsv; all_site_positional/percentiles	C1 via CALLDEF (OAS) except empirical expectation (C0 only) and silent/R-S (C0 only)	23e1/23e2 -> 31_focal_evidence; 23m2; 23t	yes for silent/R-S (item 8); empirical needs rate tables with clone_id = RE-WALK (6c, approved)
+1b_specific_enrichment	estimates.tsv; estimates_same_start; i51y_units; i51y_empirical_baseline_v2; multistep_specific; rare_events	C1 (I51Y partial)	31_focal_evidence; 23m3; 31_i51y_evidence	same-start yes (item 7); I51Y exact needs RE-WALK (6c, approved)
+1c_residue_usage_OAS	residue_usage_v2[_donor]	C1	31_residue_usage_evidence (23p)	done
+1c_residue_usage (all-data)	residue_usage_v2[_donor]	C0 (not patched)	23p	n/a (superseded by OAS notebook)
+1d/1e/1f	all_site_positional/specific/percentiles	C1	31_allsite_evidence/31_allsite_boot (23t)	done
+2e_positional_coupling	coupling_ising.tsv; coupling_mh_pairs.tsv	C0	23g3	superseded by spec30 (F6); Ising C1 = item 5 (import, no re-walk)
+2f_coupling_landscape_hist	landscape_mh_*	C0	23g3	superseded (F6)
+2f_cdr_fr_mirror_hist	landscape_mh_*, landscape_mh_omi32_pairs	C0	23g3	F6: CALLDEF via spec30 landscape tables (yes)
+2f_distance	landscape_mh_distance, landscape_mh_omi32_pairs	C0	23g3	F6: yes from spec30 landscape (codon_distance column)
+2g_silent_control	silent_control_v2.tsv	C0	23k	C1 germline/family done (spec30/silent_control30_C1.tsv); broad needs RE-WALK (6b, approved)
+2h_specific_coupling	coupling_ising, coupling_mh_pairs	C0	23g3	superseded (F6)
+S_estimator_comparison	estimates.tsv	C0	23e1/23e2	yes: spec31/estimates_calldef_C1_full.tsv (item 1)
+S_depth_rarefaction	depth_tertiles.tsv; rarefaction_summary.tsv	C0	23f	yes: C1 table restriction by import (item 2)
+supp_table_lc_broad_lambda_sensitivity	-	C0	23q/23s	yes (item 4)
+supp_table_coupling_vs_epistasis	-	C0	23h3	yes (item 6)
+supp_table_i51y_tiers	-	C0 (C1 tiers not computed)	1b notebook	tiers need per-sequence rare-event table = RE-WALK (6c covers codon rows)
+supp_table_region_scheme_percentiles	-	C0	23v	n/a (region scheme sensitivity); C1 percentiles in spec31
+supp_table_rs_absolute / rs_flagged_positions	-	C0	23t	item 8 (silent/R-S on C1, no re-walk)
+spec30 notebooks	spec30/*	C1	30_*	done

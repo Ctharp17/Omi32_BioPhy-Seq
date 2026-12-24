@@ -1,0 +1,17 @@
+ab	role	unbound_entry	unbound_H	unbound_L	unbound_state	unbound_res	bound_entry	bound_H	bound_L	bound_res	antigen_chain	antigen_type	same_entry
+1DEE->1DEE	validation	1DEE	B	A	unbound	2.7	1DEE	F	E	2.7	H	PROTEIN	True
+6RLM->6RLO	validation	6RLM	O	P	unbound	2.5	6RLO	E	F	2.2	AB|K	ION|PROTEIN	False
+9MJI->9MIF	validation	9MJI	H	L	unbound	2.4	9MIF	H	L	1.93	C	PROTEIN	False
+3MUG->4DQO	validation	3MUG	L	K	unbound	2.49	4DQO	H	L	2.438	A|B|C	SUGAR|PROTEIN	False
+6RCS->8RZ0	validation	6RCS	A	B	unbound	2.1	8RZ0	B1	B2	1.63	A	PROTEIN	False
+9NQ3->9NQZ	validation	9NQ3	A	B	unbound	2.5	9NQZ	H	L	2.6	A|B	PROTEIN	False
+8DY4->5HI3	validation	8DY4	A1	A2	unbound	2.4	5HI3	C	D	2.15	A|B	PROTEIN	False
+4NUG->6DCQ	validation	4NUG	H	L	unbound	1.8617	6DCQ	M	N	3.1	D|E|F|f|g	PROTEIN|SUGAR	False
+6MFJ->6MFP	validation	6MFJ	A	B	unbound	2.62	6MFP	H	L	3.0	G	PROTEIN	False
+6E65->6E63	validation	6E65	H	L	unbound	1.5	6E63	B	C	2.6	A|E	PROTEIN|HAPTEN	False
+8R3W->9KEP	validation	8R3W	A1	R2	unbound	2.38	9KEP	D	A	2.89	B	PROTEIN	False
+6O41->6O42	validation	6O41	B	A	unbound	2.465	6O42	H	L	2.6	E|G	HAPTEN|PEPTIDE	False
+6MEF->6UYD	validation	6MEF	H	L	unbound	2.9	6UYD	H	L	1.897	E|I|J	PROTEIN|SUGAR	False
+9ECX->9MI3	validation	9ECX	C	D	unbound	2.67	9MI3	E	F	3.23	C	PROTEIN	False
+11OU->11OO	validation	11OU	H	L	unbound	3.2	11OO	H	L	3.4	A	PROTEIN	False
+11OR->11OL	validation	11OR	H	L	unbound	3.2	11OL	H	L	3.2	A	PROTEIN	False

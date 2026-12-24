@@ -1,0 +1,5 @@
+dataset	chain	scope	substitution	n_eligible_clones	n_clones_with_target	frequency	cp_ci_low	cp_ci_high	n_donors_with_target	e_multistep_O	e_multistep_E	e_multistep_ratio_APPROX	note	e_multistep_O_v1	e_multistep_E_v1	e_multistep_ratio_APPROX_v1
+wu	LC	broad	V28I	2	0	0.0	0.0	0.841886116991581	0	0.0	0.0		e_multistep is approximate; never merged into the single-step ratio	0.0	0.0	
+wu	LC	broad	Y32F	593	1	0.0016863406408094	4.2693537145108e-05	0.009359551268767	1	1.0	0.0068181298455751	146.66778466370508	e_multistep is approximate; never merged into the single-step ratio	1.0	0.0045025443917723	222.09664425015708
+oas	LC	broad	Y32F	337465	1858	0.0055057561524898	0.0052588715762285	0.0057611894520699	14	1858.0	10.286280535060992	180.6289449006344	e_multistep is approximate; never merged into the single-step ratio	1858.0	6.771857861441989	274.3707912977902
+cao	LC	broad	Y32F	273	0	0.0	0.0	0.0134214965665839	0	0.0	0.0065273587531224	0.0	e_multistep is approximate; never merged into the single-step ratio	0.0	0.0043269624659112	0.0

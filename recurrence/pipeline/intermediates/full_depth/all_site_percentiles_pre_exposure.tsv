@@ -1,0 +1,267 @@
+table	chain	scope	metric	item	imgt_pos	dest_aa	region	region_class	value	rank_set_n	pctile_overall	pctile_overall_ci_low	pctile_overall_ci_high	pctile_within_class	pctile_within_class_ci_low	pctile_within_class_ci_high	pctile_within_region	pctile_within_region_ci_low	pctile_within_region_ci_high	item_in_rank_set	rank
+omi32	HC	germline	positional_glmm_marginal	HC31	36		CDR1	CDR	2.4549634294052	65.0	92.1875	90.625	93.75	100.0	100.0	100.0	100.0	100.0	100.0	True	
+omi32	HC	germline	positional_glmm_marginal	HC51	56		CDR2	CDR	0.4698276657299145	65.0	28.125	23.4375	29.6875	0.0	0.0	0.0	0.0	0.0	0.0	True	
+omi32	HC	germline	positional_glmm_marginal	HC55	63		CDR2	CDR	1.3362951223965878	65.0	68.75	64.0625	71.875	50.0	50.0	60.0	57.14285714285714	57.14285714285714	57.14285714285714	True	
+omi32	HC	germline	positional_glmm_marginal	HC58	66		FR3	FR	1.777908721754852	65.0	81.25	78.125	85.9375	83.01886792452831	79.24528301886792	86.79245283018868	77.77777777777779	75.0	83.33333333333334	True	
+omi32	HC	germline	positional_glmm_marginal	HC84	96		FR3	FR	1.6260638690926048	65.0	76.5625	75.0	78.125	79.24528301886792	77.35849056603774	81.13207547169812	72.22222222222221	69.44444444444444	75.0	True	
+omi32	HC	germline	positional_clone_pooled	HC31	36		CDR1	CDR	2.4859203065916877	65.0	92.1875			100.0			100.0			True	
+omi32	HC	germline	positional_clone_pooled	HC51	56		CDR2	CDR	0.45631740284498634	65.0	26.5625			0.0			0.0			True	
+omi32	HC	germline	positional_clone_pooled	HC55	63		CDR2	CDR	1.3532631802366994	65.0	67.1875			50.0			57.14285714285714			True	
+omi32	HC	germline	positional_clone_pooled	HC58	66		FR3	FR	1.773283207165034	65.0	81.25			83.01886792452831			77.77777777777779			True	
+omi32	HC	germline	positional_clone_pooled	HC84	96		FR3	FR	1.6180541477165846	65.0	76.5625			79.24528301886792			72.22222222222221			True	
+omi32	HC	germline	r_over_s_glmm_marginal	HC31	36		CDR1	CDR	2.2595141521024624	61.0	90.0	85.0	93.33333333333333	90.0	80.0	90.0	50.0	50.0	50.0	True	
+omi32	HC	germline	r_over_s_glmm_marginal	HC51	56		CDR2	CDR	0.42653722447205933	61.0	28.333333333333332	20.0	31.666666666666664	10.0	9.750000000000005	10.0	14.285714285714285	13.928571428571436	14.285714285714285	True	
+omi32	HC	germline	r_over_s_glmm_marginal	HC55	63		CDR2	CDR	0.7555245240419892	61.0	45.0	38.29166666666667	55.041666666666686	20.0	20.0	30.0	28.57142857142857	28.57142857142857	42.857142857142854	True	
+omi32	HC	germline	r_over_s_glmm_marginal	HC58	66		FR3	FR	1.278214441556884	61.0	66.66666666666666	61.66666666666667	70.0	69.38775510204081	65.3061224489796	73.46938775510205	65.71428571428571	62.857142857142854	71.42857142857143	True	
+omi32	HC	germline	r_over_s_glmm_marginal	HC84	96		FR3	FR	0.15815427969693321	61.0	8.333333333333332	3.3333333333333335	10.0	10.204081632653061	4.081632653061225	12.244897959183673	14.285714285714285	5.714285714285714	14.285714285714285	True	
+omi32	HC	germline	specific_glmm_marginal	S31N	36	N	CDR1	CDR	3.2115496361364744	394.0	91.34860050890585	90.07633587786259	92.87531806615776	94.20289855072464	92.7536231884058	95.65217391304348	89.47368421052632	84.21052631578947	89.47368421052632	True	
+omi32	HC	germline	specific_glmm_marginal	S55G	63	G	CDR2	CDR	1.7452652936226802	394.0	80.6615776081425	73.27608142493638	85.24809160305344	75.36231884057972	66.66666666666666	84.09420289855073	79.59183673469387	69.38775510204081	89.79591836734694	True	
+omi32	HC	germline	specific_glmm_marginal	Y58F	66	F	FR3	FR	2.9685514300600935	394.0	90.33078880407125	88.04071246819338	92.62722646310432	89.78328173374614	87.60835913312694	92.26780185758513	89.59276018099548	86.86651583710407	91.8552036199095	True	
+omi32	HC	germline	specific_glmm_marginal	A84V	96	V	FR3	FR	2.0368526626527075	394.0	84.47837150127226	81.92748091603053	86.00508905852418	84.82972136222911	82.34520123839009	86.37770897832817	83.2579185520362	81.44796380090497	85.06787330316742	True	
+omi32	HC	germline	specific_normalized_glmm_marginal	S31N	36	N	CDR1	CDR	1.3081863451279938	394.0	70.22900763358778	66.15776081424937	72.77989821882952	75.36231884057972	68.11594202898551	76.84782608695653	73.68421052631578	63.1578947368421	73.68421052631578	True	
+omi32	HC	germline	specific_normalized_glmm_marginal	S55G	63	G	CDR2	CDR	1.306047791667923	394.0	69.97455470737913	62.34096692111959	77.10559796437659	73.91304347826086	62.31884057971014	81.15942028985508	75.51020408163265	63.26530612244898	83.6734693877551	True	
+omi32	HC	germline	specific_normalized_glmm_marginal	Y58F	66	F	FR3	FR	1.6696871969501559	394.0	79.13486005089058	75.31170483460559	82.45547073791349	78.0185758513932	73.98606811145511	81.12229102167183	78.73303167420815	74.64932126696833	81.90045248868778	True	
+omi32	HC	germline	specific_normalized_glmm_marginal	A84V	96	V	FR3	FR	1.2526277112284254	394.0	67.17557251908397	64.8854961832061	70.73791348600508	67.18266253869969	64.39628482972137	70.28637770897832	68.32579185520362	66.50452488687782	71.49321266968326	True	
+omi32	HC	family	positional_glmm_marginal	HC31	36		CDR1	CDR	2.2100285565508906	67.0	96.96969696969697	92.42424242424242	96.96969696969697	100.0	91.66666666666666	100.0	100.0	100.0	100.0	True	
+omi32	HC	family	positional_glmm_marginal	HC51	56		CDR2	CDR	0.5270361311186412	67.0	24.242424242424242	22.727272727272727	25.757575757575758	0.0	0.0	0.0	0.0	0.0	0.0	True	
+omi32	HC	family	positional_glmm_marginal	HC55	63		CDR2	CDR	1.7873026668266976	67.0	80.3030303030303	78.78787878787878	81.81818181818183	66.66666666666666	58.333333333333336	66.66666666666666	66.66666666666666	55.55555555555556	66.66666666666666	True	
+omi32	HC	family	positional_glmm_marginal	HC58	66		FR3	FR	1.8400779837782524	67.0	81.81818181818183	80.3030303030303	84.84848484848484	84.90566037735849	83.01886792452831	86.79245283018868	83.33333333333334	80.55555555555556	86.11111111111111	True	
+omi32	HC	family	positional_glmm_marginal	HC84	96		FR3	FR	1.4554344871261773	67.0	68.18181818181817	65.15151515151516	69.6969696969697	77.35849056603774	75.47169811320755	79.24528301886792	72.22222222222221	69.44444444444444	75.0	True	
+omi32	HC	family	positional_clone_pooled	HC31	36		CDR1	CDR	2.2422941398765146	67.0	95.45454545454545			91.66666666666666			100.0			True	
+omi32	HC	family	positional_clone_pooled	HC51	56		CDR2	CDR	0.5405751137400688	67.0	25.757575757575758			0.0			0.0			True	
+omi32	HC	family	positional_clone_pooled	HC55	63		CDR2	CDR	1.8211408040019845	67.0	80.3030303030303			58.333333333333336			55.55555555555556			True	
+omi32	HC	family	positional_clone_pooled	HC58	66		FR3	FR	1.8773915805477124	67.0	83.33333333333334			86.79245283018868			86.11111111111111			True	
+omi32	HC	family	positional_clone_pooled	HC84	96		FR3	FR	1.4620751558404028	67.0	66.66666666666666			77.35849056603774			72.22222222222221			True	
+omi32	HC	family	r_over_s_glmm_marginal	HC31	36		CDR1	CDR	2.123152947673279	64.0	92.06349206349206	90.47619047619048	93.65079365079364	83.33333333333334	75.0	91.66666666666666	100.0	100.0	100.0	True	
+omi32	HC	family	r_over_s_glmm_marginal	HC51	56		CDR2	CDR	0.48455734144627743	64.0	25.396825396825395	20.634920634920633	25.436507936507944	0.0	0.0	0.0	0.0	0.0	0.0	True	
+omi32	HC	family	r_over_s_glmm_marginal	HC55	63		CDR2	CDR	2.1112638563374553	64.0	90.47619047619048	88.88888888888889	95.23809523809523	75.0	75.0	91.66666666666666	77.77777777777779	77.77777777777779	88.88888888888889	True	
+omi32	HC	family	r_over_s_glmm_marginal	HC58	66		FR3	FR	1.9562274733049656	64.0	88.88888888888889	85.67460317460316	90.47619047619048	94.0	89.95	94.0	91.42857142857143	88.5	91.42857142857143	True	
+omi32	HC	family	r_over_s_glmm_marginal	HC84	96		FR3	FR	0.3040771686592319	64.0	12.698412698412698	9.523809523809524	12.738095238095246	16.0	12.0	16.05000000000001	20.0	14.285714285714285	20.0	True	
+omi32	HC	family	specific_glmm_marginal	S31N	36	N	CDR1	CDR	2.5587080941100484	701.0	87.85714285714286	86.57142857142858	88.8607142857143	87.17948717948718	85.64102564102564	88.2051282051282	83.6734693877551	81.63265306122449	85.71428571428571	True	
+omi32	HC	family	specific_glmm_marginal	S55G	63	G	CDR2	CDR	1.8384067345376995	701.0	79.57142857142857	77.71428571428571	82.71428571428572	78.46153846153847	74.35897435897436	81.53846153846153	79.3103448275862	75.17241379310344	82.76157298063298	True	
+omi32	HC	family	specific_glmm_marginal	Y58F	66	F	FR3	FR	2.8186233037778163	701.0	89.85714285714286	88.14285714285714	90.57142857142857	90.07936507936508	88.4920634920635	90.87797619047619	89.59537572254335	87.57225433526011	90.1806358381503	True	
+omi32	HC	family	specific_glmm_marginal	A84V	96	V	FR3	FR	1.5611716606587165	701.0	75.14285714285714	73.28214285714286	76.46492765437131	76.78571428571429	75.39186507936508	78.37301587301587	74.56647398843931	72.83236994219652	76.30780346820809	True	
+omi32	HC	family	specific_normalized_glmm_marginal	S31N	36	N	CDR1	CDR	1.157771507759759	701.0	69.14285714285714	67.85472284491543	71.0	77.94871794871796	75.8974358974359	79.48979591836735	75.51020408163265	71.42857142857143	75.56122448979593	True	
+omi32	HC	family	specific_normalized_glmm_marginal	S55G	63	G	CDR2	CDR	1.028592844770794	701.0	64.57142857142857	61.42281434685144	68.43214285714286	73.33333333333333	67.17948717948717	76.54042386185243	73.79310344827587	67.8082191780822	77.9348134152102	True	
+omi32	HC	family	specific_normalized_glmm_marginal	Y58F	66	F	FR3	FR	1.5317955698759604	701.0	78.0	76.60128388017118	79.74607193804769	74.40476190476191	73.01587301587301	76.59226190476191	75.14450867052022	73.41040462427746	77.1748554913295	True	
+omi32	HC	family	specific_normalized_glmm_marginal	A84V	96	V	FR3	FR	1.0726499024640554	701.0	66.57142857142857	64.75979213368657	68.14399327491338	63.095238095238095	61.70138888888889	65.08432539682539	62.71676300578035	61.27167630057804	65.3179190751445	True	
+omi32	LC	germline	positional_glmm_marginal	LC28	29		CDR1	CDR	2.113162092792482	64.0	84.12698412698413	82.53968253968253	88.92857142857143	44.44444444444444	44.44444444444444	66.66666666666666	50.0	50.0	66.66666666666666	True	
+omi32	LC	germline	positional_glmm_marginal	LC32	38		CDR1	CDR	1.523309198180335	64.0	74.60317460317461	68.25396825396825	76.19047619047619	22.22222222222222	22.22222222222222	22.22222222222222	16.666666666666664	16.666666666666664	16.666666666666664	True	
+omi32	LC	germline	positional_clone_pooled	LC28	29		CDR1	CDR	2.016369303887235	64.0	82.53968253968253			44.44444444444444			50.0			True	
+omi32	LC	germline	positional_clone_pooled	LC32	38		CDR1	CDR	1.45262398438003	64.0	73.01587301587301			22.22222222222222			16.666666666666664			True	
+omi32	LC	germline	r_over_s_glmm_marginal	LC28	29		CDR1	CDR	2.384643382008449	63.0	95.16129032258065	88.70967741935483	96.7741935483871	88.88888888888889	77.77777777777779	100.0	83.33333333333334	83.33333333333334	100.0	True	
+omi32	LC	germline	r_over_s_glmm_marginal	LC32	38		CDR1	CDR	1.219952249897996	63.0	69.35483870967742	58.0241935483871	75.8467741935484	22.22222222222222	11.11111111111111	33.33333333333333	16.666666666666664	0.0	33.33333333333333	True	
+omi32	LC	germline	specific_glmm_marginal	V28I	29	I	CDR1	CDR	3.1653055454935326	379.0	88.09523809523809	84.64285714285714	91.53439153439153	84.7457627118644	81.35593220338984	88.13559322033898	87.8048780487805	82.92682926829268	90.2439024390244	True	
+omi32	LC	germline	specific_glmm_marginal	Y32F	38	F	CDR1	CDR	1.5457964158939856	379.0	68.78306878306879	61.36904761904761	77.255291005291	55.932203389830505	47.45762711864407	69.49152542372882	53.65853658536586	43.90243902439025	70.73170731707317	True	
+omi32	LC	germline	specific_normalized_glmm_marginal	V28I	29	I	CDR1	CDR	1.497900022099428	379.0	71.16402116402116	68.51851851851852	74.86772486772487	86.4406779661017	83.05084745762711	86.4406779661017	90.2439024390244	87.8048780487805	90.2439024390244	True	
+omi32	LC	germline	specific_normalized_glmm_marginal	Y32F	38	F	CDR1	CDR	1.0147620835878315	379.0	58.730158730158735	48.67724867724868	65.0925925925926	71.1864406779661	62.66949152542373	78.0084745762712	78.04878048780488	65.79268292682927	85.36585365853658	True	
+omi32	LC	family	positional_glmm_marginal	LC28	29		CDR1	CDR	2.2225516264042415	64.0	87.3015873015873	84.12698412698413	90.51587301587303	44.44444444444444	44.44444444444444	66.66666666666666	50.0	50.0	66.66666666666666	True	
+omi32	LC	family	positional_glmm_marginal	LC32	38		CDR1	CDR	1.7708804771971105	64.0	77.77777777777779	74.56349206349206	82.53968253968253	11.11111111111111	11.11111111111111	22.22222222222222	0.0	0.0	16.666666666666664	True	
+omi32	LC	family	positional_clone_pooled	LC28	29		CDR1	CDR	2.1563044317162214	64.0	87.3015873015873			44.44444444444444			50.0			True	
+omi32	LC	family	positional_clone_pooled	LC32	38		CDR1	CDR	1.6695280222593836	64.0	77.77777777777779			11.11111111111111			0.0			True	
+omi32	LC	family	r_over_s_glmm_marginal	LC28	29		CDR1	CDR	2.792836776417417	63.0	96.7741935483871	93.54838709677419	98.38709677419355	88.88888888888889	77.77777777777779	100.0	83.33333333333334	83.33333333333334	100.0	True	
+omi32	LC	family	r_over_s_glmm_marginal	LC32	38		CDR1	CDR	1.8876130454212674	63.0	88.70967741935483	82.25806451612904	91.93548387096774	66.66666666666666	44.44444444444444	66.66666666666666	66.66666666666666	33.33333333333333	66.66666666666666	True	
+omi32	LC	family	specific_glmm_marginal	V28I	29	I	CDR1	CDR	3.9663787390592247	419.0	92.34449760765551	89.68824940047962	94.50327297970236	86.76470588235294	83.82352941176471	89.70588235294117	88.88888888888889	86.66666666666667	91.11111111111111	True	
+omi32	LC	family	specific_glmm_marginal	Y32F	38	F	CDR1	CDR	1.5762108788664284	419.0	68.6602870813397	60.76319805399699	79.1726618705036	55.88235294117647	47.022058823529406	73.52941176470588	51.11111111111111	42.22222222222222	75.55555555555556	True	
+omi32	LC	family	specific_normalized_glmm_marginal	V28I	29	I	CDR1	CDR	1.7846058970860608	419.0	78.22966507177034	74.16113042580291	81.58383819260382	86.76470588235294	85.29411764705883	89.70588235294117	88.88888888888889	88.88888888888889	91.11111111111111	True	
+omi32	LC	family	specific_normalized_glmm_marginal	Y32F	38	F	CDR1	CDR	0.8900718592602034	419.0	49.282296650717704	42.33504583892694	59.95803357314149	66.17647058823529	58.786764705882355	77.94117647058823	68.88888888888889	57.77777777777777	86.66666666666667	True	
+top10	HC	germline	positional_glmm_marginal	IMGT 55	55		FR2	FR	3.5007015070479364												1.0
+top10	HC	germline	positional_glmm_marginal	IMGT 69	69		FR3	FR	3.3547673710111834												2.0
+top10	HC	germline	positional_glmm_marginal	IMGT 87	87		FR3	FR	3.0224142741073425												3.0
+top10	HC	germline	positional_glmm_marginal	IMGT 101	101		FR3	FR	2.808286121168494												4.0
+top10	HC	germline	positional_glmm_marginal	IMGT 72	72		FR3	FR	2.753871018532395												5.0
+top10	HC	germline	positional_glmm_marginal	HC31	36		CDR1	CDR	2.4549634294052												6.0
+top10	HC	germline	positional_glmm_marginal	IMGT 95	95		FR3	FR	2.2249189375143397												7.0
+top10	HC	germline	positional_glmm_marginal	IMGT 84	84		FR3	FR	2.143874876005655												8.0
+top10	HC	germline	positional_glmm_marginal	IMGT 64	64		CDR2	CDR	1.9373735192138373												9.0
+top10	HC	germline	positional_glmm_marginal	IMGT 86	86		FR3	FR	1.9232721259505123												10.0
+top10	HC	germline	positional_clone_pooled	IMGT 55	55		FR2	FR	3.6860747333971102												1.0
+top10	HC	germline	positional_clone_pooled	IMGT 87	87		FR3	FR	3.3715728034729175												2.0
+top10	HC	germline	positional_clone_pooled	IMGT 69	69		FR3	FR	3.2147263590503354												3.0
+top10	HC	germline	positional_clone_pooled	IMGT 72	72		FR3	FR	2.845505135859291												4.0
+top10	HC	germline	positional_clone_pooled	IMGT 101	101		FR3	FR	2.624873518666061												5.0
+top10	HC	germline	positional_clone_pooled	HC31	36		CDR1	CDR	2.4859203065916877												6.0
+top10	HC	germline	positional_clone_pooled	IMGT 95	95		FR3	FR	2.2155205189589036												7.0
+top10	HC	germline	positional_clone_pooled	IMGT 84	84		FR3	FR	2.2005487582404983												8.0
+top10	HC	germline	positional_clone_pooled	IMGT 64	64		CDR2	CDR	2.033128085704441												9.0
+top10	HC	germline	positional_clone_pooled	IMGT 93	93		FR3	FR	2.0013002218234255												10.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 72	72		FR3	FR	5.001116580834937												1.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 55	55		FR2	FR	4.166035437155429												2.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 37	37		CDR1	CDR	3.198535947887186												3.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 87	87		FR3	FR	2.9125795507165795												4.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 101	101		FR3	FR	2.5544032353996062												5.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 69	69		FR3	FR	2.362264474893278												6.0
+top10	HC	germline	r_over_s_glmm_marginal	HC31	36		CDR1	CDR	2.2595141521024624												7.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 97	97		FR3	FR	2.0773611169632127												8.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 65	65		CDR2	CDR	1.9988789305673176												9.0
+top10	HC	germline	r_over_s_glmm_marginal	IMGT 64	64		CDR2	CDR	1.9935478972231342												10.0
+top10	HC	germline	specific_glmm_marginal	IMGT 68>G	68	G	FR3	FR	66.71990909925808												1.0
+top10	HC	germline	specific_glmm_marginal	IMGT 68>V	68	V	FR3	FR	41.161811062664135												2.0
+top10	HC	germline	specific_glmm_marginal	IMGT 70>A	70	A	FR3	FR	11.201312214369759												3.0
+top10	HC	germline	specific_glmm_marginal	IMGT 55>G	55	G	FR2	FR	9.551492857169736												4.0
+top10	HC	germline	specific_glmm_marginal	IMGT 38>C	38	C	CDR1	CDR	9.494608764730694												5.0
+top10	HC	germline	specific_glmm_marginal	IMGT 100>G	100	G	FR3	FR	8.414584837433162												6.0
+top10	HC	germline	specific_glmm_marginal	IMGT 93>N	93	N	FR3	FR	7.82936826272682												7.0
+top10	HC	germline	specific_glmm_marginal	IMGT 72>R	72	R	FR3	FR	6.942463909804512												8.0
+top10	HC	germline	specific_glmm_marginal	IMGT 83>A	83	A	FR3	FR	6.505513939199621												9.0
+top10	HC	germline	specific_glmm_marginal	IMGT 57>T	57	T	CDR2	CDR	6.500170358642272												10.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 68>G	68	G	FR3	FR	47.727493910082124												1.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 68>V	68	V	FR3	FR	29.44473566201395												2.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 100>G	100	G	FR3	FR	23.638022160547134												3.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 57>T	57	T	CDR2	CDR	10.938027548656367												4.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 40>S	40	S	FR2	FR	7.952201377296195												5.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 70>A	70	A	FR3	FR	7.546356374291835												6.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 38>C	38	C	CDR1	CDR	6.690533019262693												7.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 79>Y	79	Y	FR3	FR	5.958642574061243												8.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 90>E	90	E	FR3	FR	5.763538730652509												9.0
+top10	HC	germline	specific_normalized_glmm_marginal	IMGT 41>L	41	L	FR2	FR	5.462005409486806												10.0
+top10	HC	family	positional_glmm_marginal	IMGT 72	72		FR3	FR	2.9643129627424005												1.0
+top10	HC	family	positional_glmm_marginal	IMGT 87	87		FR3	FR	2.5382098567411004												2.0
+top10	HC	family	positional_glmm_marginal	HC31	36		CDR1	CDR	2.2100285565508906												3.0
+top10	HC	family	positional_glmm_marginal	IMGT 60	60		CDR2	CDR	2.202614052016556												4.0
+top10	HC	family	positional_glmm_marginal	IMGT 95	95		FR3	FR	2.1519690633960247												5.0
+top10	HC	family	positional_glmm_marginal	IMGT 69	69		FR3	FR	2.124867556626744												6.0
+top10	HC	family	positional_glmm_marginal	IMGT 86	86		FR3	FR	1.983603223092224												7.0
+top10	HC	family	positional_glmm_marginal	IMGT 84	84		FR3	FR	1.966224636324845												8.0
+top10	HC	family	positional_glmm_marginal	IMGT 54	54		FR2	FR	1.943030194793231												9.0
+top10	HC	family	positional_glmm_marginal	IMGT 65	65		CDR2	CDR	1.8963784569156013												10.0
+top10	HC	family	positional_clone_pooled	IMGT 72	72		FR3	FR	3.014531376003409												1.0
+top10	HC	family	positional_clone_pooled	IMGT 87	87		FR3	FR	2.6394473193286156												2.0
+top10	HC	family	positional_clone_pooled	IMGT 60	60		CDR2	CDR	2.256095868164125												3.0
+top10	HC	family	positional_clone_pooled	HC31	36		CDR1	CDR	2.2422941398765146												4.0
+top10	HC	family	positional_clone_pooled	IMGT 95	95		FR3	FR	2.0762522305303155												5.0
+top10	HC	family	positional_clone_pooled	IMGT 69	69		FR3	FR	2.069736705998989												6.0
+top10	HC	family	positional_clone_pooled	IMGT 84	84		FR3	FR	1.9447308834188435												7.0
+top10	HC	family	positional_clone_pooled	IMGT 54	54		FR2	FR	1.9267504328608296												8.0
+top10	HC	family	positional_clone_pooled	IMGT 64	64		CDR2	CDR	1.916731590471488												9.0
+top10	HC	family	positional_clone_pooled	IMGT 65	65		CDR2	CDR	1.8981166928522448												10.0
+top10	HC	family	r_over_s_glmm_marginal	IMGT 72	72		FR3	FR	3.9900451678223496												1.0
+top10	HC	family	r_over_s_glmm_marginal	IMGT 60	60		CDR2	CDR	2.8382224186820295												2.0
+top10	HC	family	r_over_s_glmm_marginal	IMGT 87	87		FR3	FR	2.4949959123456873												3.0
+top10	HC	family	r_over_s_glmm_marginal	IMGT 65	65		CDR2	CDR	2.2335017753109887												4.0
+top10	HC	family	r_over_s_glmm_marginal	IMGT 69	69		FR3	FR	2.2087931574558954												5.0
+top10	HC	family	r_over_s_glmm_marginal	HC31	36		CDR1	CDR	2.123152947673279												6.0
+top10	HC	family	r_over_s_glmm_marginal	HC55	63		CDR2	CDR	2.1112638563374553												7.0
+top10	HC	family	r_over_s_glmm_marginal	HC58	66		FR3	FR	1.9562274733049656												8.0
+top10	HC	family	r_over_s_glmm_marginal	IMGT 77	77		FR3	FR	1.9312059585851007												9.0
+top10	HC	family	r_over_s_glmm_marginal	IMGT 54	54		FR2	FR	1.8840594828188708												10.0
+top10	HC	family	specific_glmm_marginal	IMGT 101>V	101	V	FR3	FR	53.827447836298845												1.0
+top10	HC	family	specific_glmm_marginal	IMGT 97>E	97	E	FR3	FR	27.922927273557008												2.0
+top10	HC	family	specific_glmm_marginal	IMGT 86>T	86	T	FR3	FR	21.609254086239527												3.0
+top10	HC	family	specific_glmm_marginal	IMGT 89>L	89	L	FR3	FR	14.849195544212657												4.0
+top10	HC	family	specific_glmm_marginal	IMGT 83>S	83	S	FR3	FR	14.307360935436996												5.0
+top10	HC	family	specific_glmm_marginal	IMGT 66>Q	66	Q	FR3	FR	13.233047694829581												6.0
+top10	HC	family	specific_glmm_marginal	IMGT 37>A	37	A	CDR1	CDR	11.170389829652853												7.0
+top10	HC	family	specific_glmm_marginal	IMGT 54>A	54	A	FR2	FR	9.864882437919485												8.0
+top10	HC	family	specific_glmm_marginal	IMGT 70>S	70	S	FR3	FR	9.266630531975167												9.0
+top10	HC	family	specific_glmm_marginal	IMGT 86>I	86	I	FR3	FR	8.987518323622172												10.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 89>L	89	L	FR3	FR	93.0599172636583												1.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 101>V	101	V	FR3	FR	30.8646473687943												2.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 51>E	51	E	FR2	FR	18.263145442562635												3.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 97>E	97	E	FR3	FR	17.319754845793103												4.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 81>D	81	D	FR3	FR	15.10021474835406												5.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 100>G	100	G	FR3	FR	13.030518997244394												6.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 86>T	86	T	FR3	FR	10.893939793338824												7.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 83>S	83	S	FR3	FR	10.05225625417437												8.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 37>A	37	A	CDR1	CDR	9.6203846088647												9.0
+top10	HC	family	specific_normalized_glmm_marginal	IMGT 70>S	70	S	FR3	FR	8.193384724157571												10.0
+top10	LC	germline	positional_glmm_marginal	IMGT 93	93		FR3	FR	5.245724123100298												1.0
+top10	LC	germline	positional_glmm_marginal	IMGT 28	28		CDR1	CDR	4.838945183183282												2.0
+top10	LC	germline	positional_glmm_marginal	IMGT 74	74		FR3	FR	3.43001373839425												3.0
+top10	LC	germline	positional_glmm_marginal	IMGT 101	101		FR3	FR	2.712728441815921												4.0
+top10	LC	germline	positional_glmm_marginal	IMGT 30	30		CDR1	CDR	2.608325408201039												5.0
+top10	LC	germline	positional_glmm_marginal	IMGT 56	56		CDR2	CDR	2.460905059681771												6.0
+top10	LC	germline	positional_glmm_marginal	IMGT 25	25		FR1	FR	2.431427462795199												7.0
+top10	LC	germline	positional_glmm_marginal	IMGT 27	27		CDR1	CDR	2.390374494006824												8.0
+top10	LC	germline	positional_glmm_marginal	IMGT 65	65		CDR2	CDR	2.3288386129321066												9.0
+top10	LC	germline	positional_glmm_marginal	IMGT 68	68		FR3	FR	2.2698143065456526												10.0
+top10	LC	germline	positional_clone_pooled	IMGT 93	93		FR3	FR	5.292932223068935												1.0
+top10	LC	germline	positional_clone_pooled	IMGT 28	28		CDR1	CDR	4.819209396456252												2.0
+top10	LC	germline	positional_clone_pooled	IMGT 74	74		FR3	FR	3.6393689768392528												3.0
+top10	LC	germline	positional_clone_pooled	IMGT 101	101		FR3	FR	2.70361114808566												4.0
+top10	LC	germline	positional_clone_pooled	IMGT 27	27		CDR1	CDR	2.568855752804568												5.0
+top10	LC	germline	positional_clone_pooled	IMGT 30	30		CDR1	CDR	2.50924221075871												6.0
+top10	LC	germline	positional_clone_pooled	IMGT 56	56		CDR2	CDR	2.441333163105173												7.0
+top10	LC	germline	positional_clone_pooled	IMGT 65	65		CDR2	CDR	2.410185917400156												8.0
+top10	LC	germline	positional_clone_pooled	IMGT 68	68		FR3	FR	2.331684136018629												9.0
+top10	LC	germline	positional_clone_pooled	IMGT 25	25		FR1	FR	2.317384589005145												10.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 93	93		FR3	FR	3.5277404814230353												1.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 101	101		FR3	FR	3.412977988826859												2.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 28	28		CDR1	CDR	3.052654212972782												3.0
+top10	LC	germline	r_over_s_glmm_marginal	LC28	29		CDR1	CDR	2.384643382008449												4.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 74	74		FR3	FR	2.179674646480801												5.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 99	99		FR3	FR	2.1463892968352134												6.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 56	56		CDR2	CDR	2.138253007649012												7.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 37	37		CDR1	CDR	1.9606940805337325												8.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 66	66		FR3	FR	1.8748206997973922												9.0
+top10	LC	germline	r_over_s_glmm_marginal	IMGT 86	86		FR3	FR	1.7482695125843757												10.0
+top10	LC	germline	specific_glmm_marginal	IMGT 28>T	28	T	CDR1	CDR	13.401078674408268												1.0
+top10	LC	germline	specific_glmm_marginal	IMGT 84>W	84	W	FR3	FR	10.268198034384028												2.0
+top10	LC	germline	specific_glmm_marginal	IMGT 56>A	56	A	CDR2	CDR	9.693258386483823												3.0
+top10	LC	germline	specific_glmm_marginal	IMGT 24>M	24	M	FR1	FR	8.8053135869998												4.0
+top10	LC	germline	specific_glmm_marginal	IMGT 94>V	94	V	FR3	FR	7.606856881445009												5.0
+top10	LC	germline	specific_glmm_marginal	IMGT 86>Y	86	Y	FR3	FR	7.3545234726462745												6.0
+top10	LC	germline	specific_glmm_marginal	IMGT 93>T	93	T	FR3	FR	7.242424443732441												7.0
+top10	LC	germline	specific_glmm_marginal	IMGT 67>S	67	S	FR3	FR	6.976633134448785												8.0
+top10	LC	germline	specific_glmm_marginal	IMGT 27>E	27	E	CDR1	CDR	6.732176386123404												9.0
+top10	LC	germline	specific_glmm_marginal	IMGT 83>Y	83	Y	FR3	FR	6.458914469584101												10.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 67>S	67	S	FR3	FR	12.352010570467788												1.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 41>G	41	G	FR2	FR	9.398409628500891												2.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 84>W	84	W	FR3	FR	9.183724280742252												3.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 70>C	70	C	FR3	FR	8.635051398086059												4.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 87>Y	87	Y	FR3	FR	8.41069251277472												5.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 50>T	50	T	FR2	FR	7.29298644331975												6.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 24>M	24	M	FR1	FR	7.288168037238828												7.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 78>S	78	S	FR3	FR	7.287763354039302												8.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 98>V	98	V	FR3	FR	6.685278569468517												9.0
+top10	LC	germline	specific_normalized_glmm_marginal	IMGT 83>Y	83	Y	FR3	FR	6.057295653211146												10.0
+top10	LC	family	positional_glmm_marginal	IMGT 28	28		CDR1	CDR	4.376643044245819												1.0
+top10	LC	family	positional_glmm_marginal	IMGT 25	25		FR1	FR	4.14818009638101												2.0
+top10	LC	family	positional_glmm_marginal	IMGT 101	101		FR3	FR	3.8196532132803678												3.0
+top10	LC	family	positional_glmm_marginal	IMGT 30	30		CDR1	CDR	2.608325408201039												4.0
+top10	LC	family	positional_glmm_marginal	IMGT 56	56		CDR2	CDR	2.568409977448726												5.0
+top10	LC	family	positional_glmm_marginal	IMGT 65	65		CDR2	CDR	2.517302621748483												6.0
+top10	LC	family	positional_glmm_marginal	IMGT 27	27		CDR1	CDR	2.4886931378415618												7.0
+top10	LC	family	positional_glmm_marginal	IMGT 68	68		FR3	FR	2.2888212696663697												8.0
+top10	LC	family	positional_glmm_marginal	LC28	29		CDR1	CDR	2.2225516264042415												9.0
+top10	LC	family	positional_glmm_marginal	IMGT 24	24		FR1	FR	2.0907632143698978												10.0
+top10	LC	family	positional_clone_pooled	IMGT 28	28		CDR1	CDR	4.356872695084332												1.0
+top10	LC	family	positional_clone_pooled	IMGT 101	101		FR3	FR	3.573207279859024												2.0
+top10	LC	family	positional_clone_pooled	IMGT 65	65		CDR2	CDR	2.7526595809592895												3.0
+top10	LC	family	positional_clone_pooled	IMGT 27	27		CDR1	CDR	2.657832658262937												4.0
+top10	LC	family	positional_clone_pooled	IMGT 30	30		CDR1	CDR	2.50924221075871												5.0
+top10	LC	family	positional_clone_pooled	IMGT 56	56		CDR2	CDR	2.5025833427840096												6.0
+top10	LC	family	positional_clone_pooled	IMGT 68	68		FR3	FR	2.401963285881089												7.0
+top10	LC	family	positional_clone_pooled	IMGT 86	86		FR3	FR	2.160908662800026												8.0
+top10	LC	family	positional_clone_pooled	LC28	29		CDR1	CDR	2.1563044317162214												9.0
+top10	LC	family	positional_clone_pooled	IMGT 25	25		FR1	FR	2.123579094900444												10.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 101	101		FR3	FR	4.406488159848774												1.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 28	28		CDR1	CDR	2.8526152570682886												2.0
+top10	LC	family	r_over_s_glmm_marginal	LC28	29		CDR1	CDR	2.792836776417417												3.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 56	56		CDR2	CDR	2.4548301477470025												4.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 99	99		FR3	FR	2.4396598240713323												5.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 25	25		FR1	FR	2.170410728534507												6.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 86	86		FR3	FR	2.069016325122795												7.0
+top10	LC	family	r_over_s_glmm_marginal	LC32	38		CDR1	CDR	1.8876130454212674												8.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 37	37		CDR1	CDR	1.8853029889660113												9.0
+top10	LC	family	r_over_s_glmm_marginal	IMGT 66	66		FR3	FR	1.8333635959194308												10.0
+top10	LC	family	specific_glmm_marginal	IMGT 24>M	24	M	FR1	FR	20.65051880249226												1.0
+top10	LC	family	specific_glmm_marginal	IMGT 25>G	25	G	FR1	FR	15.946173739485275												2.0
+top10	LC	family	specific_glmm_marginal	IMGT 28>T	28	T	CDR1	CDR	10.243670799757776												3.0
+top10	LC	family	specific_glmm_marginal	IMGT 67>S	67	S	FR3	FR	10.21983196655412												4.0
+top10	LC	family	specific_glmm_marginal	IMGT 84>W	84	W	FR3	FR	9.741233806321357												5.0
+top10	LC	family	specific_glmm_marginal	IMGT 83>Y	83	Y	FR3	FR	8.21325934832172												6.0
+top10	LC	family	specific_glmm_marginal	IMGT 27>E	27	E	CDR1	CDR	7.255463118674975												7.0
+top10	LC	family	specific_glmm_marginal	IMGT 94>V	94	V	FR3	FR	7.187972981311653												8.0
+top10	LC	family	specific_glmm_marginal	IMGT 39>V	39	V	FR2	FR	6.907472029211739												9.0
+top10	LC	family	specific_glmm_marginal	IMGT 95>Q	95	Q	FR3	FR	6.8136678283930685												10.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 67>S	67	S	FR3	FR	15.845316718696552												1.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 87>Y	87	Y	FR3	FR	9.9258558880947												2.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 24>M	24	M	FR1	FR	9.877024170197961												3.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 41>G	41	G	FR2	FR	8.676578344257514												4.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 84>W	84	W	FR3	FR	8.446412949251823												5.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 83>Y	83	Y	FR3	FR	6.760703798204644												6.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 78>S	78	S	FR3	FR	6.638749338347589												7.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 95>Q	95	Q	FR3	FR	6.54593054856921												8.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 98>V	98	V	FR3	FR	6.398439079146218												9.0
+top10	LC	family	specific_normalized_glmm_marginal	IMGT 39>V	39	V	FR2	FR	5.50062581305942												10.0

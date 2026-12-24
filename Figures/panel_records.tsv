@@ -1,0 +1,153 @@
+final_path	figure	panel_letter	producing_notebook
+Figures/Figure_2/Figure_2a.png	Fig2	a	Figures/Figure_2/Figure_2a.ipynb
+Figures/Figure_2/Figure_2b_ba1.png	Fig2	b	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2b_ba4.png	Fig2	b	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2b_psr.png	Fig2	b	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2b_wuhan.png	Fig2	b	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2b_expr.png	Fig2	b	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2c_colorbar_horizontal.png	Fig2	c	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2c_colorbar_vertical.png	Fig2	c	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2c_ba1_vs_ba4.png	Fig2	c	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2c_ba1_vs_psr.png	Fig2	c	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2c_ba1_vs_wuhan.png	Fig2	c	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2c_ba1_vs_expression.png	Fig2	c	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2c_expression_vs_psr.png	Fig2	c	Figures/Figure_2/Figure_2b-c.ipynb
+Figures/Figure_2/Figure_2d.png	Fig2	d	Figures/Figure_2/Figure_2d.ipynb
+Figures/Figure_3-S_Figure_6/tables/Figure_3b_ba1_summary_statistics.csv	Fig3	b	Figures/Figure_3-S_Figure_6/Figure_3b.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3b.png	Fig3	b	Figures/Figure_3-S_Figure_6/Figure_3b.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_affinity_only.pdf	Fig3	c	pathway_analysis/pathways_omi32_affinity-only_weak.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_antigen_capture.pdf	Fig3	c	pathway_analysis/pathways_omi32_antigen-capture_weak.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_competitive_capture.pdf	Fig3	c	pathway_analysis/pathways_omi32_competitive-capture_weak_v2.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3d_colorbar.png	Fig3	d	Figures/Figure_3-S_Figure_6/Figure_3d.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3d.png	Fig3	d	Figures/Figure_3-S_Figure_6/Figure_3d.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_landscape_affinity_only.pdf	Fig3	c	pathway_analysis/pathways_omi32_affinity-only_weak.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_landscape_affinity_only.png	Fig3	c	pathway_analysis/pathways_omi32_affinity-only_weak.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_landscape_antigen_capture.pdf	Fig3	c	pathway_analysis/pathways_omi32_antigen-capture_weak.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_landscape_antigen_capture.png	Fig3	c	pathway_analysis/pathways_omi32_antigen-capture_weak.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_landscape_competitive_capture.pdf	Fig3	c	pathway_analysis/pathways_omi32_competitive-capture_weak_v2.ipynb
+Figures/Figure_3-S_Figure_6/Figure_3c_landscape_competitive_capture.png	Fig3	c	pathway_analysis/pathways_omi32_competitive-capture_weak_v2.ipynb
+Figures/Figure_4/Figure_4b.png	Fig4	b	Figures/Figure_4/Figure_4b.ipynb
+Figures/Figure_4/Figure_4c.png	Fig4	c	Figures/Figure_4/Figure_4c.ipynb
+Figures/Figure_4/Figure_4c_colorbar_first_order.png	Fig4	c	Figures/Figure_4/Figure_4c.ipynb
+Figures/Figure_4/Figure_4c_colorbar_higher_order.png	Fig4	c	Figures/Figure_4/Figure_4c.ipynb
+Figures/Figure_4/Figure_4d.png	Fig4	d	Figures/Figure_4/Figure_4d-f.ipynb
+Figures/Figure_4/Figure_4e.png	Fig4	e	Figures/Figure_4/Figure_4d-f.ipynb
+Figures/Figure_4/Figure_4f.png	Fig4	f	Figures/Figure_4/Figure_4d-f.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5a_ba1.png	Fig5	a	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5b_ba1.png	Fig5	b	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5a_expression.png	Fig5	a	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5b_expression.png	Fig5	b	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5a_polyreactivity.png	Fig5	a	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5b_polyreactivity.png	Fig5	b	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5e.png	Fig5	e	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5e.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5f_dG.png	Fig5	f	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5f_dH.png	Fig5	f	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5f_TdS.png	Fig5	f	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5g.png	Fig5	g	Figures/Figure_5-S_Figure_11-S_Figure_16/tm_bar_plot_2.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7a_germline.png	Fig7	a	Figures/Figure_7-S_Figure_17/1d_positional_enrichment_hist.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7d_germline.png	Fig7	d	Figures/Figure_7-S_Figure_17/M_coupling_landscape_hist.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7a_family.png	Fig7	a	Figures/Figure_7-S_Figure_17/1d_positional_enrichment_hist.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7d_family.png	Fig7	d	Figures/Figure_7-S_Figure_17/M_coupling_landscape_hist.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7a_broad.png	Fig7	a	Figures/Figure_7-S_Figure_17/1d_positional_enrichment_hist.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7d_broad.png	Fig7	d	Figures/Figure_7-S_Figure_17/M_coupling_landscape_hist.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7b.png	Fig7	b	Figures/Figure_7-S_Figure_17/1c_residue_usage_OAS.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7c.png	Fig7	c	Figures/Figure_7-S_Figure_17/1b_specific_enrichment.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7e_sequences.png	Fig7	e	Figures/Figure_7-S_Figure_17/main_1b_setB_hcdr2_sequences.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7f.png	Fig7	f	Figures/Figure_7-S_Figure_17/main_2_binding_rmsd_by_cdr.ipynb
+Figures/Figure_7-S_Figure_17/Figure_7g.png	Fig7	g	Figures/Figure_7-S_Figure_17/main_3_germline_vs_mature_by_cdr.ipynb
+Figures/S_Figure_1/S_Figure_1_Abrilumab.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_1/S_Figure_1_Ixekizumab.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_1/S_Figure_1_Omi32.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_1/S_Figure_1_germline.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_1/S_Figure_1_BA1-AP03.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_1/S_Figure_1_Wuhan-AP01.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_1/S_Figure_1_CH65.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_1/S_Figure_1_UCA860.png	SFig1		Figures/S_Figure_1/plot_kde_other_constructs.py
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_scatter_ba1.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_affinity_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_scatter_ba4.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_affinity_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_scatter_wuhan.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_affinity_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_scatter_psr.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_polyreactivity.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_hist_ba1_affinity.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_affinity_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_hist_ba4_affinity.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_affinity_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_hist_wuhan_affinity.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_affinity_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_hist_psr.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_polyreactivity.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2a_hist_expression.png	SFig2	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2a_affinity_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2b_affinity.png	SFig2	b	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4a-4b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2b_expression.png	SFig2	b	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4b_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2b_polyreactivity.png	SFig2	b	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4b_polyreactivity.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2c_bli_ht.png	SFig2	c	Figures/S_Figure_2-S_Figure_4/S_Figure_2c-4c.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_2c_bli_lt.png	SFig2	c	Figures/S_Figure_2-S_Figure_4/S_Figure_2c-4c.ipynb
+Figures/S_Figure_3/S_Figure_3a.png	SFig3	a	Figures/S_Figure_3/S_Figure_3a.ipynb
+Figures/S_Figure_3/S_Figure_3b.png	SFig3	b	Figures/S_Figure_3/S_Figure_3b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4a_wuhan_affinity.png	SFig4	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4a-4b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4a_ba1_affinity.png	SFig4	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4a-4b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4a_ba4_affinity.png	SFig4	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4a-4b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4a_expression.png	SFig4	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4a-4b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4a_polyreactivity.png	SFig4	a	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4a-4b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4b_affinity.png	SFig4	b	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4a-4b.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4b_expression.png	SFig4	b	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4b_expression.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4b_polyreactivity.png	SFig4	b	Figures/S_Figure_2-S_Figure_4/S_Figure_2b-4b_polyreactivity.ipynb
+Figures/S_Figure_2-S_Figure_4/S_Figure_4c.png	SFig4	c	Figures/S_Figure_2-S_Figure_4/S_Figure_2c-4c.ipynb
+Figures/S_Figure_5/S_Figure_5a.pdf	SFig5	a	Figures/S_Figure_5/S_Figure_5a.ipynb
+Figures/S_Figure_5/S_Figure_5b.pdf	SFig5	b	Figures/S_Figure_5/S_Figure_5b.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6a_affinity_only.pdf	SFig6	a	pathway_analysis/pathways_omi32_affinity-only_weak.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6a_antigen_capture.pdf	SFig6	a	pathway_analysis/pathways_omi32_antigen-capture_weak.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6a_competitive_capture.pdf	SFig6	a	pathway_analysis/pathways_omi32_competitive-capture_weak_v2.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6b_affinity_only.png	SFig6	b	pathway_analysis/pathways_omi32_affinity-only_weak.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6b_antigen_capture.png	SFig6	b	pathway_analysis/pathways_omi32_antigen-capture_weak.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6b_competitive_capture.png	SFig6	b	pathway_analysis/pathways_omi32_competitive-capture_weak_v2.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6e.png	SFig6	e	Figures/Figure_3-S_Figure_6/S-Figure_6e-g.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6f.png	SFig6	f	Figures/Figure_3-S_Figure_6/S-Figure_6e-g.ipynb
+Figures/Figure_3-S_Figure_6/S_Figure_6g.png	SFig6	g	Figures/Figure_3-S_Figure_6/S-Figure_6e-g.ipynb
+Figures/S_Figure_7/S_Figure_7a.png	SFig7	a	Figures/S_Figure_7/S_Figure_7.ipynb
+Figures/S_Figure_7/S_Figure_7b.png	SFig7	b	Figures/S_Figure_7/S_Figure_7.ipynb
+Figures/S_Figure_7/S_Figure_7c.png	SFig7	c	Figures/S_Figure_7/S_Figure_7.ipynb
+Figures/S_Figure_7/S_Figure_7d.png	SFig7	d	Figures/S_Figure_7/S_Figure_7.ipynb
+Figures/S_Figure_7/S_Figure_7e.png	SFig7	e	Figures/S_Figure_7/S_Figure_7.ipynb
+Figures/S_Figure_7/S_Figure_7f.png	SFig7	f	Figures/S_Figure_7/S_Figure_7.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_8_ba1_affinity.png	SFig8		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_8_ba4_affinity.png	SFig8		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_8_expression.png	SFig8		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_8_psr.png	SFig8		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_8_wuhan_affinity.png	SFig8		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_9_ba1_affinity.png	SFig9		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_9_ba4_affinity.png	SFig9		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_9_expression.png	SFig9		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_9_psr.png	SFig9		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_8-S_Figure_9/S_Figure_9_wuhan_affinity.png	SFig9		Figures/S_Figure_8-S_Figure_9/S_Figure_8-9.ipynb
+Figures/S_Figure_10/S_Figure_10a.png	SFig10	a	Figures/S_Figure_10/S_Figure_10.ipynb
+Figures/S_Figure_10/S_Figure_10b.png	SFig10	b	Figures/S_Figure_10/S_Figure_10.ipynb
+Figures/S_Figure_10/S_Figure_10c.png	SFig10	c	Figures/S_Figure_10/S_Figure_10.ipynb
+Figures/S_Figure_10/S_Figure_10d_no_I51Y.png	SFig10	d	Figures/S_Figure_10/S_Figure_10d.ipynb
+Figures/S_Figure_10/S_Figure_10d_with_I51Y.png	SFig10	d	Figures/S_Figure_10/S_Figure_10d.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_11a_wuhan.png	SFig11	a	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_11b_wuhan.png	SFig11	b	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_11a_ba4.png	SFig11	a	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_11b_ba4.png	SFig11	b	Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5-S_Figure_11.ipynb
+Figures/S_Figure_15/S_Figure_15a.png	SFig15	a	Figures/S_Figure_15/S_Figure_15.ipynb
+Figures/S_Figure_15/S_Figure_15b.png	SFig15	b	Figures/S_Figure_15/S_Figure_15.ipynb
+Figures/S_Figure_15/S_Figure_15c.png	SFig15	c	Figures/S_Figure_15/S_Figure_15.ipynb
+Figures/S_Figure_15/S_Figure_15d.png	SFig15	d	Figures/S_Figure_15/S_Figure_15.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16a_linear_alldata.png	SFig16	a	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16a_linear_bestrange.png	SFig16	a	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16a_nonlinear.png	SFig16	a	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16b_linear_alldata.png	SFig16	b	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16b_linear_bestrange.png	SFig16	b	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16b_nonlinear.png	SFig16	b	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16c_linear_alldata.png	SFig16	c	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16c_linear_bestrange.png	SFig16	c	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16c_nonlinear.png	SFig16	c	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16d_linear_alldata.png	SFig16	d	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16d_linear_bestrange.png	SFig16	d	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_5-S_Figure_11-S_Figure_16/S_Figure_16d_nonlinear.png	SFig16	d	Figures/Figure_5-S_Figure_11-S_Figure_16/vant_hoff_replicate_analysis_v19_1.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17c.png	SFig17	c	Figures/Figure_7-S_Figure_17/1b_specific_enrichment.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17d.png	SFig17	d	Figures/Figure_7-S_Figure_17/1b_specific_enrichment.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17e_germline.png	SFig17	e	Figures/Figure_7-S_Figure_17/1e_specific_enrichment_hist.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17e_family.png	SFig17	e	Figures/Figure_7-S_Figure_17/1e_specific_enrichment_hist.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17e_broad.png	SFig17	e	Figures/Figure_7-S_Figure_17/1e_specific_enrichment_hist.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17f_cao.png	SFig17	f	Figures/Figure_7-S_Figure_17/1c_residue_usage_Cao.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17f_wu.png	SFig17	f	Figures/Figure_7-S_Figure_17/1c_residue_usage_Wu.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17g.png	SFig17	g	Figures/Figure_7-S_Figure_17/S_coupling_focal_scatter.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17h.png	SFig17	h	Figures/Figure_7-S_Figure_17/2g_silent_control.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17a.png	SFig17	a	Figures/Figure_7-S_Figure_17/1a_position_enrichment.ipynb
+Figures/Figure_7-S_Figure_17/S_Figure_17b.png	SFig17	b	Figures/Figure_7-S_Figure_17/1a_position_enrichment.ipynb

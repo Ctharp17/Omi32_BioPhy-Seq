@@ -1,0 +1,14 @@
+calldef	chain	scope	pair_class	E_bin	n_pairs	median_log_or
+C3	HC	family	cold-cold	<5	13	0.030281746441937082
+C3	HC	family	cold-cold	5-20	38	0.06399591455001195
+C3	HC	family	cold-cold	20-50	33	-0.18622450340925215
+C3	HC	family	cold-cold	50-100	16	0.036422851392617334
+C3	HC	family	cold-cold	>=100	396	0.06088653096658246
+C3	HC	family	cold-hot	<5	5	0.580443814103643
+C3	HC	family	cold-hot	5-20	19	-0.15130284242565956
+C3	HC	family	cold-hot	20-50	34	-0.0457692030753922
+C3	HC	family	cold-hot	50-100	49	-0.10547418158162498
+C3	HC	family	cold-hot	>=100	1013	0.06531217489280358
+C3	HC	family	hot-hot	20-50	1	-0.9551905653280457
+C3	HC	family	hot-hot	50-100	3	-0.014817255766326316
+C3	HC	family	hot-hot	>=100	591	0.07532387714261504

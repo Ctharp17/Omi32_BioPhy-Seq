@@ -1,0 +1,117 @@
+scenario	dataset	quantity	estimator	estimate	ci_low	ci_high	n_clones	n_donors	note	ci_overlaps_primary_a
+a_igkv_only_primary	cao	Omi-32 residue share of mutated clones LC28	clone_pooled	35.11450381679389			1223	0.0	percent; n_clones = callable clones; n_mutated = 131	
+b_igkv_iglv_imgt	cao	Omi-32 residue share of mutated clones LC28	clone_pooled	25.69832402234637			2094	0.0	percent; n_clones = callable clones; n_mutated = 179	
+a_igkv_only_primary	cao	Omi-32 residue share of mutated clones LC32	clone_pooled	37.745098039215684			1222	0.0	percent; n_clones = callable clones; n_mutated = 204	
+b_igkv_iglv_imgt	cao	Omi-32 residue share of mutated clones LC32	clone_pooled	37.150837988826815			2091	0.0	percent; n_clones = callable clones; n_mutated = 358	
+a_igkv_only_primary	cao	positional enrichment LC28	clone_pooled	1.7864239246124316	1.520471800318857	2.069555039865601	1223	1223.0		
+b_igkv_iglv_imgt	cao	positional enrichment LC28	clone_pooled	1.3341227766308763	1.1548379616416475	1.5317923317349815	2094	2094.0		True
+a_igkv_only_primary	cao	positional enrichment LC32	clone_pooled	1.930028211813187	1.7057697221712946	2.160031178421532	1222	1222.0		
+b_igkv_iglv_imgt	cao	positional enrichment LC32	clone_pooled	1.8595412980595931	1.6976821663749944	2.0232429736400768	2091	2091.0		True
+a_igkv_only_primary	cao	positional multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.4566875522416249	-0.0199398170517818	0.874153705486703	1222	1222.0	n_doubles=32	
+b_igkv_iglv_imgt	cao	positional multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.1984442734563934	-0.2222681763973363	0.5514960483286528	2091	2091.0	n_doubles=40	True
+a_igkv_only_primary	cao	positional pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.4049603471719391	-0.0118542813890474	0.8359710377689449	1222	1222.0	n_doubles=32	
+b_igkv_iglv_imgt	cao	positional pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.2273211217647972	-0.1443117501121698	0.5818575327196767	2091	2091.0	n_doubles=40	True
+a_igkv_only_primary	cao	specific enrichment V28I	clone_pooled	5.657979412042888	4.243890910670948	7.153179882041659	464	464.0		
+b_igkv_iglv_imgt	cao	specific enrichment V28I	clone_pooled	3.5875228636287373	2.664820685789022	4.550413897851947	814	814.0		True
+a_igkv_only_primary	cao	specific enrichment Y32F	clone_pooled	2.984700181975932	2.3605035746391327	3.635813622547963	949	949.0		
+b_igkv_iglv_imgt	cao	specific enrichment Y32F	clone_pooled	3.072378105949455	2.570765379613793	3.567268502951036	1479	1479.0		True
+a_igkv_only_primary	cao	specific joint 28-32 L_bg-stratified MH log OR	mh_L_bg	1.0214522257666525	-0.210179269133773	1.8570214315569404	374	374.0	n_doubles=5	
+b_igkv_iglv_imgt	cao	specific joint 28-32 L_bg-stratified MH log OR	mh_L_bg	0.5673998381617767	-0.6349121363013311	1.313319340112843	546	546.0	n_doubles=5	True
+a_igkv_only_primary	cao	specific multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	1.1530797327895708	-0.0730571350123454	2.2057219674729875	374	374.0	n_doubles=5	
+b_igkv_iglv_imgt	cao	specific multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.6586427822548668	-0.5624509285648079	1.4901989463886247	546	546.0	n_doubles=5	True
+a_igkv_only_primary	cao	specific pair 28-32 L_bg-stratified MH log OR	mh_L_bg	1.0214522257666525	-0.1447343619724272	1.890041303771209	374	374.0	n_doubles=5	
+b_igkv_iglv_imgt	cao	specific pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.5673998381617767	-0.6497300962176524	1.3047190296937965	546	546.0	n_doubles=5	True
+a_igkv_only_primary	cao	specific pair 28-32 offset-Ising J (log odds)	offset_ising_L_bg	1.1530797327895708	-0.2629270326608601	2.1607837672142924	374	374.0	n_doubles=5	
+b_igkv_iglv_imgt	cao	specific pair 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.6586427822548668	-0.5021821845349971	1.4546454385895569	546	546.0	n_doubles=5	True
+a_igkv_only_primary	oas	Omi-32 residue share of mutated clones LC28	clone_pooled	41.77500750756249			1081771	44.0	percent; n_clones = callable clones; n_mutated = 136529	
+b_igkv_iglv_imgt	oas	Omi-32 residue share of mutated clones LC28	clone_pooled	29.108899099868008			1722179	54.0	percent; n_clones = callable clones; n_mutated = 201526	
+c_igkv_iglv_aho	oas	Omi-32 residue share of mutated clones LC28	clone_pooled	39.618390212000136			1728641		percent; n_mutated = 209481; donors not tabulated by 23q	
+a_igkv_only_primary	oas	Omi-32 residue share of mutated clones LC32	clone_pooled	19.698606433574636			1078859	44.0	percent; n_clones = callable clones; n_mutated = 204583	
+b_igkv_iglv_imgt	oas	Omi-32 residue share of mutated clones LC32	clone_pooled	22.389943771895922			1724078	55.0	percent; n_clones = callable clones; n_mutated = 320836	
+c_igkv_iglv_aho	oas	Omi-32 residue share of mutated clones LC32	clone_pooled	22.388310903050066			1724078		percent; n_mutated = 320846; donors not tabulated by 23q	
+a_igkv_only_primary	oas	positional enrichment LC28	clone_pooled	1.564263247207681	1.488895950169486	1.6750215974029028	1081771	44.0		
+b_igkv_iglv_imgt	oas	positional enrichment LC28	clone_pooled	1.3964449594161938	1.3497460397658425	1.455287000569652	1722179	54.0		False
+c_igkv_iglv_aho	oas	positional enrichment LC28	clone_pooled	1.5409744180052298	1.4798512979599228	1.6306215828820865	1728641	55.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	True
+a_igkv_only_primary	oas	positional enrichment LC28	donor_balanced	1.7020903155153828	1.52413805564982	1.8846404985691865	1081771	44.0		
+b_igkv_iglv_imgt	oas	positional enrichment LC28	donor_balanced	1.5103796936877296	1.3792262864380114	1.6580398699163046	1722179	54.0		True
+a_igkv_only_primary	oas	positional enrichment LC28	glmm_marginal	1.6469756171734011	1.535040884044499	1.7549610591604945	1081771	44.0		
+b_igkv_iglv_imgt	oas	positional enrichment LC28	glmm_marginal	1.4206738263679677	1.3625501897122978	1.4844635325821232	1722179	54.0		False
+c_igkv_iglv_aho	oas	positional enrichment LC28	glmm_marginal	1.5763567516541104	1.5059811183760643	1.6418568248005236	1728641	55.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	True
+a_igkv_only_primary	oas	positional enrichment LC32	clone_pooled	1.634456618551802	1.5916544024725852	1.686002925803644	1078859	44.0		
+b_igkv_iglv_imgt	oas	positional enrichment LC32	clone_pooled	1.5167526723709164	1.4492426777350813	1.586824516158534	1724078	55.0		False
+c_igkv_iglv_aho	oas	positional enrichment LC32	clone_pooled	1.516910567577038	1.4493282287578304	1.5869517298380182	1724078	55.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	False
+a_igkv_only_primary	oas	positional enrichment LC32	donor_balanced	1.7390356456925231	1.6165730486610732	1.8805621834797928	1078859	44.0		
+b_igkv_iglv_imgt	oas	positional enrichment LC32	donor_balanced	1.672040545892721	1.56229942448631	1.8133607758728696	1724078	55.0		True
+a_igkv_only_primary	oas	positional enrichment LC32	glmm_marginal	1.6860593552977057	1.6096943346454258	1.776217166162189	1078859	44.0		
+b_igkv_iglv_imgt	oas	positional enrichment LC32	glmm_marginal	1.6064322861561913	1.5172038169211166	1.709938289558887	1724078	55.0		True
+c_igkv_iglv_aho	oas	positional enrichment LC32	glmm_marginal	1.606470777568611	1.517422574570248	1.7100018561859165	1724078	55.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	True
+a_igkv_only_primary	oas	positional multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.2112334106228393	0.1420862810763853	0.2717021076141691	1078859	44.0	n_doubles=42264	
+b_igkv_iglv_imgt	oas	positional multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.2048607191325914	0.1229698682986699	0.2590409620033339	1717289	54.0	n_doubles=62212	True
+c_igkv_iglv_aho	oas	positional multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.2154326515287766	0.1764648474221365	0.2371025434910156	1723797		n_doubles=65567	True
+a_igkv_only_primary	oas	positional pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.1948459235198946	0.1187327446667562	0.2599732129252677	1078859	44.0	n_doubles=42264	
+b_igkv_iglv_imgt	oas	positional pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.195169724472355	0.131992203632111	0.2495823998723066	1717289	54.0	n_doubles=62212	True
+c_igkv_iglv_aho	oas	positional pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.2115910302030141	0.1546235701519127	0.2421142004959092	1723797		23q MH (1000 donor bootstraps), same clones as the AHo J	True
+a_igkv_only_primary	oas	specific enrichment V28I	clone_pooled	3.809478645502938	3.446051407860551	4.262675846560834	560355	42.0		
+b_igkv_iglv_imgt	oas	specific enrichment V28I	clone_pooled	3.0338893758705225	2.6793486822859416	3.390426524530811	779741	48.0		False
+c_igkv_iglv_aho	oas	specific enrichment V28I	clone_pooled	4.015389923981702	3.706422076722368	4.400051284691557	846763	52.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	True
+a_igkv_only_primary	oas	specific enrichment V28I	donor_balanced	3.7551745835870434	3.0490217190276057	4.4529920503562455	560355	42.0		
+b_igkv_iglv_imgt	oas	specific enrichment V28I	donor_balanced	3.1310673055971145	2.5183575700327587	3.7904391228902647	779741	48.0		True
+a_igkv_only_primary	oas	specific enrichment V28I	glmm_marginal	3.892438244263939	3.3156991685734307	4.358882524047568	560355	42.0		
+b_igkv_iglv_imgt	oas	specific enrichment V28I	glmm_marginal	3.1027553432590698	2.532906724366637	3.620107710236295	779741	48.0		True
+c_igkv_iglv_aho	oas	specific enrichment V28I	glmm_marginal	4.024176590494988	3.665404229263251	4.394586974808625	846763	52.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	True
+a_igkv_only_primary	oas	specific enrichment Y32F	clone_pooled	1.3048565382098476	1.2020211043887878	1.4724756844366935	741394	41.0		
+b_igkv_iglv_imgt	oas	specific enrichment Y32F	clone_pooled	1.429130944651685	1.3003205278890118	1.608293808253866	1194802	51.0		True
+c_igkv_iglv_aho	oas	specific enrichment Y32F	clone_pooled	1.429130944651685	1.3003205278890118	1.608293808253866	1194802	51.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	True
+a_igkv_only_primary	oas	specific enrichment Y32F	donor_balanced	1.4627839895612424	1.1420830571705067	1.848115199007346	741394	41.0		
+b_igkv_iglv_imgt	oas	specific enrichment Y32F	donor_balanced	1.692836779960303	1.3949257261182255	2.0580313777480823	1194802	51.0		True
+a_igkv_only_primary	oas	specific enrichment Y32F	glmm_marginal	1.400176291733774	1.193963573060138	1.650383653151778	741394	41.0		
+b_igkv_iglv_imgt	oas	specific enrichment Y32F	glmm_marginal	1.599029639089531	1.3597820913091585	1.884256230273602	1194802	51.0		True
+c_igkv_iglv_aho	oas	specific enrichment Y32F	glmm_marginal	1.599029639089531	1.3597820913091585	1.884256230273602	1194802	51.0	OAS only; 23q re-registration of affected IGLV/IGKV1-13 alleles	True
+a_igkv_only_primary	oas	specific joint 28-32 L_bg-stratified MH log OR	mh_L_bg	0.1945323382438781	0.0270032383590883	0.3069880647154471	443268	39.0	n_doubles=3274	
+b_igkv_iglv_imgt	oas	specific joint 28-32 L_bg-stratified MH log OR	mh_L_bg	0.1248512785698945	-0.0085695387443412	0.2572582008006605	593911	40.0	n_doubles=3357	True
+a_igkv_only_primary	oas	specific multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.1853249438199105	0.0221225550405245	0.3272939953744126	443268	39.0	n_doubles=3274	
+b_igkv_iglv_imgt	oas	specific multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.1425828764929557	0.0046303140030513	0.3050414686054086	593911	40.0	n_doubles=3357	True
+a_igkv_only_primary	oas	specific pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.1945323382438781	0.0278388718907184	0.311633099588308	443268	39.0	n_doubles=3274	
+b_igkv_iglv_imgt	oas	specific pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.1248512785698945	-0.0090488574135616	0.2594907874512303	593911	40.0	n_doubles=3357	True
+a_igkv_only_primary	oas	specific pair 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.1853249438199105	0.0261599376170471	0.3332685792062852	443268	39.0	n_doubles=3274	
+b_igkv_iglv_imgt	oas	specific pair 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.1425828764929557	0.0116796350303743	0.3049561538170952	593911	40.0	n_doubles=3357	True
+a_igkv_only_primary	wu	Omi-32 residue share of mutated clones LC28	clone_pooled	44.60431654676259			2692	0.0	percent; n_clones = callable clones; n_mutated = 139	
+b_igkv_iglv_imgt	wu	Omi-32 residue share of mutated clones LC28	clone_pooled	33.87096774193548			4498	0.0	percent; n_clones = callable clones; n_mutated = 186	
+a_igkv_only_primary	wu	Omi-32 residue share of mutated clones LC32	clone_pooled	47.465437788018434			2689	0.0	percent; n_clones = callable clones; n_mutated = 217	
+b_igkv_iglv_imgt	wu	Omi-32 residue share of mutated clones LC32	clone_pooled	39.20595533498759			4492	0.0	percent; n_clones = callable clones; n_mutated = 403	
+a_igkv_only_primary	wu	positional enrichment LC28	clone_pooled	1.701506474273797	1.434420382472685	1.9786368203994689	2692	167.0		
+b_igkv_iglv_imgt	wu	positional enrichment LC28	clone_pooled	1.3285540817610657	1.1421293638335306	1.5204590078188704	4498	183.0		True
+a_igkv_only_primary	wu	positional enrichment LC28	donor_balanced	1.4949480623467917	1.1841502222107565	1.805752563082555	2692	167.0		
+b_igkv_iglv_imgt	wu	positional enrichment LC28	donor_balanced	1.1596039253963997	0.9555050128521644	1.3596296035621382	4498	183.0		True
+a_igkv_only_primary	wu	positional enrichment LC28	glmm_marginal	1.7015065960340217	1.4435255523012218	1.9819790553207928	2692	167.0		
+b_igkv_iglv_imgt	wu	positional enrichment LC28	glmm_marginal	1.328554158845293	1.1387325725140474	1.5139421387423218	4498	183.0		True
+a_igkv_only_primary	wu	positional enrichment LC32	clone_pooled	1.7586997629248498	1.550406978857569	1.996873213471955	2689	167.0		
+b_igkv_iglv_imgt	wu	positional enrichment LC32	clone_pooled	1.9356637402707035	1.7607659486847855	2.1225242877680106	4492	183.0		True
+a_igkv_only_primary	wu	positional enrichment LC32	donor_balanced	1.7884701978136757	1.496944441243336	2.06769557635524	2689	167.0		
+b_igkv_iglv_imgt	wu	positional enrichment LC32	donor_balanced	1.9451588528235173	1.6761590129640496	2.232870482707944	4492	183.0		True
+a_igkv_only_primary	wu	positional enrichment LC32	glmm_marginal	1.758702339358837	1.5431879513130606	1.998838465287191	2689	167.0		
+b_igkv_iglv_imgt	wu	positional enrichment LC32	glmm_marginal	1.9356645236218024	1.760513322648275	2.118250556764651	4492	183.0		True
+a_igkv_only_primary	wu	positional multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.429065898438858	-0.1740972698496569	1.0244687119060745	2689	167.0	n_doubles=25	
+b_igkv_iglv_imgt	wu	positional multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.3596328220398543	-0.1468695106775307	0.9152299191552768	4492	183.0	n_doubles=35	True
+a_igkv_only_primary	wu	positional pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.4943986012356517	-0.0486534397669689	1.040521608845911	2689	167.0	n_doubles=25	
+b_igkv_iglv_imgt	wu	positional pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.4636415798743281	0.0394070226527086	0.9156855092750572	4492	183.0	n_doubles=35	True
+a_igkv_only_primary	wu	specific enrichment V28I	clone_pooled	5.347404634429005	4.287170346565991	6.696172743195923	1177	139.0		
+b_igkv_iglv_imgt	wu	specific enrichment V28I	clone_pooled	3.953719043797214	3.062342781886817	4.901181624925958	1829	151.0		True
+a_igkv_only_primary	wu	specific enrichment V28I	donor_balanced	5.7715752292150215	3.800744931661068	7.647687936420476	1177	139.0		
+b_igkv_iglv_imgt	wu	specific enrichment V28I	donor_balanced	3.792566733001901	2.425261161782789	5.161257831805206	1829	151.0		True
+a_igkv_only_primary	wu	specific enrichment V28I	glmm_marginal	5.347405776870732	4.235273019718205	6.62205841200818	1177	139.0		
+b_igkv_iglv_imgt	wu	specific enrichment V28I	glmm_marginal	3.953719638188709	3.105102628182508	4.953126036050019	1829	151.0		True
+a_igkv_only_primary	wu	specific enrichment Y32F	clone_pooled	3.3781817192689063	2.748763351341626	4.122418149606262	2096	155.0		
+b_igkv_iglv_imgt	wu	specific enrichment Y32F	clone_pooled	3.3566627379964564	2.9198480303831778	3.842310068591432	3237	171.0		True
+a_igkv_only_primary	wu	specific enrichment Y32F	donor_balanced	3.0092358011323017	2.2533053028412597	3.909639366008373	2096	155.0		
+b_igkv_iglv_imgt	wu	specific enrichment Y32F	donor_balanced	3.3061543109173432	2.645370613962076	4.048023919863708	3237	171.0		True
+a_igkv_only_primary	wu	specific enrichment Y32F	glmm_marginal	3.422586595851436	2.774093244927693	4.230541443793019	2096	155.0		
+b_igkv_iglv_imgt	wu	specific enrichment Y32F	glmm_marginal	3.356664145948716	2.9073815301658814	3.874910110839185	3237	171.0		True
+a_igkv_only_primary	wu	specific joint 28-32 L_bg-stratified MH log OR	mh_L_bg	0.0822252272741927	-1.229565646798214	0.9975347020152314	967	131.0	n_doubles=4	
+b_igkv_iglv_imgt	wu	specific joint 28-32 L_bg-stratified MH log OR	mh_L_bg	-0.048081051883684	-1.3385947693231952	0.814638981407561	1272	137.0	n_doubles=4	True
+a_igkv_only_primary	wu	specific multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.0139157553169134	-1.500059255268803	1.1074435704695114	967	131.0	n_doubles=4	
+b_igkv_iglv_imgt	wu	specific multivariate 28-32 offset-Ising J (log odds)	offset_ising_L_bg	-0.0957392859622152	-1.6844284058844743	0.9645441669462412	1272	137.0	n_doubles=4	True
+a_igkv_only_primary	wu	specific pair 28-32 L_bg-stratified MH log OR	mh_L_bg	0.0822252272741927	-1.238058352398443	0.95733888242016	967	131.0	n_doubles=4	
+b_igkv_iglv_imgt	wu	specific pair 28-32 L_bg-stratified MH log OR	mh_L_bg	-0.048081051883684	-1.6087142975414974	0.9649466830780984	1272	137.0	n_doubles=4	True
+a_igkv_only_primary	wu	specific pair 28-32 offset-Ising J (log odds)	offset_ising_L_bg	0.0139157553169134	-1.661061137550243	1.0782424671708546	967	131.0	n_doubles=4	
+b_igkv_iglv_imgt	wu	specific pair 28-32 offset-Ising J (log odds)	offset_ising_L_bg	-0.0957392859622152	-1.6393269166814692	0.946359629779828	1272	137.0	n_doubles=4	True

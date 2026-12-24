@@ -241,7 +241,7 @@ def main():
     print("=" * 80)
 
     # Load raw dataset
-    raw_df = pd.read_csv(os.path.join(RAW_DATA_DIR, EPISTASIS_CSV))
+    raw_df = pd.read_csv(os.path.join(RAW_DATA_DIR, EPISTASIS_CSV), dtype={GENO_COL: str})
     raw_df, L = load_and_normalize_genos(raw_df, GENO_COL)
     if POS4_COL not in raw_df.columns:
         raise KeyError(f"'{POS4_COL}' not found in {EPISTASIS_CSV}")
@@ -265,7 +265,7 @@ def main():
         stem = (base
                 .replace(f"{ANTIGEN}_epistasis_linearized_", "")
                 .replace(f"_{ENCODING}.csv", ""))
-        df_t, _ = load_and_normalize_genos(pd.read_csv(fpath), GENO_COL)
+        df_t, _ = load_and_normalize_genos(pd.read_csv(fpath, dtype={GENO_COL: str}), GENO_COL)
         if PHENO_COL not in df_t.columns:
             raise KeyError(f"'{PHENO_COL}' not found in {fpath}")
         df_m = raw_df[[GENO_COL, POS4_COL]].merge(

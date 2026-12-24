@@ -1,0 +1,234 @@
+side	VH_rep	old_rep_entry	old_value	ab	reason	new_rep_entry	new_value	new_role
+both	4LRI_C	7LBG	0.629	G00263				
+old_only	3CFK_I	1Y0L	0.2525	G00399	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+old_only	3DIF_B	4I2X	0.8395	G00448	not in pair table (role=nan)			
+old_only	8DKF_H	8DP1	0.399	G00586	not in pair table (role=nan)			
+both	6AZX_C	5BK0	0.7064999999999999	G00630				
+both	7RPT_A	7RPU	0.47	G00636				
+both	8DY4_A1	5HI3	0.435	G00707				
+both	5WHJ_H	5WHK	0.771	G00674				
+both	3HI5_H	3HI6	1.0555	G00690				
+old_only	9V5N_C1	9V5N	0.2229999999999999	G00718	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+old_only	8H3B_A1	8H3C	1.126	G00719	all pairs excluded: partner_at_unbound_paratope			
+old_only	5BK5_B	5BK5	1.362	G00722	now classified germline/UCA (a|b) -> excluded from background by design [intermediate]			
+both	5IHZ_E	5IG7	0.4515	G00735				
+both	3GJE_B	3GJF	0.405	G00740				
+both	7DUN_H	7DHA	0.556	G00763				
+both	6UTE_A	6UTE	0.342	G00802				
+both	7ZFF_H	8CBF	0.207	G00818				
+old_only	9QR9_A	8PUL	0.736	G01037	not in pair table (role=nan)			
+old_only	6WLA_B	6WLA	0.44	G01053	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+old_only	9DQ5_J	8DS7	0.714	G01148	not in pair table (role=nan)			
+both	1RZ8_B	2NY1	0.204	G03338				
+both	4O5L_H	4O58	0.38	G01193				
+both	9ULN_A	9ULL	0.393	G01227				
+both	3MLT_I	3MLR	0.479	G01232				
+both	6WGK_E	6WGL	0.502	G01257				
+both	6N32_H	4RBP	0.2455	G01337				
+both	6PE9_A	6PE9	0.3115	G01390				
+old_only	6APC_H	8VS7	0.403	G01417	now classified germline/UCA (a|b) -> excluded from background by design			
+both	9NQ3_A	9NQZ	0.42	G01442				
+both	9PZI_B	9PZI	0.254	G01567				
+both	6VI2_B	6VI1	0.5655	G01588				
+old_only	6MY4_H	6MY4	0.628	G01598	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	1JPT_H	1JPS	0.504	G01609				
+both	8VU4_B	8VUI	0.352	G01639				
+both	6U8C_D	5BJZ	2.7699999999999996	G01641				
+both	8JEP_C	8JEL	0.59	G01758				
+both	8VK2_C	8VK1	0.354	G01798				
+both	7JXD_C	7JVC	0.666	G01830				
+both	3TNN_C	4H8W	0.258	G01844				
+both	3EO9_H	3EOA	0.4415	G01940				
+both	5WUV_H	5WUX	0.66	G01951				
+old_only	6DWC_B	7QXD	0.326	G01980	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	4JFY_H	4JFX	0.713	G02009				
+both	7WS1_K	7WS0	0.239	G02050				
+both	1DFB_H	7N08	0.686	G02065				
+both	4UT7_H	8CXI	0.472	G02109				
+both	4ZYK_H	7MPG	0.804	G02155				
+both	5XAJ_A	5XAJ	0.29	G02156				
+both	9I4E_H	9RII	0.416	G02249				
+both	4YHP_A	4YHY	0.5115000000000001	G02264				
+old_only	9Q0P_A	6BLA	0.727	G05294	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	5UR8_A	5O14	0.3805	G02275				
+both	7SJM_H	7SJP	1.549	G02293				
+both	4WUK_H	5UGY	0.359	G02299				
+both	1RZ7_H	4DVR	0.678	G02329				
+both	4HQQ_H	4HPO	0.268	G02347				
+old_only	7N3E_H	7R8M	1.4115	G02366	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	4RIR_H	4RIS	0.423	G02369	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	5I1J_H	5I1L	0.435	G02374	now classified germline/UCA (a|b) -> excluded from background by design			
+both	3HMW_H	3HMX	0.576	G02385				
+both	7RE9_H	7RE7	0.497	G02414				
+old_only	8R3W_A1	9KEP	0.739	G02424	all pairs excluded: partner_at_unbound_paratope			
+old_only	6RCO_A	6RCO	0.199	G02425	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	5XAJ_E	5XAJ	0.076	G02432				
+both	9MZ9_B	9MZ8	0.157	G02459				
+both	6E65_H	6E63	0.7355	G02470				
+both	9I45_H	9RIR	0.301	G02500				
+both	6W7Y_A	7LOP	1.984	G03032				
+both	6RLM_O	6RLO	0.22	G02520				
+both	4HIE_B	4HIJ	0.366	G02614				
+both	6WOS_H	6UYF	0.748	G02619				
+both	4RQQ_B	9D1W	0.674	G02672				
+both	3MUG_L	4DQO	0.326	G02700				
+both	4TOY_H	5V7J	1.051	G02721				
+old_only	1MIM_H	3IU3	0.566	G02969	not in pair table (role=nan)			
+both	4YAQ_A	8FK5	0.419	G03046				
+both	4DN3_H	4DN4	1.383	G03117				
+both	8AWL_H	8AWM	0.417	G03142				
+both	7RQP_A	7RQR	2.341	G03206				
+both	6MEF_H	6UYD	1.6635	G06166				
+both	7L79_A	7LG6	0.446	G03249				
+both	7S8G_h	7TYV	0.692	G03417				
+old_only	6XRJ_H	6VTU	0.508	G03870	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	6OKQ_A	6OKP	0.815	G04003				
+old_only	6DWI_F	6DWI	0.253	G04130	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+old_only	6FFJ_A1	6S2I	0.471	G04237	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+old_only	1D5B_H	1AXS	0.4945	G03333	not in pair table (role=nan)			
+old_only	2RCS_H	1AJ7	0.386	G04298	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	1HKL_H	1GAF	0.272	G04299	same antibody present in new background (representative/key differs)			
+both	2G75_C	2DD8	0.391	G04345				
+both	5Y9K_H	5Y9J	1.856	G04348				
+both	3O11_B	5W3P	0.532	G04377				
+both	9I4B_A	9RIP	0.495	G04861				
+both	3G6A_H	3G6D	0.342	G04862				
+old_only	8GV0_C	8GUZ	2.5330000000000004	G04890	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	9Z5H_C	9Z5H	0.703	G04938				
+old_only	6XUL_E	6XUN	0.155	G05028	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	1DEE_B	1DEE	0.0839999999999999	G05047				
+both	7WVI_C	7WVG	0.337	G05066				
+both	6PZH_H	6PZW	0.252	G05078				
+both	9NOA_A	9DST	0.397	G05081				
+both	4HH9_B	4HHA	0.397	G05105				
+both	7SN1_H	7SN3	0.987	G05161				
+both	4ERS_H	5XEZ	0.498	G05163				
+both	5BVJ_D	4G6J	0.246	G05175				
+both	8SHV_H	8SHW	0.235	G05195				
+old_only	5Y2M_I	5Y2L	0.153	G05204	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	6DCV_B	6DCW	0.417	G05226				
+both	5CD3_G	5CD5	0.433	G05243				
+old_only	6ANI_H	6ANI	0.189	G05285	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	5TPL_H	8SAY	0.326	G05305				
+both	6FG1_H	4IRZ	0.458	G05370				
+both	6MEG_H	6MEJ	0.405	G05387				
+both	6WS6_E	8HWS	0.594	G06249				
+both	9MJ6_E	9MII	0.44	G05405				
+both	9Z1G_K	8SDF	0.7075	G05416				
+both	4YHN_F	4YHO	0.253	G05426				
+both	4YGV_F	4YHI	0.6445000000000001	G05427				
+both	9MJD_M	9MID	0.431	G05432				
+old_only	6OC7_H	6NFC	0.322	G05458	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	5F7E_H	5FEC	0.619	G05460	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	4JDV_A	5IGX	0.345	G05468	now classified germline/UCA (a|b) -> excluded from background by design [intermediate]			
+old_only	4IML_A	4IMK	0.25	G05472	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+old_only	8EK6_H	9AZR	0.482	G05477	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	7WC0_H	7WCD	0.846	G05478	now classified germline/UCA (a|b) -> excluded from background by design			
+both	7JXE_H	7R6W	0.537	G05492				
+old_only	5VR9_A	5VSI	0.764	G05506	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+old_only	9GFG_C	9GFG	0.211	G05515	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	7DF1_E	7DF1	0.1865	G05541	now classified germline/UCA (a|b) -> excluded from background by design			
+both	6BTJ_H	6MLM	1.059	G05548				
+old_only	6WYR_H	6WYR	0.442	G05554	"no real-antigen bound entry <=3.5 A under the new rule (old bound entries were additive/ion/glycan-only ""antigens"" or >3.5 A after clustering)"			
+both	9MJC_E	9MIC	0.266	G05555				
+both	9I3X_B	9RIQ	0.431	G05558				
+both	1HZH_H	1N0X	0.5585	G05575				
+both	6RCS_A	8RZ0	0.4215	G05590				
+both	4NRX_D	4NRX	0.196	G05607				
+both	4JZN_A	4JZN	0.382	G05627				
+both	9VXL_B	8BYU	0.092	G05630				
+both	9IA4_B	9IA3	3.613	G05651				
+both	5C2B_H1	5CBE	1.6035	G05690				
+both	9PUK_A	9PUO	0.487	G05696				
+old_only	5I16_B	5I16	2.333	G05697	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	6O41_B	6O42	0.931	G05702	now classified germline/UCA (a|b) -> excluded from background by design			
+old_only	4LRN_H	4M8Q	3.5389999999999997	G05704	now classified germline/UCA (a|b) -> excluded from background by design			
+both	6AL4_B	6AL5	0.393	G05738				
+both	3NFS_H	3NFP	0.6619999999999999	G05752				
+both	5VKK_A	5VL3	0.8995	G05753				
+both	4FQH_A	4FQI	1.206	G05756				
+both	3QEG_H	6W4M	0.469	G05773				
+both	6MEE_C	6MEH	0.566	G05779				
+both	4JHA_H	6S3D	0.3755	G05782				
+both	9MK4_C	9MJ3	0.332	G05793				
+both	6MFJ_A	6MFP	0.5435000000000001	G05810				
+both	8TFE_C	8THZ	0.765	G05825				
+both	31YN_H	5OTJ	0.7145	G05832				
+both	5TQA_A	6CBP	0.481	G05842				
+old_only	7N04_H	7N05	0.297	G05881	not in pair table (role=background)			
+both	4PY7_I	4PY8	0.432	G05887				
+both	4GXV_I	4GXU	0.4605	G05895				
+both	7XQ8_v	4LST	0.487	G05896				
+both	8U70_J	8U1P	0.974	G05902				
+both	8Z95_H	8Z95	0.243	G05941				
+both	7YD3_E	7Y8J	0.343	G00045				
+both	5DK3_G	5GGS	0.3239999999999999	G05967				
+both	9MJI_H	9MIF	0.258	G05990				
+both	3LMJ_H	3LQA	3.285	G05992				
+both	3EYO_B	3EYF	0.5525	G06010				
+both	9ECX_C	9MI3	4.356	G06017				
+both	3W9D_C	3W9E	1.078	G06073				
+both	4NUG_H	6DCQ	0.6575	G06104				
+both	1RHH_B	2B4C	1.079	G06168				
+new_only	3INU			G00638	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	5HJ3	0.3249999999999999	background
+new_only	6SRV			G00664	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6SRV	0.491	background
+new_only	6SRX			G00666	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6SS2	1.05	background
+new_only	6SS5			G00709	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6SS6	0.94	background
+new_only	8Y57			G00724	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	8Y57	1.165	background
+new_only	6HKG			G00725	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	9OST	0.347	background
+new_only	4NKI			G00727	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	5GRJ	1.762	background
+new_only	9DS3			G00765	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	9DS1	0.259	background
+new_only	6QCU			G00768	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6QD7	0.845	background
+new_only	6SS0			G00784	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6SS4	0.368	background
+new_only	6PE7			G01389	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6PE8	0.58	background
+new_only	4FZ8			G01418	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6OEJ	0.6355	background
+new_only	5TDO			G01605	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	4HKZ	0.711	background
+new_only	5U3D			G01608	old set D but not main layer (7a/7b/7e screens: paired-only, <=3.5 A, partner at paratope)	5U6A	0.249	background
+new_only	7KGU			G01659	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6UJ9	2.37	background
+new_only	8EEZ			G01785	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	8EE8	0.1865	background
+new_only	5VZX			G01821	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	5VZY	0.613	background
+new_only	4LLY			G01851	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	9L1S	0.495	background
+new_only	8TV2			G01872	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	8TV1	0.972	background
+new_only	8TS5			G01878	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	8TRS	2.136	background
+new_only	3P0V			G01888	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	3P0Y	0.417	background
+new_only	6PHH			G02002	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6PHC	0.2345	background
+new_only	6CR1			G02046	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	3WD5	0.217	background
+new_only	7K8O			G02159	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7K8S	0.81	background
+new_only	5WK2			G02365	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	5WK3	0.4	background
+new_only	4HWE			G02381	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	4HWB	0.372	background
+new_only	3QCT			G02392	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	3QCU	0.8075	background
+new_only	1RZF			G02455	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6U0L	0.709	background
+new_only	9I42			G02456	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	9RIK	1.235	background
+new_only	6O3D			G02462	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6O3J	0.3299999999999999	mature_lineage
+new_only	3S34			G02467	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	3S37	0.729	background
+new_only	6AVN			G02546	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6B0N	0.57	background
+new_only	6O3K			G02611	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6O3L	0.398	mature_lineage
+new_only	4PTT			G02639	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	4PTU	0.345	background
+new_only	5I8E			G02708	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6UCF	0.47	background
+new_only	3U36			G03045	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	3U2S	0.2175	background
+new_only	3MXV			G04410	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	8Z3A	0.247	background
+new_only	7UQC			G04650	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7K7R	0.5385	background
+new_only	7KE1			G04947	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7KET	0.255	background
+new_only	5GGQ			G05052	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	5WT9	0.461	background
+new_only	6CNR			G05055	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6CO3	0.19	background
+new_only	7UYL			G05101	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7UYM	0.232	background
+new_only	7K8R			G05134	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7K8Z	0.3219999999999999	background
+new_only	5GGU			G05155	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	5GGV	0.311	background
+new_only	6JC2			G05169	old set D but not main layer (7a/7b/7e screens: paired-only, <=3.5 A, partner at paratope)	7ELX	0.6895	background
+new_only	8PPM			G05177	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	8C7M	0.2714999999999999	background
+new_only	6J9O			G05203	old search found the VH but it was dropped later (numbering/same-entry/contact selection); new run keeps it	5Y2L	0.599	background
+new_only	3X3G			G05315	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	3X3F	0.366	background
+new_only	5V7U			G05333	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6H06	0.3115	background
+new_only	4YHL			G05428	old search found the VH but it was dropped later (numbering/same-entry/contact selection); new run keeps it	4YHM	1.099	background
+new_only	5NHW			G05508	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	5NGV	0.577	background
+new_only	7JMX			G05544	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7LM8	0.363	background
+new_only	6DC4			G05599	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	6DC5	0.475	background
+new_only	6NOU			G05741	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	9SG2	0.53	background
+new_only	3EO0			G05744	old set D but not main layer (7a/7b/7e screens: paired-only, <=3.5 A, partner at paratope)	4KXZ	0.7935	background
+new_only	4LLV			G05806	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	4XCF	1.8	mature_lineage
+new_only	4OSU			G05817	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7KDD	0.534	background
+new_only	6BJZ			G05836	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	6W9G	0.348	background
+new_only	5JXA			G05845	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	3SE8	0.471	background
+new_only	7K3Q			G05924	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	7R6X	0.461	background
+new_only	3U7W			G06008	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound export; antibody has no unbound entry in that export or fails old chain QC)	3U7Y	0.427	background
+new_only	6QF9			G06021	old: ambiguous bound-chain match (32 VH excluded); new clustering assigns the chain to one antibody	6QB3	0.251	background

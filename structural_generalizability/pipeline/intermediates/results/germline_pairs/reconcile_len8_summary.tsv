@@ -1,0 +1,12 @@
+side	reason2	n
+both		128
+new_only	VH not in the old set-D distinct-VH table (old set D = SAbDab unbound 	49
+new_only	old search found the VH but it was dropped later (numbering/same-entry	2
+new_only	old set D but not main layer (7a/7b/7e screens: paired-only, <=3.5 A, 	3
+new_only	old: ambiguous bound-chain match (32 VH excluded); new clustering assi	8
+old_only	all pairs excluded: partner_at_unbound_paratope	2
+old_only	no real-antigen bound entry <=3.5 A under the new rule (old bound entr	17
+old_only	not in pair table (role=background)	1
+old_only	not in pair table (role=nan)	6
+old_only	now classified germline/UCA (a|b) -> excluded from background by desig	16
+old_only	same antibody present in new background (representative/key differs)	1

@@ -1,0 +1,19 @@
+chain	scope	item_type	imgt_pos	dest_aa	quantity	estimator	estimate	ci_low	ci_high	ci_method
+HC	broad	pos	36		replacement	clone_pooled	2.3544329076938086	2.3116862379513248	2.4009138416197398	donor_bootstrap
+HC	broad	pos	36		replacement	glmm_marginal	2.3454406183646626	2.295665616748948	2.395393486256818	donor_bootstrap(refit,B=2000)
+HC	broad	pos	56		replacement	clone_pooled	0.7794710035867896	0.7488781182303019	0.812556730220144	donor_bootstrap
+HC	broad	pos	56		replacement	glmm_marginal	0.7831730359216859	0.7524922779205355	0.8197289615891894	donor_bootstrap(refit,B=2000)
+HC	broad	pos	63		replacement	clone_pooled	1.4929293922609788	1.456759258298651	1.524301826021829	donor_bootstrap
+HC	broad	pos	63		replacement	glmm_marginal	1.464697019935085	1.4249963271579584	1.5048729073804308	donor_bootstrap(refit,B=2000)
+HC	broad	pos	66		replacement	clone_pooled	1.7847596890623951	1.7340963707302002	1.832103069356555	donor_bootstrap
+HC	broad	pos	66		replacement	glmm_marginal	1.777205224216948	1.730401234325069	1.8202567708095672	donor_bootstrap(refit,B=2000)
+HC	broad	pos	96		replacement	clone_pooled	1.1822924631717953	1.1245044522365621	1.2324476128695565	donor_bootstrap
+HC	broad	pos	96		replacement	glmm_marginal	1.1596481767518154	1.0986618106267976	1.2124051003652658	donor_bootstrap(refit,B=2000)
+HC	broad	sub	36	N	specific	clone_pooled	2.483968347375877	2.363032952740447	2.6067711925543025	donor_bootstrap
+HC	broad	sub	36	N	specific	glmm_marginal	2.434062389229801	2.3345018623225373	2.528677793290897	donor_bootstrap(refit,B=2000)
+HC	broad	sub	63	G	specific	clone_pooled	2.0037638327732625	1.8683805488857081	2.1560556293986517	donor_bootstrap
+HC	broad	sub	63	G	specific	glmm_marginal	2.009545840061406	1.8562350967949688	2.189958613581634	donor_bootstrap(refit,B=2000)
+HC	broad	sub	66	F	specific	clone_pooled	2.509296407479209	2.3076467964390375	2.6915698835150983	donor_bootstrap
+HC	broad	sub	66	F	specific	glmm_marginal	2.4267338501778997	2.260213355293575	2.609807209857561	donor_bootstrap(refit,B=2000)
+HC	broad	sub	96	V	specific	clone_pooled	1.2754154867377938	1.1913951512979288	1.3478704381328577	donor_bootstrap
+HC	broad	sub	96	V	specific	glmm_marginal	1.230343278588268	1.1555571279843402	1.2927851789047358	donor_bootstrap(refit,B=2000)

@@ -1,0 +1,25 @@
+se,k,statement,n_measured,n_point,n_nonoverlap,pct_nonoverlap
+reported,1.0,worse expression than germline,8149,4947,1296,0.1590379187630384
+reported,1.0,more polyreactive than germline,8126,3365,119,0.014644351464435146
+reported,1.0,better BA.1 affinity than germline,7036,6719,6682,0.94968732234224
+reported,1.0,"better BA.1 affinity, worse expression",7036,4110,1031,0.14653212052302445
+reported,1.0,"better BA.1 affinity, worse specificity (higher PSR)",7002,2620,90,0.012853470437017995
+reported,1.0,"better specificity (lower PSR), worse expression",8096,2852,193,0.023838932806324112
+reported,1.96,worse expression than germline,8149,4947,522,0.06405693950177936
+reported,1.96,more polyreactive than germline,8126,3365,3,0.00036918533103618014
+reported,1.96,better BA.1 affinity than germline,7036,6719,6620,0.9408754974417283
+reported,1.96,"better BA.1 affinity, worse expression",7036,4110,384,0.054576463899943146
+reported,1.96,"better BA.1 affinity, worse specificity (higher PSR)",7002,2620,2,0.00028563267637817766
+reported,1.96,"better specificity (lower PSR), worse expression",8096,2852,7,0.0008646245059288538
+floored,1.0,worse expression than germline,8149,4947,1140,0.1398944655785986
+floored,1.0,more polyreactive than germline,8126,3365,73,0.008983509721880384
+floored,1.0,better BA.1 affinity than germline,7036,6719,6682,0.94968732234224
+floored,1.0,"better BA.1 affinity, worse expression",7036,4110,896,0.1273450824332007
+floored,1.0,"better BA.1 affinity, worse specificity (higher PSR)",7002,2620,50,0.007140816909454442
+floored,1.0,"better specificity (lower PSR), worse expression",8096,2852,140,0.017292490118577076
+floored,1.96,worse expression than germline,8149,4947,431,0.05288992514418947
+floored,1.96,more polyreactive than germline,8126,3365,1,0.00012306177701206005
+floored,1.96,better BA.1 affinity than germline,7036,6719,6620,0.9408754974417283
+floored,1.96,"better BA.1 affinity, worse expression",7036,4110,313,0.04448550312677658
+floored,1.96,"better BA.1 affinity, worse specificity (higher PSR)",7002,2620,0,0.0
+floored,1.96,"better specificity (lower PSR), worse expression",8096,2852,2,0.00024703557312252963

@@ -1,0 +1,11 @@
+name: bli
+# Reconstructed in Phase 6 from the imports of tm_bar_plot_2.ipynb (numpy, pandas, matplotlib, pathlib); the original environment (kernel "Python (BLI)", Python 3.11.15) was not preserved,
+# so versions are not pinned. The notebook also runs unchanged in the repository environment (root environment.yml; verified in Phase 4).
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - ipykernel

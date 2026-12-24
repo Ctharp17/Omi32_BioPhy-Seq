@@ -1,0 +1,843 @@
+kind	label	n_numbered	aa_23	aa_41	aa_104	n_duplicate_positions	n_nonmonotonic	n_fit_positions	window_missing	n_vs_fullvh_compared	n_vs_fullvh_disagree	n_vs_fullvh_disagree_fit_or_window	flags	fails	numbering_status	crosswalk_ok
+chain	1AD9_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1AQK_H	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	1B4J_H	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	1D5B_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1DEE_B	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	1DFB_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	1DQL_H	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	1FGV_H	120	C	W	C	0	0	76		120.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1FVC_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1FVC_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1FVD_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1FVD_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1FVE_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1FVE_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	1HKL_H	114	C	W	C	0	0	76		114.0	0.0	0.0			pass	
+chain	1HZH_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	1HZH_K	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	1IGM_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	1JPT_H	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	1JV5_B	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	1L7I_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	1MIM_H	115	C	W	C	0	0	74		115.0	0.0	0.0			pass	
+chain	1OPG_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	1RHH_B	129	C	W	C	0	0	74		129.0	0.0	0.0			pass	
+chain	1RHH_D	129	C	W	C	0	0	74		129.0	0.0	0.0			pass	
+chain	1RZ7_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	1RZ8_B	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	1RZ8_D	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	1RZI_B	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1RZI_D	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1RZI_F	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1RZI_H	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1RZI_J	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1RZI_L	115	C	W	C	0	0	76		115.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1RZI_N	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1RZI_P	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	1T04_B	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	1T04_D	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	1T3F_B	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	1UWE_H	115	C	W	C	0	0	74		115.0	0.0	0.0			pass	
+chain	1UWE_V	115	C	W	C	0	0	74		115.0	0.0	0.0			pass	
+chain	1UWE_Y	115	C	W	C	0	0	74		115.0	0.0	0.0			pass	
+chain	1VGE_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	1WT5_A	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	1WT5_B	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	1ZA6_B	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	1ZA6_D	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	1ZA6_F	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	1ZA6_H	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	2A9M_A1	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	2D7T_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	2FB4_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	2FGW_H	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	2FJF_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_F	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_I	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_K	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_N	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_P	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_R	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_T	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_V	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2FJF_X	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	2G75_A	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	2G75_C	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	2HFF_B	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	2HFF_H	118	C	W	C	0	0	76		118.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	2IG2_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	2RCS_H	114	C	W	C	0	0	76		114.0	0.0	0.0			pass	
+chain	2VXV_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	2VYR_I	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	2VYR_K	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	2VYR_L	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	31VY_H	120	C	W	C	0	0	75		120.0	0.0	0.0			pass	
+chain	31XJ_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	31YN_H	120	C	W	C	0	0	75		120.0	0.0	0.0			pass	
+chain	37II_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	3AUV_A2	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3B9V_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3B9V_B	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	3B9V_C	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3B9V_D	117	C	W	C	0	0	76		117.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	3BDY_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	3CFJ_B	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFJ_F	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFJ_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_B	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_D	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_F	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_I	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_K	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_N	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3CFK_P	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	3D69_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	3D69_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	3DGG_B	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3DGG_D	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3DIF_B	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3DIF_D	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3EO9_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	3EYO_B	119	C	W	C	0	0	76		119.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3EYO_D	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	3EYQ_D	118	C	W	C	0	0	76		118.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3F12_B	116	C	W	C	0	0	75		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3F12_D	117	C	W	C	0	0	76		117.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3FZU_C	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	3FZU_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	3G6A_B	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	3G6A_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	3GIZ_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	3GJE_B	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3GJE_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3HI5_H	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	3HMW_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3JUY_A1	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	3KYM_B	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3KYM_D	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3KYM_F	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3KYM_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3KYM_J	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3KYM_L	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3KYM_N	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3KYM_P	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3LMJ_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	3LRS_A	123	C	W	C	0	0	76		123.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3LRS_C	127	C	W	C	0	0	76		127.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	3LRS_E	127	C	W	C	0	0	76		127.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	3LRS_H	123	C	W	C	0	0	76		123.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3MLT_E	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	3MLT_I	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	3MME_A	137	C	W	C	0	0	76		137.0	0.0	0.0			pass	
+chain	3MME_C	123	C	W	C	0	0	76		123.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3MME_H	137	C	W	C	0	0	76		137.0	0.0	0.0			pass	
+chain	3MUG_B	135	C	W	C	0	0	75		135.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3MUG_D	135	C	W	C	0	0	75		135.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3MUG_F	135	C	W	C	0	0	75		135.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3MUG_H	135	C	W	C	0	0	75		135.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3MUG_J	135	C	W	C	0	0	75		135.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3MUG_L	135	C	W	C	0	0	75		135.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3N9G_H	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	3NFS_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	3O11_B	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	3O11_H	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	3PIQ_A	120	C	W	C	0	0	75		120.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3PIQ_C	129	C	W	C	0	0	75		129.0	0.0	0.0			pass	
+chain	3PIQ_E	120	C	W	C	0	0	75		120.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3PIQ_G	129	C	W	C	0	0	75		129.0	0.0	0.0			pass	
+chain	3PIQ_H	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	3PIQ_J	129	C	W	C	0	0	75		129.0	0.0	0.0			pass	
+chain	3Q6F_B	128	C	W	C	0	0	76		128.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	3Q6F_D	128	C	W	C	0	0	76		128.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	3Q6F_F	128	C	W	C	0	0	76		128.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	3Q6F_H	128	C	W	C	0	0	76		128.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	3Q6F_J	128	C	W	C	0	0	76		128.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	3Q6F_L	128	C	W	C	0	0	76		128.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	3QEG_H	122	C	W	C	0	0	75		122.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	3RPI_A	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	3RPI_H	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	3TNN_C	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	3U0W_H	113	C	W	C	0	0	76		113.0	0.0	0.0			pass	
+chain	3U46_A	133	C	W	C	0	0	76		133.0	0.0	0.0			pass	
+chain	3U46_H	133	C	W	C	0	0	76		133.0	0.0	0.0			pass	
+chain	3U4B_H	133	C	W	C	0	0	76		133.0	0.0	0.0			pass	
+chain	3U6R_A	126	C	W	C	0	0	76		125.0	4.0	4.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=4	fail	
+chain	3UPC_E	113	C	W	C	0	0	74		113.0	0.0	0.0			pass	
+chain	3UPC_F	113	C	W	C	0	0	74		113.0	0.0	0.0			pass	
+chain	3UPC_J	113	C	W	C	0	0	74		113.0	0.0	0.0			pass	
+chain	3W9D_A	121	C	W	C	0	0	75		121.0	0.0	0.0			pass	
+chain	3W9D_C	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	3ZHD_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4BUH_B1	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	4D9L_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4D9L_I	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4D9L_J	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4D9L_K	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4DN3_H	117	C	W	C	0	0	74		117.0	0.0	0.0			pass	
+chain	4EOW_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4ERS_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	4EVN_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4EVN_C	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4EVN_E	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4EVN_G	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4EVN_I	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4EVN_K	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4EVN_M	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4EVN_O	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4F57_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	4F58_I	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	4F58_J	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	4FNL_I	137	C	W	C	0	1	75		137.0	0.0	0.0		nonmonotonic_pairs=1	fail	
+chain	4FQH_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4FQL_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4FZE_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	4GW4_A	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	4GW4_H	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	4GXV_H	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	4GXV_I	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	4HFW_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	4HH9_B	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	4HH9_D	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	4HIE_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	4HK0_A	119	C	W	C	0	0	76		119.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4HK0_C	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HK3_J	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HKB_A	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HKB_C	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HKB_E	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HKB_G	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HKB_I	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HKB_J	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4HQQ_H	119	C	W	C	0	0	76		119.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4IMK_A	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	4IML_A	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	4IML_H	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	4JDV_A	124	C	W	C	0	0	75		124.0	0.0	0.0			pass	
+chain	4JFX_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	4JFY_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	4JFY_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	4JHA_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4JZN_A	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	4JZN_C	103	C	W	C	0	0	66		103.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4K7P_Y	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	4K8R_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	4KQ3_H	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	4KV5_E1	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	4KY1_H	120	C	W	C	0	0	75		120.0	0.0	0.0			pass	
+chain	4LLU_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4LLV_E	121	C	W	C	0	0	73		121.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	4LLY_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4LLY_C	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4LRI_C	127	C	W	C	0	0	75		127.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4LRI_P	128	C	W	C	0	0	76		128.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	4LRN_H	114	C	W	C	0	0	74		114.0	5.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=5		flag	
+chain	4M6M_H	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	4M6N_H	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	4NHG_A	114	C	W	C	0	0	73		114.0	4.0	1.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	4NHG_D	114	C	W	C	0	0	73		114.0	4.0	1.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	4NHG_E	114	C	W	C	0	0	73		114.0	4.0	1.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	4NHG_H	114	C	W	C	0	0	73		114.0	4.0	1.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	4NHG_I	114	C	W	C	0	0	73		114.0	4.0	1.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	4NHG_M	114	C	W	C	0	0	73		114.0	4.0	1.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	4NM4_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4NM4_I	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4NRX_D	124	C	W	C	0	0	76		124.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4NRY_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	4NRY_H	122	C	W	C	0	0	76		122.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4NUG_H	135	C	W	C	0	0	76		135.0	0.0	0.0			pass	
+chain	4NUJ_B	127	C	W	C	0	0	76		106.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	4NWU_H	128	C	W	C	0	0	75		128.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	4NYL_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4NYL_C	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4NYL_E	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4NYL_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4NZT_H	120	C	W	C	0	0	75		120.0	0.0	0.0			pass	
+chain	4O5L_H	131	C	W	C	0	0	76		131.0	0.0	0.0			pass	
+chain	4OCR_H	130	C	W	C	0	0	76		105.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	4OCS_H	134	C	W	C	0	0	76		134.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4OCW_H	140	C	W	C	0	0	76		140.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	4OD1_H	141	C	W	C	0	0	75		141.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	4OD3_H	132	C	W	C	0	0	75		132.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4ODH_H	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	4ORG_A	135	C	W	C	0	0	75		135.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4ORG_C	136	C	W	C	0	0	75		136.0	0.0	0.0			pass	
+chain	4ORG_E	136	C	W	C	0	0	75		136.0	0.0	0.0			pass	
+chain	4ORG_H	141	C	W	C	0	0	75		141.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	4PY7_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	4PY7_I	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	4RIR_A	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4RIR_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4RQQ_B	138	C	W	C	0	0	74		138.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	4RQQ_D	138	C	W	C	0	0	74		138.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	4RQQ_H	138	C	W	C	0	0	74		138.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	4TOY_H	130	C	W	C	0	0	75		130.0	0.0	0.0			pass	
+chain	4UB0_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	4UOK_A	114	C	W	C	0	0	74		114.0	0.0	0.0			pass	
+chain	4UOM_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	4UT7_H	132	C	W	C	0	0	75		132.0	0.0	0.0			pass	
+chain	4WUK_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	4X4X_A	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	4X4X_C	112	C	W	C	0	0	75		112.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4XBP_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4XBP_C	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4XBP_E	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4XBP_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4XCC_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4XCE_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4XCE_C	126	C	W	C	0	0	75		126.0	0.0	0.0			pass	
+chain	4XCE_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	4XCN_G	124	C	W	C	0	0	76		124.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	4XCY_C	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	4XCY_E	125	C	W	C	0	0	76		125.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	4XCY_G	120	C	W	C	0	0	75		120.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	4XCY_J	123	C	W	C	0	0	76		123.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	4YAQ_A	133	C	W	C	0	0	74		133.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	4YGV_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4YGV_F	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4YHL_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4YHN_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4YHN_F	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	4YHP_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4YHP_E	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4ZD3_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	4ZYK_H	119	C	W	C	0	0	75		119.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5AWN_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	5BK5_B	120	C	W	C	0	0	76		120.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	5BK5_F	120	C	W	C	0	0	76		120.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	5BQ7_A	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	5BVJ_B	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	5BVJ_D	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	5BVJ_F	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	5BVJ_H	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	5C2B_H1	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5CD3_A	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5CD3_C	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5CD3_E	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5CD3_G	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5CGY_C	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5CGY_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5CHN_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	5CHN_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	5CIP_A	126	C	W	C	0	0	75		126.0	0.0	0.0			pass	
+chain	5CIP_H	126	C	W	C	0	0	75		126.0	0.0	0.0			pass	
+chain	5DK3_G	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5DR5_H	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5ESA_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5EZJ_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5F7E_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5F89_A	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	5F89_H	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	5FCS_H2	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	5GRV_L	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GRW_A1	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GRX_G1	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GRY_A1	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	5GRZ_A1	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	5GS1_B	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GS1_C1	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GS1_N	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GS1_P	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GS1_R	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5GZR_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	5GZR_M	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	5I16_B	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5I17_B	112	C	W	C	0	0	75	58,59,62,63,66	112.0	3.0	3.0	incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3	fail	
+chain	5I17_H	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5I19_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5I1A_B	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5I1D_B	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5I1D_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5I1J_H	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5I1L_B	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5IBT_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	5IBU_G	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	5IBU_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	5IFH_H	115	C	W	C	0	0	75		115.0	0.0	0.0			pass	
+chain	5IHZ_A	113	C	W	C	0	0	75		113.0	0.0	0.0			pass	
+chain	5IHZ_C	114	C	W	C	0	0	76		114.0	0.0	0.0			pass	
+chain	5IHZ_E	114	C	W	C	0	0	75		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5IHZ_H	117	C	W	C	0	0	76		117.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5IT2_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	5JO4_A	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	5JOF_A	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	5JOF_C	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	5JOF_E	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	5JOF_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	5JQD_C	119	C	W	C	0	0	76		119.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	5JQD_D	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	5N2K_B	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5N2K_D	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5N2K_F	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5N2K_H	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5N2K_J	114	C	W	C	0	0	75		114.0	0.0	0.0			pass	
+chain	5N2K_L	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5N2K_N	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5N2K_P	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5N4J_H	114	C	W	C	0	0	75		114.0	0.0	0.0			pass	
+chain	5OD8_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5ODB_A	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	5TDN_B	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5TDN_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5TDO_B	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5TDO_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5TDP_B	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5TDP_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5TF1_H	118	C	W	C	0	0	75		118.0	0.0	0.0			pass	
+chain	5TGB_A	119	C	W	C	0	0	76		119.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5TGB_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	5TPL_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5TQA_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5TQA_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5U0R_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5U0U_A1	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5U15_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5U15_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5U3D_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5U4R_A	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	5U4R_H	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	5UIX_H	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	5UR8_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	5UXQ_A	133	C	W	C	0	0	73		133.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	5UXQ_H	139	C	W	C	0	0	74		139.0	0.0	0.0			pass	
+chain	5UY3_A	137	C	W	C	0	0	73		137.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	5UY3_H	137	C	W	C	0	0	73		137.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	5V7R_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	5VKK_A	112	C	W	C	0	0	74		112.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	5VKK_H	115	C	W	C	0	0	75		115.0	0.0	0.0			pass	
+chain	5VR9_A	120	C	W	C	0	0	76	62	120.0	0.0	0.0	incomplete_loop		flag	
+chain	5VR9_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	5VSH_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5VSH_C	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5VSH_E	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5VSH_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	5VZ1_B	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	5VZ1_D	114	C	W	C	0	0	76	59,62,63	114.0	3.0	3.0	incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3	fail	
+chain	5W1G_H	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	5WCA_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	5WHJ_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	5WL2_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	5WL2_H	119	C	W	C	0	0	76		119.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5WUV_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	5XAJ_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	5XAJ_E	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	5XJ3_A	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	5XJ3_D	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	5XJ3_G	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	5XJ3_J	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	5XJ4_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	5XRQ_A	126	C	W	C	0	0	75		126.0	0.0	0.0			pass	
+chain	5XRQ_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	5Y2K_A	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	5Y2K_C	121	C	W	C	0	0	76		121.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5Y2K_E	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	5Y2K_G	125	C	W	C	0	0	76		125.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	5Y2M_I	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	5Y2M_K	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	5Y9K_H	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	6AL4_B	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	6AL4_D	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	6AL4_F	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	6AMJ_B	106	C	W	C	0	0	72		106.0	0.0	0.0			pass	
+chain	6AMJ_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6AMM_H	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6AND_H	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	6ANI_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	6ANP_B	113	C	W	C	0	0	74		113.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	6ANP_H	109	C	W	C	0	0	74		109.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6APC_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6AZX_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6AZX_C	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6B6Z_B	118	C	W	C	0	0	76		118.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	6B6Z_D	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	6BHZ_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	6BHZ_I	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6BI0_I	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6BI2_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	6BJZ_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6BTJ_A	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	6BTJ_H	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	6CW2_A	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	6D11_A	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	6DCV_B	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6DCV_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6DL8_A	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	6DL8_H	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	6DLA_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	6DLB_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	6DSI_A1	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6DWC_B	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6DWC_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6DWI_B	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6DWI_F	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6DWI_N	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6E65_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6EA5_Q	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6EA7_Q	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6EHV_X1	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	6EHW_B1	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6EHX_B1	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6EHY_A1	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6ELE_A	117	C	W	C	0	0	76		117.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6ELE_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6ELJ_A	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6ELJ_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6ELL_A	117	C	W	C	0	0	76		117.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6ELL_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6EMJ_A	118	C	W	C	0	0	76		118.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6EMJ_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6FFJ_A1	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	6FG1_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6FG2_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6FG2_I	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6FOE_A	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6FOE_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6GC2_H	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6GHG_H	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	6J9O_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	6KR0_A1	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6LUN_A	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6LUN_C	116	C	W	C	0	0	74		116.0	0.0	0.0			pass	
+chain	6MEE_A	122	C	W	C	0	0	75		122.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6MEE_C	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	6MEF_H	126	C	W	C	0	0	75		126.0	0.0	0.0			pass	
+chain	6MEG_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6MFJ_A	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6MFJ_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6MH2_B	115	C	W	C	0	0	76		115.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6MH2_D	116	C	W	C	0	0	76		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6MNF_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6MY4_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	6MY5_A	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	6MY5_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	6N32_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6NB8_H	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	6NOU_A1	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6NOV_C	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6O41_B	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6O41_D	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6OC7_H	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	6OED_A	119	C	W	C	0	0	76		119.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	6OED_C	119	C	W	C	0	0	76		119.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	6OED_H	119	C	W	C	0	0	76		119.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	6OKQ_A	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	6OKQ_D	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	6OKQ_F	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	6P9I_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	6P9I_C	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	6P9J_A	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	6P9J_H	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	6PE9_A	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6PHG_A	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	6PZG_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6PZH_B	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6PZH_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6QB9_A1	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6QBC_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6QF6_A1	116	C	W	C	0	0	74		116.0	0.0	0.0			pass	
+chain	6QF9_A1	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6RCO_A	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	6RCS_A	123	C	W	C	0	0	76		123.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	6RLM_A	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	6RLM_E	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	6RLM_M	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	6RLM_O	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	6TKB_HHH	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6TKB_III	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	6TKC_HHH	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6TKD_HHH	120	C	W	C	0	0	76		120.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6TKE_HHH	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6TKF_HHH	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6U8C_D	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	6U8C_H	116	C	W	C	0	0	76		116.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	6UTE_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6UTE_E	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6UTE_G	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6UTE_I	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	6VI2_B	129	C	W	C	0	0	75		129.0	0.0	0.0			pass	
+chain	6VI2_D	130	C	W	C	0	0	76		130.0	0.0	0.0			pass	
+chain	6W4W_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6W51_M	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6W51_Q	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6W51_S	120	C	W	C	0	0	75		120.0	0.0	0.0			pass	
+chain	6W5A_H	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	6W5D_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6W5D_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	6W73_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6W7Y_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6W7Y_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	6WGB_A	114	C	W	C	0	0	75		114.0	1.0	1.0		numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	6WGB_C	105	C	W	C	0	0	73	58,59,62,63,66	105.0	2.0	2.0	incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=2	fail	
+chain	6WGJ_A	124	C	W	C	0	0	76		124.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	6WGJ_C	124	C	W	C	0	0	76		124.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	6WGJ_E	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	6WGJ_G	117	C	W	C	0	0	75		117.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	6WGK_A	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	6WGK_C	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	6WGK_E	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	6WGK_G	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6WLA_B	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	6WOR_H	113	C	W	C	0	0	72		113.0	5.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=5		flag	
+chain	6WOS_H	121	C	W	C	0	0	73		121.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	6WS6_C	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	6WS6_E	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	6WYR_H	119	C	W	C	0	0	75		119.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	6XRJ_A	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6XRJ_C	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6XRJ_E	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6XRJ_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	6XUL_A	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6XUL_C	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6XUL_E	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6XUL_G	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6XUL_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6XUL_J	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	6ZTD_H	115	C	W	C	0	0	75		115.0	0.0	0.0			pass	
+chain	7BM5_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	7BM5_D	118	C	W	C	0	0	76	59,62	118.0	3.0	3.0	incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3	fail	
+chain	7BM5_F	108	C	W	C	0	0	74	58,59,62,63,66	108.0	5.0	3.0	incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3	fail	
+chain	7BM5_H	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	7BM5_K	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	7DF1_E	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	7DF1_H	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	7DUN_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	7JKM_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	7JXD_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7JXD_C	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7JXE_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	7K8P_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	7K8Q_H	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	7KBP_D1	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7KFG_A	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	7KZC_H	106	C	W	C	0	0	76	57,58,59,62,63,64,66	106.0	4.0	1.0	incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	7L79_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	7LSB_B	114	C	W	C	0	0	75		114.0	0.0	0.0			pass	
+chain	7LSI_A	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	7LSI_B	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	7LUD_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	7LYW_A	121	C	W	C	0	0	75		121.0	0.0	0.0			pass	
+chain	7LYW_C	121	C	W	C	0	0	75		121.0	0.0	0.0			pass	
+chain	7LYW_H	121	C	W	C	0	0	75		121.0	0.0	0.0			pass	
+chain	7M1C_H	114	C	W	C	0	0	75		114.0	0.0	0.0			pass	
+chain	7N04_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	7N3E_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7N3F_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7N6P_A	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	7N6P_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	7NC0_H	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	7NFA_C	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	7NFA_D	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	7RE9_A	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	7RE9_H	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	7RPT_A	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	7RPT_C	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	7RPT_E	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	7RPT_G	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	7RQP_A	118	C	W	C	0	0	74		118.0	0.0	0.0			pass	
+chain	7S8G_H	119	C	W	C	0	0	74		119.0	0.0	0.0			pass	
+chain	7S8G_h	119	C	W	C	0	0	74		119.0	0.0	0.0			pass	
+chain	7SEN_H	117	C	W	C	0	0	75		117.0	0.0	0.0			pass	
+chain	7SJM_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7SN1_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	7T97_A	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	7T97_C	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	7T97_E	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	7T97_H	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	7T98_A	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	7T98_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	7T99_A	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	7T99_E	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	7TQG_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	7U04_H	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	7U0B_H	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	7U0C_A	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	7U0C_C	121	C	W	C	0	0	72		121.0	4.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=4		flag	
+chain	7U0C_H	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	7UCE_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	7UGM_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	7UI1_H1	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7VEN_B	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	7VMZ_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	7WC0_A	125	C	W	C	0	0	75		125.0	0.0	0.0			pass	
+chain	7WC0_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	7WS1_K	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	7WS7_K	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	7WVI_A	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	7WVI_C	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	7XQ8_C	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	7XQ8_v	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	7YD3_E	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	7ZFF_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	7ZOR_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	7ZOR_I	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	8AWL_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8C67_A	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	8C67_C	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	8C67_E	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	8C67_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	8DKF_A	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8DKF_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8DXS_F	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	8DY0_A1	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	8DY2_B2	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	8DY4_A1	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	8EK6_H	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	8EKH_H	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	8F2V_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8F2V_D	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8F2V_F	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8FAB_B	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8FAB_D	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8G1B_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	8G1B_C	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	8G1C_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8G1C_C	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8G2O_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8GDO_H	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	8GSI_B	112	C	W	C	0	0	75		112.0	0.0	0.0			pass	
+chain	8GV0_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	8GV0_C	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	8GV0_E	117	C	W	C	0	0	76		117.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	8GV0_G	120	C	W	C	0	0	76		120.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	8GV4_A	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8GV4_C	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8H3B_A1	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	8H3C_A1	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	8IA6_B1	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	8JBJ_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	8JBJ_C	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	8JEP_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	8JEP_C	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	8JSB_A1	116	C	W	C	0	0	76		116.0	0.0	0.0			pass	
+chain	8OJS_B	120	C	W	C	0	0	75		120.0	0.0	0.0			pass	
+chain	8OJS_H	120	C	W	C	0	0	75		120.0	0.0	0.0			pass	
+chain	8P2E_A	116	C	W	C	0	0	74		116.0	0.0	0.0			pass	
+chain	8P2E_C	116	C	W	C	0	0	74		116.0	0.0	0.0			pass	
+chain	8P2E_E	111	C	W	C	0	0	73		111.0	2.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=2		flag	
+chain	8P2E_G	116	C	W	C	0	0	74		116.0	0.0	0.0			pass	
+chain	8PUK_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	8PUL_C	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	8R3W_A1	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	8RY2_A	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8RY2_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8SHV_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	8T6I_A	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	8T7F_A	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	8T7F_F	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	8T7F_I	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	8T7I_A	129	C	W	C	0	0	76		129.0	0.0	0.0			pass	
+chain	8T7R_l	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	8T7R_p	123	C	W	C	0	0	75		123.0	0.0	0.0			pass	
+chain	8T7R_t	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	8TFE_C	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8TGV_K	86	-	W	C	0	0	45	58,59,62,63	86.0	9.0	1.0	anchor_23_-_expected_C;sparse_framework_45;incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1	fail	
+chain	8TI4_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8TJF_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8TJF_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	8TJT_D	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8TJT_E	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8TJT_F	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8TJT_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	8TZY_D	99	C	W	C	0	0	64	58,59,62,63,66	99.0	3.0	2.0	incomplete_loop	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=2	fail	
+chain	8U70_B	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	8U70_D	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	8U70_F	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	8U70_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	8U70_J	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	8U70_L	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	8UKI_H	132	C	W	C	0	4	75		132.0	0.0	0.0		nonmonotonic_pairs=4	fail	
+chain	8ULH_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8VFU_B	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	8VK2_C	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	8VK2_F	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	8VLT_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8VU1_A	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	8VU4_A	116	C	W	C	0	0	75		116.0	0.0	0.0			pass	
+chain	8VU4_B	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	8VUA_A	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	8VUC_A	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	8VUC_B	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	8VVO_B	110	C	W	C	0	0	69		110.0	0.0	0.0			pass	
+chain	8W70_B	111	C	W	C	0	0	75		111.0	3.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=3		flag	
+chain	8XJ0_B	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8XJ0_D	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8XJ0_F	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8XJ0_H	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	8Z95_H	114	C	W	C	0	0	76		114.0	0.0	0.0			pass	
+chain	9D7U_A	114	C	W	C	0	0	76		93.0	0.0	0.0			pass	
+chain	9D7V_A	114	C	W	C	0	0	76		93.0	0.0	0.0			pass	
+chain	9D7W_A	114	C	W	C	0	0	76		93.0	0.0	0.0			pass	
+chain	9D7X_A	114	C	W	C	0	0	76		93.0	0.0	0.0			pass	
+chain	9DQ5_J	117	C	W	C	0	0	76		117.0	0.0	0.0			pass	
+chain	9DS2_G	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9DS2_H	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9DS2_K	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9DS3_A	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9DS3_B	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9DSC_A	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9DSC_B	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9ECX_C	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	9ECX_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	9FQO_A	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	9FXF_A	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9GFF_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9GFG_C	119	C	W	C	0	0	75		119.0	0.0	0.0			pass	
+chain	9GFH_A	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9GFH_C	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9GFH_E	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9GFH_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9HXO_C	131	C	W	C	0	0	76		131.0	0.0	0.0			pass	
+chain	9HXO_I	131	C	W	C	0	0	76		131.0	0.0	0.0			pass	
+chain	9I3X_B	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9I45_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	9I4B_A	124	C	W	C	0	0	76		124.0	0.0	0.0			pass	
+chain	9I4E_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9IA4_B	121	C	W	C	0	0	76		121.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	9M5D_A	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9MJ6_E	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	9MJ6_H	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	9MJC_E	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9MJC_H	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9MJD_E	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	9MJD_I	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	9MJD_M	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	9MJD_P	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	9MJI_C	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	9MJI_H	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	9MK4_C	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	9MK4_H	122	C	W	C	0	0	75		122.0	0.0	0.0			pass	
+chain	9MSN_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	9MSN_H	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	9MZ9_B	114	C	W	C	0	0	76		114.0	0.0	0.0			pass	
+chain	9NOA_A	122	C	W	C	0	0	76		122.0	0.0	0.0			pass	
+chain	9NOA_C	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	9NQ3_A	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	9NQ3_H	125	C	W	C	0	0	76		125.0	0.0	0.0			pass	
+chain	9PU2_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	9PUK_A	115	C	W	C	0	0	75		115.0	0.0	0.0			pass	
+chain	9PUK_C	116	C	W	C	0	0	75		116.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	9PZI_B	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	9PZI_D	126	C	W	C	0	0	76		126.0	0.0	0.0			pass	
+chain	9Q0P_A	123	C	W	C	0	0	76		123.0	0.0	0.0			pass	
+chain	9QR9_A	114	C	W	C	0	0	76		114.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	9QR9_H	113	C	W	C	0	0	76		113.0	1.0	0.0	numbering_disagrees_with_full_VH_numbering_outside_fit=1		flag	
+chain	9R6H_B	115	C	W	C	0	0	76		115.0	0.0	0.0			pass	
+chain	9ULN_A	119	C	W	C	0	0	76		119.0	0.0	0.0			pass	
+chain	9V5N_C1	114	C	W	C	0	0	75		114.0	0.0	0.0			pass	
+chain	9VXL_B	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+chain	9XL8_B	120	C	W	C	0	0	76		120.0	0.0	0.0			pass	
+chain	9YJS_H	131	C	W	C	0	0	76		131.0	0.0	0.0			pass	
+chain	9YK6_H	128	C	W	C	0	0	76		128.0	0.0	0.0			pass	
+chain	9Z1G_K	127	C	W	C	0	0	76		127.0	0.0	0.0			pass	
+chain	9Z5G_A	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	9Z5G_H	118	C	W	C	0	0	76		118.0	0.0	0.0			pass	
+chain	9Z5H_C	121	C	W	C	0	0	76		121.0	0.0	0.0			pass	
+reference	germline_unbound	116	C	W	C	0	0	76							pass	True
+reference	I51Y_unbound	116	C	W	C	0	0	76							pass	True
+reference	triple_unbound	116	C	W	C	0	0	76							pass	True
+reference	Omi32_unbound	116	C	W	C	0	0	76							pass	True
+reference	germline_BA4	116	C	W	C	0	0	76							pass	True
+reference	Omi32_BA4	116	C	W	C	0	0	76							pass	True

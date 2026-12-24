@@ -1,0 +1,9 @@
+layer	n_VH	n_hits_2.0A	n_within_1.5A_any_nonGLU	hits_unmutated_loop	hits_len_mismatch(iv)	hits_VHH_like	hits_divergent	closest_to_11OL	nearest=I51Y_unbound	nearest=triple_unbound	nearest=germline_BA4	nearest=Omi32_unbound	nearest=Omi32_BA4
+i+ii+pap (MAIN)	367	24	4	1	5	0	7	6MEF 1.65	15	4	2	2	1
+i+ii	379	26	4	1	6	0	7	6MEF 1.65	17	4	2	2	1
+all	400	32	6	1	8	3	12	6MEF 1.65	18	6	4	2	2
+i+ii+pap+iii	292	17	2	1	4	0	0	6PE9 1.79	10	4	1	2	0
+i+ii+pap+iv	340	19	3	1	0	0	6	6MEF 1.65	10	4	2	2	1
+i	390	28	4	1	6	0	8	6MEF 1.65	17	5	3	2	1
+ii	388	30	6	1	8	3	11	6MEF 1.65	18	5	3	2	2
+pap	388	30	6	1	7	3	12	6MEF 1.65	16	6	4	2	2

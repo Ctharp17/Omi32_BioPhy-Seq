@@ -1,0 +1,33 @@
+unbound_label	bound_entry	bound_label	role	note	res	method	species
+2G75_C	2DD8	2DD8_H	primary		2.3	XRAY	sars coronavirus
+6NB8_H	6NB6	6NB6_H	primary	only 2 bound entries, both EM >=4.2	4.2	ELECTRON_MICROSCOPY	sars coronavirus
+6NB8_H	6NB6	6NB6_I	primary	only 2 bound entries, both EM >=4.2	4.2	ELECTRON_MICROSCOPY	sars coronavirus
+6W7Y_A	7LOP	7LOP_B	primary	VH/VL N-terminal differences (see same_antibody_rule.tsv)	2.246	XRAY	severe acute respiratory syndrome coronavirus 2
+6W7Y_A	7LOP	7LOP_W	primary	VH/VL N-terminal differences (see same_antibody_rule.tsv)	2.246	XRAY	severe acute respiratory syndrome coronavirus 2
+6W7Y_A	8FAH	8FAH_H	sensitivity	identical sequence, EM 4.22	4.22	XRAY	severe acute respiratory syndrome coronavirus 2
+6WS6_E	7R6W	7R6W_A	primary	Fab A/B of 7R6W (S309 side)	1.83	XRAY	severe acute respiratory syndrome coronavirus 2
+7JXD_C	7JVC	7JVC_C	primary	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7JXD_C	7JVC	7JVC_F	primary	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7JXD_C	7JVC	7JVC_H	primary	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7JXE_H	7R6W	7R6W_H	primary	Fab H/L of 7R6W	1.83	XRAY	severe acute respiratory syndrome coronavirus 2
+7K8P_H	7K8V	7K8V_H	primary		3.8	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7K8P_H	7K8V	7K8V_M	primary		3.8	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7K8Q_H	7K8X	7K8X_D	primary	7K8X 3.9 preferred over 7K8Y 4.4	3.9	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7K8Q_H	7K8X	7K8X_E	primary	7K8X 3.9 preferred over 7K8Y 4.4	3.9	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7N3E_H	7R8M	7R8M_D	primary		3.4	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7N3E_H	7R8M	7R8M_H	primary		3.4	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7SN1_H	7SN3	7SN3_D	primary		3.1	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7SN1_H	7SN3	7SN3_F	primary		3.1	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7SN1_H	7SN3	7SN3_H	primary		3.1	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7WC0_H	7WCD	7WCD_A	primary		3.3	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7WC0_H	7WCD	7WCD_E	primary		3.3	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7WC0_H	7WCD	7WCD_G	primary		3.3	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7WS1_K	7WS2	7WS2_E	primary	S1-only complex preferred over trimers	3.3	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+7ZFF_H	8CBF	8CBF_H	primary	S1/RBD X-ray preferred over 7ZR7 trimer-fibritin EM	2.33	XRAY	severe acute respiratory syndrome coronavirus 2
+9ECX_C	9MI3	9MI3_B	primary	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+9ECX_C	9MI3	9MI3_E	primary	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+9ECX_C	9MI3	9MI3_H	primary	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY	severe acute respiratory syndrome coronavirus 2
+9Z1G_K	8SDF	8SDF_B	primary	flagged: same antibody also in 8YUB (S2prime)	1.79	XRAY	severe acute respiratory syndrome coronavirus 2
+9Z1G_K	8SDF	8SDF_H	primary	flagged: same antibody also in 8YUB (S2prime)	1.79	XRAY	severe acute respiratory syndrome coronavirus 2
+9Z1G_K	8YUB	8YUB_A	primary	flagged: same antibody also in 8SDF (S1)	2.49	XRAY	severe acute respiratory syndrome coronavirus 2
+9Z1G_K	8YUB	8YUB_D	primary	flagged: same antibody also in 8SDF (S1)	2.49	XRAY	severe acute respiratory syndrome coronavirus 2

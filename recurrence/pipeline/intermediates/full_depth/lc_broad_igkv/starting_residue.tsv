@@ -1,0 +1,15 @@
+dataset	chain	scope	substitution	starting_residue	single_step_accessible	n_clones	n_donors
+wu	LC	broad	V28I	V	True	62	36
+wu	LC	broad	Y32F	W	False	1	1
+wu	LC	broad	Y32F	Y	True	102	48
+oas	LC	broad	V28I	L	True	431	9
+oas	LC	broad	V28I	V	True	56604	26
+oas	LC	broad	Y32F	A	False	65	6
+oas	LC	broad	Y32F	D	False	70	9
+oas	LC	broad	Y32F	N	False	496	10
+oas	LC	broad	Y32F	S	False	14	5
+oas	LC	broad	Y32F	S	True	26	2
+oas	LC	broad	Y32F	W	False	1213	13
+oas	LC	broad	Y32F	Y	True	38416	25
+cao	LC	broad	V28I	V	True	46	46
+cao	LC	broad	Y32F	Y	True	77	77

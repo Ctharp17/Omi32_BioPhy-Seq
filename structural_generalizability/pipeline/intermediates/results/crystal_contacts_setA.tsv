@@ -1,0 +1,114 @@
+entry	chain	status	window_contact	n_window_atom_contacts	n_window_residues_contacting	partner_chains	min_dist	window_bb_contact	partner_bb_contact	any_bb_contact	any_vh_contact
+1AQK	H	ok	1	14	3	L	3.087	1	0	1	1
+1DEE	B	ok	1	6	1	A	3.557	0	0	0	1
+1DQL	H	ok	0	0	0			0	0	0	1
+2FB4	H	ok	1	65	7	H,L	2.689	1	1	1	1
+2IG2	H	ok	1	56	5	H,L	2.274	1	1	1	1
+3D69	B	ok	0	0	0			0	0	0	1
+3D69	H	ok	0	0	0			0	0	0	1
+3EYO	B	ok	0	0	0			0	0	0	1
+3EYO	D	ok	0	0	0			0	0	0	1
+3EYQ	D	ok	1	24	3	D	0.449	0	1	1	1
+3F12	B	ok	0	0	0			0	0	0	1
+3F12	D	ok	1	3	2	C	3.102	1	0	1	1
+3G6A	B	ok	1	13	4	B	3.003	1	1	1	1
+3G6A	H	ok	1	23	7	B,H	3.275	1	1	1	1
+3LRS	A	ok	1	6	2	F	3.26	1	0	1	1
+3LRS	C	ok	0	0	0			0	0	0	1
+3LRS	E	ok	0	0	0			0	0	0	1
+3LRS	H	ok	1	6	2	D	3.186	1	0	1	1
+3MME	A	ok	1	17	3	A,L	2.936	1	1	1	1
+3MME	C	ok	0	0	0			0	0	0	1
+3MME	H	ok	1	15	2	H	3.226	1	1	1	1
+3MUG	B	ok	1	2	1	B	3.839	0	1	1	1
+3MUG	D	ok	0	0	0			0	0	0	1
+3MUG	F	ok	0	0	0			0	0	0	1
+3MUG	H	ok	1	2	1	H	3.692	0	1	1	1
+3MUG	J	ok	0	0	0			0	0	0	1
+3MUG	L	ok	0	0	0			0	0	0	1
+4ERS	H	ok	1	21	3	A	2.529	1	1	1	1
+4F57	H	ok	1	52	7	H,L	2.869	1	1	1	1
+4F58	I	ok	0	0	0			0	0	0	1
+4F58	J	ok	0	0	0			0	0	0	1
+4GXV	H	ok	1	16	3	I,M	2.756	1	1	1	1
+4GXV	I	ok	1	43	6	H,L	2.709	0	1	1	1
+4HH9	B	ok	1	74	6	A,B	2.526	0	1	1	1
+4HH9	D	ok	1	71	5	C,D	2.525	0	1	1	1
+4HIE	B	ok	1	19	3	A,B	3.026	1	1	1	1
+4NUG	H	ok	1	17	2	H,L	3.315	1	1	1	1
+4NUJ	B	ok	1	16	3	A,B	2.341	1	1	1	1
+4OCR	H	ok	1	37	6	H,L	2.922	1	1	1	1
+4OCS	H	ok	0	0	0			0	0	0	1
+4OCW	H	ok	0	0	0			0	0	0	1
+4OD1	H	ok	0	0	0			0	0	0	1
+4OD3	H	ok	1	4	1	H	3.223	0	0	0	1
+4ODH	H	ok	1	34	5	H,L	2.105	1	1	1	1
+4ORG	A	ok	0	0	0			0	0	0	1
+4ORG	C	ok	0	0	0			0	0	0	1
+4ORG	E	ok	0	0	0			0	0	0	1
+4ORG	H	ok	0	0	0			0	0	0	1
+4PY7	A	ok	0	0	0			0	0	0	1
+4PY7	I	ok	1	1	1	B	3.836	0	0	0	1
+4YAQ	A	ok	1	5	1	H	2.414	0	0	0	1
+4ZYK	H	ok	1	2	1	A	3.628	0	0	0	1
+5BVJ	B	ok	1	42	7	A,B,C	2.749	1	1	1	1
+5BVJ	D	ok	1	44	3	C,D	2.778	1	1	1	1
+5BVJ	F	ok	1	36	3	C,E	2.735	1	1	1	1
+5BVJ	H	ok	1	40	7	E,G,H	2.669	1	1	1	1
+5N2K	B	ok	1	73	5	D,E,F	1.915	1	1	1	1
+5N2K	D	ok	1	65	5	O,P	1.913	1	1	1	1
+5N2K	F	ok	1	47	4	B	1.915	1	1	1	1
+5N2K	H	ok	1	72	5	K,L	1.952	1	1	1	1
+5N2K	J	ok	0	0	0			0	0	0	1
+5N2K	L	ok	1	76	5	G,H	1.952	1	1	1	1
+5N2K	N	ok	0	0	0			0	0	0	1
+5N2K	P	ok	1	70	5	C,D	1.913	1	1	1	1
+5ODB	A	ok	1	7	2	B	2.651	0	0	0	1
+5UIX	H	ok	1	4	1	H	2.775	0	1	1	1
+5W1G	H	ok	1	14	3	H,L	2.78	1	1	1	1
+5XAJ	A	ok	0	0	0			0	0	0	1
+5XJ3	A	ok	0	0	0			0	0	0	1
+5XJ3	D	ok	1	14	3	A	3.027	1	1	1	1
+5XJ3	G	ok	1	18	3	J	2.581	1	1	1	1
+5XJ3	J	ok	0	0	0			0	0	0	1
+5Y2K	A	ok	1	12	3	B	2.504	1	0	1	1
+5Y2K	C	ok	1	26	3	D	2.659	1	1	1	1
+5Y2K	E	ok	1	17	3	G	2.525	1	0	1	1
+5Y2K	G	ok	0	0	0			0	0	0	1
+5Y2M	I	ok	0	0	0			0	0	0	1
+5Y2M	K	ok	0	0	0			0	0	0	1
+6AMJ	B	ok	0	0	0			0	0	0	1
+6AMJ	H	ok	1	36	7	B	3.088	1	1	1	1
+6AMM	H	ok	1	1	1	L	3.87	0	0	0	1
+6ANP	B	ok	1	35	6	H	3.197	1	1	1	1
+6ANP	H	ok	1	7	2	A,B	2.484	0	1	1	1
+6J9O	H	ok	1	16	2	H	2.763	1	1	1	1
+6LUN	A	ok	1	21	2	B	2.734	0	1	1	1
+6LUN	C	ok	1	47	7	B,C,D	2.708	1	1	1	1
+6NB8	H	ok	1	36	7	H,L	2.523	1	1	1	1
+6PZH	B	ok	1	35	4	H	2.734	1	1	1	1
+6PZH	H	ok	1	51	6	A,B	2.864	1	1	1	1
+7M1C	H	ok	1	23	5	H,L	2.576	1	1	1	1
+7RQP	A	ok	1	23	6	B	2.807	1	1	1	1
+7SN1	H	ok	1	66	8	H,L	2.717	1	1	1	1
+7UI1	H	ok	1	34	3	K	2.882	1	1	1	1
+7WVI	A	ok	1	17	4	C	2.637	0	1	1	1
+7WVI	C	ok	1	14	2	A	2.637	1	0	1	1
+8AWL	H	ok	0	0	0			0	0	0	1
+8C67	A	ok	1	22	3	C,D	2.71	0	1	1	1
+8C67	C	ok	1	26	5	B,L	2.767	1	1	1	1
+8C67	E	ok	1	26	4	B,L	2.518	0	1	1	1
+8C67	H	ok	1	34	3	F	2.631	1	1	1	1
+8FAB	B	ok	1	81	8	C,D	2.675	1	1	1	1
+8FAB	D	ok	1	84	8	B,D	2.725	1	1	1	1
+8GV4	A	ok	1	17	4	C	2.637	0	1	1	1
+8GV4	C	ok	1	14	2	A	2.637	1	0	1	1
+8SHV	H	ok	1	11	1	H	3.574	0	0	0	1
+8T7R	l	ok	0	0	0			0	0	0	1
+8T7R	p	ok	0	0	0			0	0	0	1
+8T7R	t	ok	0	0	0			0	0	0	1
+9DS2	G	ok	0	0	0			0	0	0	1
+9DS2	H	ok	0	0	0			0	0	0	1
+9DS2	K	ok	0	0	0			0	0	0	1
+9NOA	A	ok	1	45	4	B,D	2.699	1	1	1	1
+9NOA	C	ok	1	54	3	D	2.71	1	1	1	1

@@ -1,0 +1,22 @@
+chain	scope	imgt_pos	site	p_S_over_p_R	RS_nt_primary	in_standard_rank_set_otherwise	n_comparators	pctile_overall_if_included	pctile_within_class_if_included_imgt	n_class_imgt	pctile_within_class_if_included_kabat	n_class_kabat	status
+HC	family	39		6.269250938475441e-07		False	60						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	family	41		1.5664785611613064e-06		False	60						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	family	48		0.0379564256629611	0.5966864965140402	True	60	45.0	53.191489361702125	47.0	56.75675675675676	37.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	family	52		0.0031780154253799	0.493865419941532	True	60	33.33333333333333	40.42553191489361	47.0	45.94594594594595	37.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	family	88		0.0367251778373345	0.5326179293109892	True	60	36.666666666666664	44.680851063829785	47.0	51.35135135135135	37.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	family	91		4.469573621570967e-06	0.310058637537768	False	60						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	family	96	HC84	0.0244697059668184	0.2125981057334866	True	60	11.666666666666666	14.893617021276595	47.0	18.91891891891892	37.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	39		0.0		False	54						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	41		0.0		False	54						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	48		0.0166509582201887	0.2497319671828989	True	54	14.814814814814813	17.391304347826086	46.0	19.444444444444446	36.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	52		0.0		False	54						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	57		0.0177446015720667	0.2365655775816284	True	54	14.814814814814813	0.0	8.0	5.555555555555555	18.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	58		0.0476039661984348	1.2417800520088726	True	54	77.77777777777779	50.0	8.0	61.111111111111114	18.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	63	HC55	0.0473337469053242	0.5148881666589996	True	54	42.592592592592595	12.5	8.0	22.22222222222222	18.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	81		0.0470043691231703	0.1811535679298658	True	54	11.11111111111111	13.043478260869565	46.0	16.666666666666664	36.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	88		0.0366081224833068	0.2498928121649896	True	54	14.814814814814813	17.391304347826086	46.0	19.444444444444446	36.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	91		0.0		False	54						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+HC	germline	96	HC84	0.0180779771720197	0.1050273550751051	True	54	9.25925925925926	10.869565217391305	46.0	13.88888888888889	36.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+LC	family	41		0.0		False	62						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+LC	family	74		0.0446820119011697	0.6577422798002784	True	62	43.54838709677419	50.0	52.0	55.81395348837209	43.0	EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only
+LC	germline	41		0.0		False	63						EXCLUDED from ranking/quoting (pre-specified rule p_S/p_R < 0.05); rank shown for transparency only

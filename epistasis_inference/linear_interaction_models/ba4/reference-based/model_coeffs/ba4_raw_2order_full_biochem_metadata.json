@@ -5,7 +5,7 @@
   "encoding": "biochem",
   "n_params": 92,
   "n_samples": 7416,
-  "r2": 0.8345616215803027,
+  "r2": 0.8345616215803026,
   "feature_names": [
     "1",
     "1",

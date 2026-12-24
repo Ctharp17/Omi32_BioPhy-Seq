@@ -1,45 +1,95 @@
 # Omi32_BioPhy-Seq
 
-**GitHub repository for analysis and figure generation in Tharp et al 2026 "Biophysical trade-offs in antibody evolution are resolved by conformation-mediated epistasis"**
+Analysis and figure-generation code for Tharp et al. 2026, "Biophysical trade-offs in antibody evolution are resolved by conformation-mediated epistasis".
 
-All of the analysis was performed in python and most of the analysis uses the conda environment provided in `environment.yml` at the root of this directory (same working directory as this README file). This environment was exported with the `--from-history` flag, so it should work across Linux and MacOS systems (we've run all of the analysis on Ubuntu 24.04 LTS and MacOS 26.0 to 26.3.1). To install it, use `conda env create -f environment.yml` and activate it with `conda activate Tharp-et-al-2026`. 
+The paper measures affinity (Wuhan-Hu-1, BA.1 and BA.4 spike RBD), antibody expression and polyreactivity for all 2^13 = 8,192 variants of a 13-mutation combinatorial library of the antibody Omi-32 (BioPhy-Seq), infers the epistatic interactions between the mutations, simulates evolutionary pathways on the resulting landscapes, asks whether the same mutations and pairs recur in public repertoires, and relates the epistasis to the structure and dynamics of the HCDR2 loop. All analysis is in Python (notebooks and scripts).
 
-Several analyses (i.e., barcode-variant-table generation, BioPhy-Seq high-throughput measurements, force-directed-layouts, and Figure 5/S-Figure 9) require separate conda environments, which are specified below and in READMEs in the requisite analysis folders.
+## Where to start
 
-The repository is separated into several folders:
+| you want | go to |
+|---|---|
+| a figure panel: which notebook draws it | `Figures/README.md` (generated index: figure, panel, file, notebook) |
+| to rerun a figure | the notebook named there; run it with its own folder as working directory in the main environment (below) |
+| the methods of an analysis | the README of its folder (question, methods, sensitivity checks); the first markdown cell of each notebook states what it does and what it reads |
+| what reproduces exactly and what does not | "Reproducing the panels" below, and each folder's README for its own tables |
+| what is not in the repository | "Data that is not in the repository" below, and `envs/fetch_data.sh` |
 
-**Figures**
-- This folder contains the code used to generate Figures 2-5 (main text) and Supplemental Figures 1-8.
-- All file paths for these scripts (input data) are directly linked to upstream analyses in the other folders described below.
-- Some figures are generated in analysis folders for simplicity, for any figure that this is the case (e.g., Figure 3c) a README file is provided in that figure's subfolder (e.g, `Figures/Figure_3/README.md`) describing where those figure files can be found/generated.
-- All code in `Figures` can be run with the global environment `Tharp-et-al-2026` except for code in `Figure_5-S_Figure_9`; a `README` file and environment file are provided in that subfolder to run the analysis. 
-- Quick install (less than 30 min on a standard workstation) and runtime (less than 30 min on a standard workstation)
+## Figures and where their code is
 
-**barcode-variant-table_generation**
-- `link_genos_barcodes` contains the Bloom Lab's `dms-vep-pipeline-3`, which was used to analyze circular consensus sequences from PacBio long-read sequencing data and assign DNA-barcodes to Omi32 combinatorial library antibody variants. This subfolder comes with its own `README` and environment file for running the analysis, along with the necessary configuration and input files. The fastq files from the PacBio long-read sequencing can be accessed under NCBI SRA: SRR38904967.
-- `clean_geno-barcode_table` contains a custom script for cleaning the `dms-vep-pipeline-3` results such that we get a barcode-variant table with only the correct (designed) Omi32 mutations and DNA barcodes for the high-throughput BioPhy-Seq analysis (see below). The analysis in this folder can be run with the global environment `Tharp-et-al-2026`.
-- Quick install (less than 30 min) and long runtime (~8 hours on a standard workstation)
+| figure | folder under `Figures/` | analysis behind it |
+|---|---|---|
+| Figure 2 (measured and predicted phenotypes; PCA) | `Figure_2` | `biophy_seq_measurements/`, `epistasis_inference/` |
+| Figure 3, Supplementary Figures 5 and 6 (evolutionary pathways) | `Figure_3-S_Figure_6`, `S_Figure_5` | `pathway_analysis/` |
+| Figure 4, Supplementary Figures 7-10 (epistasis) | `Figure_4`, `S_Figure_7`, `S_Figure_8-S_Figure_9`, `S_Figure_10` | `epistasis_inference/` |
+| Figure 5 and Supplementary Figures 11, 15, 16 (structure, flexibility, thermodynamics) | `Figure_5-S_Figure_11-S_Figure_16`, `S_Figure_15` | `structure_dynamics/`, `BLI/` |
+| Figure 7 and Supplementary Figure 17 (repertoire recurrence; HCDR2 structural generalizability) | `Figure_7-S_Figure_17` | `recurrence/`, `structural_generalizability/` |
+| Supplementary Figure 1 (other constructs) | `S_Figure_1` | `biophy_seq_measurements/other_constructs/` |
+| Supplementary Figures 2 and 4 (low-throughput against high-throughput and predicted) | `S_Figure_2-S_Figure_4` | `biophy_seq_measurements/`, `epistasis_inference/` |
+| Supplementary Figure 3 (expression across cell types; melting temperatures) | `S_Figure_3` | `biophy_seq_measurements/`, `BLI/` |
 
-**BioPhy-Seq_measurements**
-- `high-throughput_measurements` contains our BioPhy-Seq high-throughput measurement inference pipeline, which was used to infer equilibrium binding affinities to SARS-CoV-2 spike RBDs, antibody expression, and polyspecificity. This subfolder comes with its own `README` and environment file for running the analysis, along with the necessary configuration and input files. The raw fastq files from the Illumina sequencing runs can be found as NCBI BioProject: PRJNA1469908. See `results_Omi-32` in this subfolder for the raw measurement outputs from the pipeline and `results_Omi-32/cleaned_datasets` for the final 'cleaned' datasets (and the code used to filter the raw outputs).
-- `isogenic_low-throughput_measurements` contains low-throughput validation measurements (shown in Supplemental Figure 1) inferred directly from flow cytometry data. All analyses in this folder can be run with the global environment `Tharp-et-al-2026`.
-- Long install (~200 GB of compressed fastq files) and VERY long runtime (>1 week) for the high-throughput analysis (low-throughput is less than 30 min) on a standard workstation. We used heavy parallelization (split the analysis over 30 threads on a high performance CPU (see `README` in `high-throughout_measurements` for details) to get the total run time down to ~24 hours
+Panels that are assembled by hand are not regenerated by any notebook ("Reproducing the panels" below); `Figures/PANEL_MAP.tsv` lists every shipped panel with its md5.
 
-**epistasis_inference**
-- `datasets_for_inference` contains a script for parsing the cleaned measurement files to assign mutation location positions and provide a final QC check of the data and binary genotype encodings (we strongly recommend NOT opening and saving files with the binary genotype (`geno`) column, as spreadsheet managers will often remove leading zeros or convert to scientific notation and remove lagging zeros which can cause major artifacts when inferring epistatic interactions between mutations)
-- `global_epistasis_inference` contains subfolders and scripts for applying an initial nonlinear transformation to all of the BioPhy-Seq datasets for both reference frameworks (i.e., reference-based and reference-free) - tries out multiple nonlinear functions for fitting the data and prints out a comparison of fit qualities for each function, framework, and high-throughput dataset
-- `linear_interaction_models` contains subfolders and scripts for epistasis inference on all of the BioPhy-Seq datasets. This includes the reference-free and reference-based approaches, with and without initial non-linear transformation, cross-validation of model performance, and final outputs (i.e., model performance, epistatic coefficients, and heatmaps for each individual model tested). **The predicted phenotypes used in Figures 2-3 and Supplemental Figures 1-4 can be found under the reference-based subfolder for each measurement**
-- All analysis in this folder can be run with the global environment `Tharp-et-al-2026`.
-- Quick install (less than 30 min) and moderate runtime (~2-3 hours) on a normal workstation
+## Folders
 
-**pathway_analysis**
-- This folder contains the pathway analysis performed for Figure 3 and Supplemental Figure 4. The notebooks that run this analysis are modular (i.e., most of the parameters in the configuration section of the notebook can be changed and easily rerun), but have been saved as separate notebook runs for simplicity.
-- Each of the models (affinity-only, antigen-capture, and competitive-capture) have their own subfolders, and each subfolder contains the results from 'strong' and 'weak' selection runs
-- All analyses in this folder can be run with the global environment `Tharp-et-al-2026`
-- Quick install (less than 30 min) and moderate runtime (~2-3 hours) on a normal workstation
+| folder | what it is | environment |
+|---|---|---|
+| `barcode-variant-table_generation/` | assigns DNA barcodes to the library variants from PacBio long reads (Bloom lab `dms-vep-pipeline-3`) and cleans the barcode-variant table | its own (`link_genos_barcodes/environment.yml`); the cleaning notebook runs in the main environment |
+| `biophy_seq_measurements/` | BioPhy-Seq high-throughput measurements, isogenic low-throughput validation, other constructs | `BioPhy-Seq` for the Snakemake pipeline; main environment for everything else |
+| `epistasis_inference/` | global epistasis, linear interaction models, cross-validated order selection, predicted phenotypes | main |
+| `pathway_analysis/` | evolutionary pathways under three fitness models and two selection strengths; force-directed layout and browser | main |
+| `recurrence/` | recurrence of the Omi-32 mutations and pairs in OAS, Wu-lab and Cao repertoires; sensitivity notebooks | main for the notebooks; `BioPhy-Seq` for the original scripts |
+| `structural_generalizability/` | HCDR2 conformation across antibody structures from the PDB | `hcdr2-structure` and ChimeraX 1.12 for the pipeline; main for the notebooks |
+| `structure_dynamics/` | AlphaFold3 many-seed RMSD, cryo-EM Q-score analysis | main |
+| `BLI/` | biolayer interferometry, van't Hoff, melting temperatures | main |
+| `antibody_numbering/` | IMGT / Kabat / Chothia / Martin / AHo numbering of the 13 mutations | `hcdr2-structure` (ANARCI) |
+| `Figures/` | the notebooks and the published panels, per figure | main (the PyMOL notebook of Figure 5 / Supplementary Figure 11 needs `structural-analysis`) |
+| `envs/` | environments, the shared notebook runner, `fetch_data.sh` | |
 
-**force-directed-layouts**
-- This folder contains the code used to generate force-directed layouts of the Omi32 biophysical data and the interactive web browser for this analysis (published at https://amphilli.github.io/Omi32_browser_git/).
-- While we only show the force-directed layout generated from the BA.1 affinity data and overlay the other datasets on top of it, this code can be used to generate layouts with weights calculated from the other datasets as well.
-- This subfolder comes with its own `README` and environment file for running the analysis, along with the necessary configuration and input files.
-- Quick kinstall (less than 30 min) and quick runtime (~2-3 hours) on a normal workstation
+## How to run
+
+1. Install the main environment: `conda env create -f envs/environment.yml` (creates `Tharp-et-al-2026`; Python 3.13, numpy 2.3.1). It was verified on macOS arm64; the file has no build strings. Other environments are listed in `envs/README.md`.
+2. Run a notebook from its own folder, for example `cd Figures/Figure_2 && jupyter lab`, or headless from the repository root: `MPLBACKEND=Agg python envs/run_notebook.py Figures/Figure_2/Figure_2a.ipynb`. Notebooks write the published panel under its published name into their folder and nothing else; other renders are off unless `MAKE_FIGURES = True` is set in the notebook (they then go to `unpublished_renders/`).
+3. For linear-algebra-heavy notebooks set `OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4` first (the cross-validation notebooks set it themselves); set `PYTHONHASHSEED=0` to compare tables byte for byte.
+4. Notebooks that merge several earlier notebooks have a selector in the first code cell (`EXPR_UNITS`, `RUN`, `VERSION`, `SCOPE`); the header cell says which values exist. The two expression displays of the Figure 2 and Supplementary Figure 3b / 4a notebooks are `EXPR_UNITS = 'abs_copy_number'` and `'delta_germline'`.
+5. Never open a table with a `geno` column in Excel or Numbers and save it: `geno` is a 13-character binary string, and spreadsheet applications remove leading zeros and turn long runs into scientific notation, which silently corrupts epistasis inference. After `read_csv` of such a table restore the string with `df['geno'] = df['geno'].astype(str).str.zfill(13)` (or read with `dtype={'geno': str}`).
+
+## Reproducing the panels
+
+Every shipped panel was regenerated from its notebook in a scratch copy and compared with the shipped file, in the main
+environment (Python 3.13, numpy 2.3.1, matplotlib 3.10.9) with `MPLBACKEND=Agg` and `PYTHONHASHSEED=0`:
+
+| result | panels |
+|---|---|
+| pixel-identical PNG / PDF to the shipped file | 102 |
+| byte-identical | 12 |
+| PDF bytes differ (timestamps and font-subset ids; the drawing is the same) | 11 |
+| PNG differs (27 files: 14 canvas size, 13 antialiasing) | 27 |
+
+**No panel differs in its data.** The 27 PNG differences are matplotlib rendering differences — the shipped files were
+drawn with matplotlib 3.10.0 — and amount to a few pixels of canvas or padding, or the antialiased edges of text and
+lines; the plotted numbers are the same.
+
+- **Never compare a figure by checksum.** Image bytes shift with matplotlib and font versions even when the data are
+  identical. Compare the tables a notebook writes beside the figure.
+- **Figure 2b-c:** three panels plot properties with negligible correlation, so their orthogonal-distance-regression
+  line is near-vertical and its slope has no stable solution (recorded as 115.67, 164.8 and 175.26 in three runs of
+  identical code on identical data). Pearson r is stable to the last digit and is the statistic to quote; do not quote
+  the without-I51Y slope. Well-conditioned fits reproduce to about 1e-6, the solver's convergence tolerance.
+- Schematics, ChimeraX renders and the figure layout are assembled by hand outside the notebooks and are not
+  regenerated; `Figures/PANEL_MAP.tsv` lists only the panels a notebook or script writes, each with its md5.
+- The published panels are written with `MAKE_FIGURES = False`; setting it to `True` also writes the unpublished
+  renders, into an `unpublished_renders/` folder beside the notebook.
+
+## Data that is not in the repository
+
+| item | where | fetch |
+|---|---|---|
+| raw sequencing reads (CT13874 ... CT16395) | NCBI SRA, BioProject PRJNA1469908 (PacBio reads: SRR38904967) | `bash envs/fetch_data.sh sra` |
+| OAS source data for `recurrence/` (about 38 GB) | Observed Antibody Space | `bash envs/fetch_data.sh oas` |
+| cryo-EM maps for `structure_dynamics/qfactor` | EMDB: EMD-75893 (germline), EMD-75892 (Omi-32), EMD-90360 (I51Y), EMD-90362 (I51Y-S56G-Y59F) (primary = sharpened, additional = unsharpened); listed in `structure_dynamics/structures.tsv` | `bash envs/fetch_data.sh emdb` |
+| PDB / SAbDab structures for `structural_generalizability` | RCSB | `bash envs/fetch_data.sh pdb` |
+| Wu-lab repository `wu-lab_ab-analysis` | code and data of Wang et al., Immunity 2022 (GitHub `nicwulab/SARS-CoV-2_Abs`, release v.1.0.0, archived as Zenodo doi:10.5281/zenodo.6370701) | download the archive; the archive unpacks under another folder name; rename that folder to `wu-lab_ab-analysis` and place it in the repository root (needed only to rerun `recurrence/pipeline/code/`) |
+| recurrence parquet intermediates (about 7.6 GB) | regenerated from the OAS data by `recurrence/pipeline/code/` | not shipped |
+| interactive browser of the layout | https://amphilli.github.io/Omi32_browser_git/ | |
+
+None of these is needed to run the figure notebooks: the shipped tables are enough for every panel in `Figures/PANEL_MAP.tsv`.

@@ -1,0 +1,3 @@
+run,antibody,geno,stain,source_file,well,abc,abc_quickcal,abc_blanksub,igg_copies,fold_above_top_bead,within_bead_range
+r1,5173,1010001000100,miltenyi-mono,../analysis/copy_number_r1.csv,A11,3137789.9809550704,8379800.127361617,2131095.677001944,1568894.9904775352,11.225021231717925,False
+r2,5173,1010001000100,miltenyi-mono,../analysis/copy_number_r2.csv,A11,3349252.7067477754,9201377.137101466,2161331.850612075,1674626.3533738877,11.32276496073588,False

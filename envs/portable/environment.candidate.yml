@@ -1,0 +1,35 @@
+# Portable environment for every figure, analysis and structure notebook in this repository (Linux and macOS).
+# Versions are pinned to what the Phase 3 reproduction used (numpy 2.3.1, scipy 1.16.0, pandas 2.3.1, statsmodels 0.14.5,
+# scikit-learn 1.7.1, matplotlib 3.10.x); no build strings, no platform-specific packages.
+# Not covered (each has its own environment file and README): the HT sequencing pipeline (Snakemake;
+# biophy_seq_measurements/high-throughput_measurements/environment.yml), Figures/Figure_5-S_Figure_11-S_Figure_16 (PyMOL), ANARCI numbering
+# (antibody_numbering/), ChimeraX, and the barcode-variant-table pipeline.
+name: Tharp-et-al-2026
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.3.1
+  - scipy=1.16.0
+  - pandas=2.3.1
+  - statsmodels=0.14.5
+  - scikit-learn=1.7.1
+  - matplotlib=3.10
+  - seaborn=0.13.2
+  - networkx=3.4
+  - patsy
+  - biopython
+  - python-igraph
+  - pyarrow
+  - openpyxl
+  - tqdm
+  - pyyaml
+  - pillow
+  - nbformat
+  - ipython
+  - ipykernel
+  - pip
+  - pip:
+      - matplotlib-venn==1.1.2
+      - adjustText
+      - piecewise-regression

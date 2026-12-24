@@ -1,0 +1,14 @@
+calldef	chain	scope	pair_class	E_bin	n_pairs	median_log_or
+C1	HC	broad	cold-cold	<5	2	-0.5079883368416922
+C1	HC	broad	cold-cold	5-20	12	0.459831632659101
+C1	HC	broad	cold-cold	20-50	22	0.06374538891655762
+C1	HC	broad	cold-cold	50-100	24	-0.21891311499001448
+C1	HC	broad	cold-cold	>=100	436	0.08970508476288157
+C1	HC	broad	cold-hot	<5	4	0.4948673101242891
+C1	HC	broad	cold-hot	5-20	5	0.021723748499118442
+C1	HC	broad	cold-hot	20-50	10	0.1798092745492783
+C1	HC	broad	cold-hot	50-100	24	-0.11389928556329273
+C1	HC	broad	cold-hot	>=100	1077	0.08682256039797857
+C1	HC	broad	hot-hot	20-50	1	-1.3309731131708697
+C1	HC	broad	hot-hot	50-100	2	0.36721929276613247
+C1	HC	broad	hot-hot	>=100	592	0.09245607566412309

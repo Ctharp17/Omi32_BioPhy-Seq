@@ -1,0 +1,55 @@
+## 1d_positional_enrichment_hist CALLDEF='C1'
+    [overflow] germline HC: 65 items; below 0.2x: 7 (zero observed events: 0); above 8x: 0
+    [overflow] germline LC: 64 items; below 0.2x: 5 (zero observed events: 0); above 8x: 0
+## 1d_positional_enrichment_hist SCOPE='family'
+    [overflow] family HC: 67 items; below 0.2x: 6 (zero observed events: 0); above 8x: 0
+    [overflow] family LC: 64 items; below 0.2x: 5 (zero observed events: 0); above 8x: 0
+## 1d_positional_enrichment_hist SCOPE='broad'
+    [overflow] broad HC: 69 items; below 0.2x: 4 (zero observed events: 0); above 8x: 0
+    [overflow] broad LC: 69 items; below 0.2x: 6 (zero observed events: 0); above 8x: 0
+## 1d_positional_enrichment_hist CALLDEF='C0'
+    [overflow] germline HC: 65 items; below 0.2x: 3 (zero observed events: 0); above 8x: 0
+    [overflow] germline LC: 64 items; below 0.2x: 2 (zero observed events: 0); above 8x: 0
+## 1d_positional_enrichment_hist CALLDEF='C0';SCOPE='family'
+    [overflow] family HC: 67 items; below 0.2x: 3 (zero observed events: 0); above 8x: 0
+    [overflow] family LC: 64 items; below 0.2x: 1 (zero observed events: 0); above 8x: 0
+## 1d_positional_enrichment_hist CALLDEF='C0';SCOPE='broad'
+    [overflow] broad HC: 69 items; below 0.2x: 1 (zero observed events: 0); above 8x: 0
+    [overflow] broad LC: 69 items; below 0.2x: 2 (zero observed events: 0); above 8x: 0
+## 1e_specific_enrichment_hist CALLDEF='C1'
+    [overflow] germline HC: 390 items; below 0.1x: 116 (zero observed events: 0); above 64x: 1
+    [overflow] germline LC: 379 items; below 0.1x: 57 (zero observed events: 0); above 64x: 0
+## 1e_specific_enrichment_hist SCOPE='family'
+    [overflow] family HC: 690 items; below 0.1x: 137 (zero observed events: 0); above 64x: 0
+    [overflow] family LC: 418 items; below 0.1x: 55 (zero observed events: 0); above 64x: 1
+## 1e_specific_enrichment_hist SCOPE='broad'
+    [overflow] broad HC: 1000 items; below 0.1x: 181 (zero observed events: 0); above 64x: 0
+    [overflow] broad LC: 758 items; below 0.1x: 110 (zero observed events: 0); above 64x: 0
+## 1e_specific_enrichment_hist CALLDEF='C0'
+    [overflow] germline HC: 394 items; below 0.1x: 47 (zero observed events: 0); above 64x: 1
+    [overflow] germline LC: 379 items; below 0.1x: 22 (zero observed events: 0); above 64x: 0
+## 1e_specific_enrichment_hist CALLDEF='C0';SCOPE='family'
+    [overflow] family HC: 701 items; below 0.1x: 47 (zero observed events: 0); above 64x: 0
+    [overflow] family LC: 419 items; below 0.1x: 17 (zero observed events: 0); above 64x: 0
+## 1e_specific_enrichment_hist CALLDEF='C0';SCOPE='broad'
+    [overflow] broad HC: 1015 items; below 0.1x: 59 (zero observed events: 0); above 64x: 0
+    [overflow] broad LC: 793 items; below 0.1x: 32 (zero observed events: 0); above 64x: 0
+## 1f_cdr_fr_mirror_hist CALLDEF='C1'
+    [overflow] germline HC: 65 items; below 0.2x: 7 (zero observed events: 0); above 8x: 0
+    [overflow] germline LC: 64 items; below 0.2x: 5 (zero observed events: 0); above 8x: 0
+## 1f_cdr_fr_mirror_hist SCOPE='family'
+    [overflow] family HC: 67 items; below 0.2x: 6 (zero observed events: 0); above 8x: 0
+    [overflow] family LC: 64 items; below 0.2x: 5 (zero observed events: 0); above 8x: 0
+## 1f_cdr_fr_mirror_hist SCOPE='broad'
+    [overflow] broad HC: 69 items; below 0.2x: 4 (zero observed events: 0); above 8x: 0
+    [overflow] broad LC: 69 items; below 0.2x: 6 (zero observed events: 0); above 8x: 0
+## 1f_cdr_fr_mirror_hist CALLDEF='C0'
+    [overflow] germline HC: 65 items; below 0.2x: 3 (zero observed events: 0); above 8x: 0
+    [overflow] germline LC: 64 items; below 0.2x: 2 (zero observed events: 0); above 8x: 0
+## 1f_cdr_fr_mirror_hist CALLDEF='C0';SCOPE='family'
+    [overflow] family HC: 67 items; below 0.2x: 3 (zero observed events: 0); above 8x: 0
+    [overflow] family LC: 64 items; below 0.2x: 1 (zero observed events: 0); above 8x: 0
+## 1f_cdr_fr_mirror_hist CALLDEF='C0';SCOPE='broad'
+    [overflow] broad HC: 69 items; below 0.2x: 1 (zero observed events: 0); above 8x: 0
+    [overflow] broad LC: 69 items; below 0.2x: 2 (zero observed events: 0); above 8x: 0
+DONE

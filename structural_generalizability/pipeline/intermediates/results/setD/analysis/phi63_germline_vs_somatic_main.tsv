@@ -1,0 +1,25 @@
+layer	origin	res63	phi>0	phi<=0	n	pct_pos
+main	germline	G	170	36	206	83.0
+main	germline	S	21	46	67	31.0
+main	germline	other	0	0	0	
+main	somatic	G	4	3	7	57.0
+main	somatic	S	8	7	15	53.0
+main	somatic	other	22	49	71	31.0
+main+(iv) [7d]	germline	G	151	35	186	81.0
+main+(iv) [7d]	germline	S	19	46	65	29.0
+main+(iv) [7d]	germline	other	0	0	0	
+main+(iv) [7d]	somatic	G	4	3	7	57.0
+main+(iv) [7d]	somatic	S	8	6	14	57.0
+main+(iv) [7d]	somatic	other	22	46	68	32.0
+(i)+(ii)	germline	G	176	36	212	83.0
+(i)+(ii)	germline	S	21	48	69	30.0
+(i)+(ii)	germline	other	0	0	0	
+(i)+(ii)	somatic	G	5	3	8	62.0
+(i)+(ii)	somatic	S	8	7	15	53.0
+(i)+(ii)	somatic	other	23	51	74	31.0
+all	germline	G	185	40	225	82.0
+all	germline	S	21	50	71	30.0
+all	germline	other	0	0	0	
+all	somatic	G	5	3	8	62.0
+all	somatic	S	8	7	15	53.0
+all	somatic	other	24	55	79	30.0

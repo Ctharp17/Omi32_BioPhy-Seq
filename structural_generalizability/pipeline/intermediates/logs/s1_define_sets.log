@@ -1,0 +1,58 @@
+SAbDab rows: 2438; entries: 1419
+heavy_species == homo sapiens: 1265 rows (drop 1173)
+method in ['ELECTRON_MICROSCOPY', 'XRAY']: 1233 rows; dropped by method: {'SOLUTION_SCATTERING': 30, 'SOLUTION_NMR': 1, 'ELECTRON_CRYSTALLOGRAPHY': 1}
+VH non-null: 1233 rows (drop 0)
+distinct (entry, Hchain): 1233 (collapsed 0 duplicate H-L pairings)
+excluded reference entries ['11OR', '11OU']: 2 chains
+running ANARCI (IMGT, human, assign_germline) on 578 unique VH sequences
+ANARCI status: {'ok': 578}
+
+=== ATTRITION TABLE ===
+                                                                     step  entries  chains  distinct_VH
+                                                 SAbDab export (all rows)     1419    2438         1160
+human heavy + XRAY/EM + VH + unique(entry,Hchain), refs 11OU/11OR removed      697    1231          578
+                                                    ANARCI: single domain      697    1231          578
+                                                             chain type H      697    1231          578
+                                                       IGHV germline call      697    1231          578
+                                    IMGT CDR-H2 (56-65) length 8  = set D      494     900          413
+                                                     set C (IGHV3 family)      249     497          196
+                                         set A (IGHV3-30/-30-3/-30-5/-33)       60     113           52
+                                                set B (A with Trp IMGT57)       10      16            9
+
+=== EXCLUSION REASONS (chains) ===
+reason
+cdrh2_len_not_8    331
+
+CDR-H2 length distribution among IGHV-called human chains:
+cdr2_len
+6       1
+7     244
+8     900
+9      16
+10     69
+13      1
+
+V-gene distribution of length-8 CDR-H2 chains (set D), top 15:
+v_gene
+IGHV3-23      165
+IGHV1-69      123
+IGHV3-30       98
+IGHV1-2        97
+IGHV3-66       78
+IGHV1-46       52
+IGHV3-21       47
+IGHV1-3        46
+IGHV5-51       29
+IGHV3-9        26
+IGHV3-48       23
+IGHV1-18       18
+IGHV3-74       16
+IGHV3-30-5     14
+IGHV3-43       12
+
+SAbDab CDR-H2 string vs ANARCI IMGT 56-65: 0 mismatches of 900 set-D chains
+  (all ANARCI-ok chains: 1 mismatches of 1231)
+set A: 60 entries / 113 chains / 52 distinct VH
+set B: 10 entries / 16 chains / 9 distinct VH
+set C: 249 entries / 497 chains / 196 distinct VH
+set D: 494 entries / 900 chains / 413 distinct VH

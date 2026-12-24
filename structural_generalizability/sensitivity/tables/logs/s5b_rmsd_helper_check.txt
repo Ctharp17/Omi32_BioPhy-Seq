@@ -1,0 +1,20 @@
+RMSD between 76 pruned atom pairs is 0.276 angstroms; (across all 76 pairs: 0.276)
+RMSD between 76 pruned atom pairs is 0.276 angstroms; (across all 76 pairs: 0.276)
+RMSD between 9 atom pairs is 2.606
+TABLE I51Y_unbound numpy_ca_w1=2.606
+RMSD between 72 pruned atom pairs is 0.467 angstroms; (across all 76 pairs: 1.064)
+RMSD between 72 pruned atom pairs is 0.467 angstroms; (across all 76 pairs: 1.064)
+RMSD between 9 atom pairs is 2.007
+TABLE triple_unbound numpy_ca_w1=2.007
+RMSD between 76 pruned atom pairs is 0.507 angstroms; (across all 76 pairs: 0.507)
+RMSD between 76 pruned atom pairs is 0.507 angstroms; (across all 76 pairs: 0.507)
+RMSD between 9 atom pairs is 3.386
+TABLE Omi32_unbound numpy_ca_w1=3.386
+RMSD between 76 pruned atom pairs is 0.492 angstroms; (across all 76 pairs: 0.492)
+RMSD between 76 pruned atom pairs is 0.492 angstroms; (across all 76 pairs: 0.492)
+RMSD between 9 atom pairs is 2.590
+TABLE germline_BA4 numpy_ca_w1=2.590
+RMSD between 76 pruned atom pairs is 0.389 angstroms; (across all 76 pairs: 0.389)
+RMSD between 76 pruned atom pairs is 0.389 angstroms; (across all 76 pairs: 0.389)
+RMSD between 9 atom pairs is 3.161
+TABLE Omi32_BA4 numpy_ca_w1=3.161

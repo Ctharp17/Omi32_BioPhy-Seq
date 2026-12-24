@@ -1,0 +1,5 @@
+cdr	group	n	value	k_exceeding	pct_exceeding	percentile_rank	bg_n	bg_median
+HCDR2 window (IMGT 56-66)	Omi-32 germline 11OU->11OO = 2.59 A vs (i) mature background	268	2.59	6	2.2388059701492535	97.76119402985076	268	0.47
+HCDR2 window (IMGT 56-66)	Omi-32 germline 11OU->11OO = 2.59 A vs (ii) background + a|b germline (primary)	289	2.59	7	2.422145328719723	97.57785467128028	289	0.47
+HCDR2 window (IMGT 56-66)	Omi-32 mature 11OR->11OL = 0.71 A vs (i) mature background	268	0.712	60	22.388059701492537	77.61194029850746	268	0.47
+HCDR2 window (IMGT 56-66)	Omi-32 mature 11OR->11OL = 0.71 A vs (ii) background + a|b germline (primary)	289	0.712	66	22.837370242214533	77.16262975778547	289	0.47

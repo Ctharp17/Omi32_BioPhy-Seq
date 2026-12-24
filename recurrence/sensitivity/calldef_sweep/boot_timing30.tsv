@@ -1,0 +1,7 @@
+chain	scope	seconds	pairs	donors
+HC	germline	1.2	2850	75
+HC	family	10.7	2850	75
+HC	broad	25.5	2850	75
+LC	germline	1.9	3321	26
+LC	family	2.4	3321	26
+LC	broad	6.8	3321	32

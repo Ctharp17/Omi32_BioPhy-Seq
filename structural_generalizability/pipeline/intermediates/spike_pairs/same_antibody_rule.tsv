@@ -1,0 +1,151 @@
+unbound	bound	bound_H	bound_L	method	resolution	antigen_species	cdrh3_identical	window_identical	vh_id_rest	vl_id	combined	same_antibody	vh_diffs	vl_diffs
+2G75_C	2DD8	H	L	XRAY	2.3	sars coronavirus	True	True	1.0	1.0	2.0	True		
+6NB8_H	6NB6	H	L	ELECTRON_MICROSCOPY	4.2	sars coronavirus	True	True	1.0	1.0	2.0	True		
+6NB8_H	6NB6	I	M	ELECTRON_MICROSCOPY	4.2	sars coronavirus	True	True	1.0	1.0	2.0	True		
+6NB8_H	6NB7	D	E	ELECTRON_MICROSCOPY	4.5	sars coronavirus	True	True	1.0	1.0	2.0	True		
+6NB8_H	6NB7	G	I	ELECTRON_MICROSCOPY	4.5	sars coronavirus	True	True	1.0	1.0	2.0	True		
+6NB8_H	6NB7	H	L	ELECTRON_MICROSCOPY	4.5	sars coronavirus	True	True	1.0	1.0	2.0	True		
+6W7Y_A	6W41	H	L	XRAY	3.084	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	6XC3	H	L	XRAY	2.698	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	6XC7	H	L	XRAY	2.883	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	6YLA	B	C	XRAY	2.42	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6YLA	H	L	XRAY	2.42	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6YM0	H	L	XRAY	4.36	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6YOR	B	C	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6YOR	H	L	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6YZ7	BBB	CCC	XRAY	3.3	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6YZ7	HHH	LLL	XRAY	3.3	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6Z2M	B	C	XRAY	2.71	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6Z2M	H	L	XRAY	2.71	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6ZH9	HHH	LLL	XRAY	3.31	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	6ZLR	BBB	CCC	XRAY	3.1	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	6ZLR	FFF	GGG	XRAY	3.1	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	6ZLR	HHH	LLL	XRAY	3.1	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	7A5R	H	L	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	7A5R	I	M	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	7A5S	H	L	ELECTRON_MICROSCOPY	3.9	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	7A5S	I	M	ELECTRON_MICROSCOPY	3.9	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	7JN5	H	L	XRAY	2.705	human sars coronavirus	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>V	3:V>Q;4:M>L
+6W7Y_A	7KZA	H	L	XRAY	1.69		True	True	0.978	0.69	1.669	False	1:E>Q;2:V>M	3:V>Q;9:D>S;12:A>S;13:V>A;15:L>V;17:E>D;19:A>V;22:N>T;24:K>R;25:S>A;29:V>I;30:L>-;31:Y>-;32:S>-;33:S>-;34:I>-;35:N>-;36:K>Y;37:N>S;38:Y>A;40:A>N;48:Q>K;49:P>A;56:W>A;66:T>A;67:R>L;68:E>Q;74:D>S;96:A>P;99:V>F;101:V>T;107:Y>T;108:Y>D;109:S>I;114:T>H
+6W7Y_A	7KZB	A	B	XRAY	2.83	severe acute respiratory syndr	True	True	0.978	0.69	1.669	False	1:E>Q;2:V>M	3:V>Q;9:D>S;12:A>S;13:V>A;15:L>V;17:E>D;19:A>V;22:N>T;24:K>R;25:S>A;29:V>I;30:L>-;31:Y>-;32:S>-;33:S>-;34:I>-;35:N>-;36:K>Y;37:N>S;38:Y>A;40:A>N;48:Q>K;49:P>A;56:W>A;66:T>A;67:R>L;68:E>Q;74:D>S;96:A>P;99:V>F;101:V>T;107:Y>T;108:Y>D;109:S>I;114:T>H
+6W7Y_A	7LOP	B	C	XRAY	2.246	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	7LOP	W	V	XRAY	2.246	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	7M6D	A	B	XRAY	3.1	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	7QEZ	E	F	XRAY	2.89	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	7R8L	C	D	XRAY	2.6	severe acute respiratory syndr	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	8CWJ	A	B	XRAY	2.449	pangolin coronavirus	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	8CWJ	H	L	XRAY	2.449	pangolin coronavirus	True	True	0.978	0.982	1.961	True	1:E>Q;2:V>M	3:V>Q;4:M>L
+6W7Y_A	8DW2	H	L	ELECTRON_MICROSCOPY	4.11	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	8DW3	H	L	ELECTRON_MICROSCOPY	4.26	severe acute respiratory syndr	True	True	0.967	0.982	1.95	True	1:E>Q;2:V>M;127:S>A	3:V>Q;4:M>L
+6W7Y_A	8FAH	H	L	XRAY	4.22	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	6WPS	C	D	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	6WPS	F	G	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	6WPS	H	L	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	6WPT	D	E	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	6WPT	H	L	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7BEP	G	I	XRAY	2.61	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7BEP	H	L	XRAY	2.61	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7JX3	A	B	XRAY	2.65	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7L0N	A	B	XRAY	2.78	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7L0N	C	D	XRAY	2.78	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7R6W	A	B	XRAY	1.83	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7R6X	A	B	XRAY	2.95	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7SOB	G	I	ELECTRON_MICROSCOPY	2.4	severe acute respiratory syndr	True	True	0.989	0.935	1.924	False	1:Q>-	1:E>-;2:I>-;123:K>-;124:V>-;125:E>-;126:I>-;127:K>-
+6WS6_E	7SOB	H	J	ELECTRON_MICROSCOPY	2.4	severe acute respiratory syndr	True	True	0.989	0.935	1.924	False	1:Q>-	1:E>-;2:I>-;123:K>-;124:V>-;125:E>-;126:I>-;127:K>-
+6WS6_E	7SOB	N	O	ELECTRON_MICROSCOPY	2.4	severe acute respiratory syndr	True	True	0.989	0.935	1.924	False	1:Q>-	1:E>-;2:I>-;123:K>-;124:V>-;125:E>-;126:I>-;127:K>-
+6WS6_E	7SOC	H	L	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	0.972	1.972	True		1:E>-;126:I>-;127:K>-
+6WS6_E	7TLY	A	B	ELECTRON_MICROSCOPY	3.0	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7TM0	J	K	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	0.972	1.972	True		1:E>-;126:I>-;127:K>-
+6WS6_E	7TM0	L	M	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	0.972	1.972	True		1:E>-;126:I>-;127:K>-
+6WS6_E	7TM0	N	O	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	0.972	1.972	True		1:E>-;126:I>-;127:K>-
+6WS6_E	7TN0	B	A	XRAY	2.85	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7TN0	C	D	XRAY	2.85	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7X1M	A	B	ELECTRON_MICROSCOPY	2.74	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7XCK	A	B	ELECTRON_MICROSCOPY	2.5	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7XCO	H	L	ELECTRON_MICROSCOPY	2.5	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7XCO	M	N	ELECTRON_MICROSCOPY	2.5	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7XCO	O	P	ELECTRON_MICROSCOPY	2.5	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	7XSW	A	B	XRAY	3.3	pangolin coronavirus	True	True	1.0	1.0	2.0	True		
+6WS6_E	7XSW	H	L	XRAY	3.3	pangolin coronavirus	True	True	1.0	1.0	2.0	True		
+6WS6_E	7YAD	A	B	ELECTRON_MICROSCOPY	2.66	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YAD	C	D	ELECTRON_MICROSCOPY	2.66	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YQX	H	F	ELECTRON_MICROSCOPY	3.72	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YQX	I	G	ELECTRON_MICROSCOPY	3.72	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YQY	H	F	ELECTRON_MICROSCOPY	3.74	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YQY	I	G	ELECTRON_MICROSCOPY	3.74	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YQY	J	E	ELECTRON_MICROSCOPY	3.74	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YQZ	I	G	ELECTRON_MICROSCOPY	3.84	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YQZ	J	H	ELECTRON_MICROSCOPY	3.84	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	7YR0	C	B	ELECTRON_MICROSCOPY	3.98	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+6WS6_E	8DF5	A	B	XRAY	2.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8DF5	C	D	XRAY	2.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8DW2	D	C	ELECTRON_MICROSCOPY	4.11	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8DW3	D	C	ELECTRON_MICROSCOPY	4.26	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8FXB	H	L	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8FXC	H	L	ELECTRON_MICROSCOPY	3.2	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8HWS	I	J	ELECTRON_MICROSCOPY	2.36	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8S9G	H	L	ELECTRON_MICROSCOPY	3.0	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8VYE	A	D	ELECTRON_MICROSCOPY	2.7	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		127:K>-
+6WS6_E	8VYE	I	J	ELECTRON_MICROSCOPY	2.7	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		127:K>-
+6WS6_E	8VYE	R	S	ELECTRON_MICROSCOPY	2.7	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		127:K>-
+6WS6_E	8VYG	A	B	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		127:K>-
+6WS6_E	8WPW	A	B	ELECTRON_MICROSCOPY	2.49	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8WPY	A	B	ELECTRON_MICROSCOPY	3.02	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	8WYJ	E	G	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		1:E>-
+6WS6_E	8WYJ	I	K	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		1:E>-
+6WS6_E	8WYJ	S	T	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		1:E>-
+6WS6_E	8Y6A	C	D	ELECTRON_MICROSCOPY	2.72	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	9AU1	M	N	XRAY	2.41	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	9LBS	A	B	ELECTRON_MICROSCOPY	3.41	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	1:Q>-	
+6WS6_E	9LFP	G	H	XRAY	3.14	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	9LFP	I	J	XRAY	3.14	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	9WLA	D	B	ELECTRON_MICROSCOPY	3.6	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+6WS6_E	9WLB	D	B	ELECTRON_MICROSCOPY	3.74	severe acute respiratory syndr	True	True	0.989	1.0	1.989	True	128:S>-	
+7JXD_C	7JVA	H	L	ELECTRON_MICROSCOPY	3.6	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7JXD_C	7JVC	C	D	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7JXD_C	7JVC	F	G	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7JXD_C	7JVC	H	L	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7JXE_H	7R6W	H	L	XRAY	1.83	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7K8P_H	7K8V	H	L	ELECTRON_MICROSCOPY	3.8	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7K8P_H	7K8V	M	N	ELECTRON_MICROSCOPY	3.8	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7K8Q_H	7K8X	D	F	ELECTRON_MICROSCOPY	3.9	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7K8Q_H	7K8X	E	G	ELECTRON_MICROSCOPY	3.9	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7K8Q_H	7K8Y	G	I	ELECTRON_MICROSCOPY	4.4	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7N3E_H	7R8M	D	E	ELECTRON_MICROSCOPY	3.4	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7N3E_H	7R8M	H	L	ELECTRON_MICROSCOPY	3.4	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7SN1_H	7SN2	H	L	ELECTRON_MICROSCOPY	4.3	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7SN1_H	7SN3	D	E	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7SN1_H	7SN3	F	G	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7SN1_H	7SN3	H	L	ELECTRON_MICROSCOPY	3.1	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WC0_H	7WCD	A	B	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		1:Q>-
+7WC0_H	7WCD	E	F	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		1:Q>-
+7WC0_H	7WCD	G	I	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	0.991	1.991	True		1:Q>-
+7WS1_K	7WS0	E	D	ELECTRON_MICROSCOPY	3.2	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS0	G	F	ELECTRON_MICROSCOPY	3.2	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS0	I	H	ELECTRON_MICROSCOPY	3.2	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS2	E	D	ELECTRON_MICROSCOPY	3.3	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS3	E	D	ELECTRON_MICROSCOPY	3.6	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS3	G	F	ELECTRON_MICROSCOPY	3.6	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS3	I	H	ELECTRON_MICROSCOPY	3.6	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS4	I	H	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS5	E	D	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS5	G	F	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS5	I	H	ELECTRON_MICROSCOPY	3.7	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS6	I	H	ELECTRON_MICROSCOPY	3.8	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS7	G	F	ELECTRON_MICROSCOPY	3.4	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+7WS1_K	7WS7	K	J	ELECTRON_MICROSCOPY	3.4		True	True	1.0	1.0	2.0	True		
+7ZFF_H	7ZR7	D	E	ELECTRON_MICROSCOPY	3.7	tequatrovirus t4	True	True	1.0	1.0	2.0	True		
+7ZFF_H	7ZR7	F	G	ELECTRON_MICROSCOPY	3.7	tequatrovirus t4	True	True	1.0	1.0	2.0	True		
+7ZFF_H	7ZR7	H	L	ELECTRON_MICROSCOPY	3.7	tequatrovirus t4	True	True	1.0	1.0	2.0	True		
+7ZFF_H	8CBF	H	L	XRAY	2.33	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9ECX_C	9ECZ	H	L	ELECTRON_MICROSCOPY	3.89	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9ECX_C	9MI3	B	D	ELECTRON_MICROSCOPY	3.23	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9ECX_C	9MI3	E	F	ELECTRON_MICROSCOPY	3.23	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9ECX_C	9MI3	H	L	ELECTRON_MICROSCOPY	3.23	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9NQ3_A	9NQZ	E	D	ELECTRON_MICROSCOPY	2.6	human coronavirus oc43	True	True	1.0	1.0	2.0	True		
+9NQ3_A	9NQZ	G	F	ELECTRON_MICROSCOPY	2.6	human coronavirus oc43	True	True	1.0	1.0	2.0	True		
+9NQ3_A	9NQZ	H	L	ELECTRON_MICROSCOPY	2.6	human coronavirus oc43	True	True	1.0	1.0	2.0	True		
+9Z1G_K	8SDF	B	C	XRAY	1.79	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9Z1G_K	8SDF	H	L	XRAY	1.79	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9Z1G_K	8YUB	A	B	XRAY	2.49	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		
+9Z1G_K	8YUB	D	E	XRAY	2.49	severe acute respiratory syndr	True	True	1.0	1.0	2.0	True		

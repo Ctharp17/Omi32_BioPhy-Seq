@@ -1,0 +1,837 @@
+entry	chain	status	window_contact	n_window_atom_contacts	n_window_residues_contacting	partner_chains	min_dist	window_bb_contact	partner_bb_contact	any_bb_contact	any_vh_contact
+1AD9	H	ok	0	0	0			0	0	0	1
+1AQK	H	ok	1	14	3	L	3.087	1	0	1	1
+1B4J	H	ok	1	10	4	H	2.614	0	0	0	1
+1D5B	H	ok	1	3	2	A	3.265	0	0	0	1
+1DEE	B	ok	1	6	1	A	3.557	0	0	0	1
+1DFB	H	ok	1	17	1	H	3.239	0	0	0	1
+1DQL	H	ok	0	0	0			0	0	0	1
+1FGV	H	ok	1	27	5	H	2.795	1	1	1	1
+1FVC	B	ok	1	15	4	B	2.92	0	0	0	1
+1FVC	D	ok	1	28	5	B,D	2.795	1	1	1	1
+1FVD	B	ok	1	20	4	C	2.964	0	1	1	1
+1FVD	D	ok	0	0	0			0	0	0	1
+1FVE	B	ok	1	20	2	C	2.839	0	1	1	1
+1FVE	D	ok	0	0	0			0	0	0	1
+1HKL	H	ok	1	4	2	H	3.18	1	1	1	1
+1HZH	H	ok	1	8	1	H	3.705	0	0	0	1
+1HZH	K	ok	1	11	1	K	3.439	0	1	1	1
+1IGM	H	ok	1	39	6	H,L	2.834	1	1	1	1
+1JPT	H	ok	1	22	5	H,L	2.976	0	1	1	1
+1JV5	B	ok	1	20	3	A	2.766	1	1	1	1
+1L7I	H	ok	0	0	0			0	0	0	1
+1MIM	H	ok	1	28	4	H	2.83	1	1	1	1
+1OPG	H	ok	1	52	7	L	2.031	1	1	1	1
+1RHH	B	ok	0	0	0			0	0	0	1
+1RHH	D	ok	1	73	8	A,B	2.537	1	1	1	1
+1RZ7	H	ok	1	22	3	H	2.715	0	0	0	1
+1RZ8	B	ok	0	0	0			0	0	0	1
+1RZ8	D	ok	0	0	0			0	0	0	1
+1RZI	B	ok	1	1	1	L	3.725	0	0	0	1
+1RZI	D	ok	0	0	0			0	0	0	1
+1RZI	F	ok	0	0	0			0	0	0	1
+1RZI	H	ok	0	0	0			0	0	0	1
+1RZI	J	ok	0	0	0			0	0	0	1
+1RZI	L	ok	0	0	0			0	0	0	1
+1RZI	N	ok	0	0	0			0	0	0	1
+1RZI	P	ok	0	0	0			0	0	0	1
+1T04	B	ok	1	12	2	C	2.69	1	0	1	1
+1T04	D	ok	1	36	6	A	2.615	1	1	1	1
+1T3F	B	ok	1	16	4	B	2.584	0	0	0	1
+1UWE	H	ok	1	56	5	V,Y	1.683	1	1	1	1
+1UWE	V	ok	1	49	8	U	2.492	1	1	1	1
+1UWE	Y	ok	0	0	0			0	0	0	1
+1VGE	H	ok	1	24	5	L	2.743	1	1	1	1
+1WT5	A	ok	1	16	4	D	2.775	1	1	1	1
+1WT5	B	ok	1	11	4	C	3.144	1	0	1	1
+1ZA6	B	ok	0	0	0			0	0	0	1
+1ZA6	D	ok	0	0	0			0	0	0	1
+1ZA6	F	ok	0	0	0			0	0	0	1
+1ZA6	H	ok	0	0	0			0	0	0	1
+2A9M	A	ok	1	15	1	A	3.17	0	1	1	1
+2D7T	H	ok	1	3	1	H	3.357	0	0	0	1
+2FB4	H	ok	1	65	7	H,L	2.689	1	1	1	1
+2FGW	H	ok	1	15	3	H	3.398	1	1	1	1
+2FJF	B	ok	0	0	0			0	0	0	1
+2FJF	D	ok	0	0	0			0	0	0	1
+2FJF	F	ok	0	0	0			0	0	0	1
+2FJF	H	ok	0	0	0			0	0	0	1
+2FJF	I	ok	0	0	0			0	0	0	1
+2FJF	K	ok	0	0	0			0	0	0	1
+2FJF	N	ok	0	0	0			0	0	0	1
+2FJF	P	ok	0	0	0			0	0	0	1
+2FJF	R	ok	0	0	0			0	0	0	1
+2FJF	T	ok	0	0	0			0	0	0	1
+2FJF	V	ok	0	0	0			0	0	0	1
+2FJF	X	ok	0	0	0			0	0	0	0
+2G75	A	ok	1	24	2	D	2.997	1	1	1	1
+2G75	C	ok	1	23	2	B	3.199	1	1	1	1
+2HFF	B	ok	1	3	1	A	3.089	1	1	1	1
+2HFF	H	ok	1	4	1	A	3.137	1	0	1	1
+2IG2	H	ok	1	56	5	H,L	2.274	1	1	1	1
+2RCS	H	ok	1	27	5	H,L	2.877	1	1	1	1
+2VXV	H	ok	1	23	5	H	2.724	1	0	1	1
+2VYR	I	ok	1	41	6	D,H	2.784	1	1	1	1
+2VYR	K	ok	1	54	6	B,F	2.625	1	1	1	1
+2VYR	L	ok	1	47	6	C,G	2.667	1	1	1	1
+31VY	H	ok	1	26	3	H	3.009	1	1	1	1
+31XJ	H	not_xray									
+31YN	H	not_xray									
+37II	H	ok	1	24	4	H,L	2.961	1	0	1	1
+3AUV	A	ok	0	0	0			0	0	0	1
+3B9V	A	ok	1	12	1	C	2.688	0	1	1	1
+3B9V	B	ok	1	26	6	A,D	2.769	1	1	1	1
+3B9V	C	ok	1	15	2	A	2.638	0	1	1	1
+3B9V	D	ok	1	42	6	B,C	2.661	1	1	1	1
+3BDY	H	ok	1	21	3	L	2.634	1	1	1	1
+3CFJ	B	ok	1	28	3	H	2.436	1	1	1	1
+3CFJ	F	ok	1	19	2	D	3.039	1	1	1	1
+3CFJ	H	ok	1	20	3	C,D	2.839	1	0	1	1
+3CFK	B	ok	1	1	1	M	3.993	0	0	0	1
+3CFK	D	ok	1	29	4	N	2.734	1	1	1	1
+3CFK	F	ok	0	0	0			0	0	0	1
+3CFK	H	ok	0	0	0			0	0	0	1
+3CFK	I	ok	1	9	2	B	2.99	0	1	1	1
+3CFK	K	ok	1	31	4	P	2.732	1	1	1	1
+3CFK	N	ok	1	1	1	A	3.192	0	0	0	1
+3CFK	P	ok	1	3	1	E	2.984	0	0	0	1
+3D69	B	ok	0	0	0			0	0	0	1
+3D69	H	ok	0	0	0			0	0	0	1
+3DGG	B	ok	0	0	0			0	0	0	1
+3DGG	D	ok	1	48	4	A	2.591	1	1	1	1
+3DIF	B	ok	1	28	4	C,D	2.199	1	1	1	1
+3DIF	D	ok	1	8	2	B	2.66	1	0	1	1
+3EO9	H	ok	1	29	5	H	2.571	0	0	0	1
+3EYO	B	ok	0	0	0			0	0	0	1
+3EYO	D	ok	0	0	0			0	0	0	1
+3EYQ	D	ok	1	24	3	D	0.449	0	1	1	1
+3F12	B	ok	0	0	0			0	0	0	1
+3F12	D	ok	1	3	2	C	3.102	1	0	1	1
+3FZU	C	ok	1	27	3	D	3.13	0	1	1	1
+3FZU	H	ok	1	21	4	L	2.969	1	1	1	1
+3G6A	B	ok	1	13	4	B	3.003	1	1	1	1
+3G6A	H	ok	1	23	7	B,H	3.275	1	1	1	1
+3GIZ	H	ok	1	53	7	H,L	2.818	1	1	1	1
+3GJE	B	ok	0	0	0			0	0	0	1
+3GJE	H	ok	0	0	0			0	0	0	1
+3HI5	H	ok	1	29	6	H,L	2.441	1	1	1	1
+3HMW	H	ok	1	12	4	H	2.671	1	0	1	1
+3JUY	B	ok	0	0	0			0	0	0	1
+3KYM	B	ok	0	0	0			0	0	0	1
+3KYM	D	ok	1	25	3	G,H	2.778	1	1	1	1
+3KYM	F	ok	0	0	0			0	0	0	1
+3KYM	H	ok	1	27	4	C,D	2.524	1	1	1	1
+3KYM	J	ok	0	0	0			0	0	0	1
+3KYM	L	ok	1	15	4	B	3.284	1	1	1	1
+3KYM	N	ok	0	0	0			0	0	0	1
+3KYM	P	ok	0	0	0			0	0	0	1
+3LMJ	H	ok	0	0	0			0	0	0	1
+3LRS	A	ok	1	6	2	F	3.26	1	0	1	1
+3LRS	C	ok	0	0	0			0	0	0	1
+3LRS	E	ok	0	0	0			0	0	0	1
+3LRS	H	ok	1	6	2	D	3.186	1	0	1	1
+3MLT	E	ok	1	2	2	L	3.697	0	0	0	1
+3MLT	I	ok	1	43	5	L	2.656	1	1	1	1
+3MME	A	ok	1	17	3	A,L	2.936	1	1	1	1
+3MME	C	ok	0	0	0			0	0	0	1
+3MME	H	ok	1	15	2	H	3.226	1	1	1	1
+3MUG	B	ok	1	2	1	B	3.839	0	1	1	1
+3MUG	D	ok	0	0	0			0	0	0	1
+3MUG	F	ok	0	0	0			0	0	0	1
+3MUG	H	ok	1	2	1	H	3.692	0	1	1	1
+3MUG	J	ok	0	0	0			0	0	0	1
+3MUG	L	ok	0	0	0			0	0	0	1
+3N9G	H	ok	1	4	2	H	3.134	1	1	1	1
+3NFS	H	ok	1	15	2	H,L	2.77	0	0	0	1
+3O11	B	ok	1	30	5	B,H	2.904	1	1	1	1
+3O11	H	ok	1	33	4	B,H	2.872	1	1	1	1
+3PIQ	A	ok	1	38	3	K	2.855	1	1	1	1
+3PIQ	C	ok	1	37	3	L	2.735	1	1	1	1
+3PIQ	E	ok	1	30	2	I	2.935	1	1	1	1
+3PIQ	G	ok	0	0	0			0	0	0	0
+3PIQ	H	ok	1	16	3	B	2.907	1	1	1	1
+3PIQ	J	ok	1	29	3	F	2.619	1	1	1	1
+3Q6F	B	ok	1	40	3	I	2.672	1	1	1	1
+3Q6F	D	ok	0	0	0			0	0	0	0
+3Q6F	F	ok	1	29	2	G	2.874	1	1	1	1
+3Q6F	H	ok	1	29	2	C	2.848	1	1	1	1
+3Q6F	J	ok	1	29	3	K	2.883	1	1	1	1
+3Q6F	L	ok	1	21	2	E	2.672	1	1	1	1
+3QEG	H	ok	1	24	3	H,L	2.738	0	1	1	1
+3RPI	A	ok	1	10	2	L	3.217	1	1	1	1
+3RPI	H	ok	1	38	5	A,B	3.166	1	1	1	1
+3TNN	C	ok	1	22	3	D	2.643	1	1	1	1
+3U0W	H	ok	1	2	2	L	3.755	0	0	0	1
+3U46	A	ok	1	5	1	H	3.192	1	1	1	1
+3U46	H	ok	1	1	1	H	3.729	1	0	1	1
+3U4B	H	ok	1	2	1	H	3.323	0	1	1	1
+3U6R	A	ok	1	34	6	A,H	2.692	1	1	1	1
+3UPC	E	ok	0	0	0			0	0	0	1
+3UPC	F	ok	0	0	0			0	0	0	1
+3UPC	J	ok	0	0	0			0	0	0	1
+3W9D	A	ok	1	72	6	D	2.751	1	1	1	1
+3W9D	C	ok	1	7	3	B	3.354	1	1	1	1
+3ZHD	A	ok	1	9	2	A,B	3.359	1	1	1	1
+4BUH	A	ok	1	62	7	A,B	2.617	1	1	1	1
+4D9L	H	ok	1	36	3	J,K,O	3.086	1	1	1	1
+4D9L	I	ok	1	8	2	K	3.403	0	0	0	1
+4D9L	J	ok	1	25	4	H,K,O	3.132	1	1	1	1
+4D9L	K	ok	1	27	4	I,J,N	3.132	1	1	1	1
+4DN3	H	ok	1	31	6	L	3.171	1	1	1	1
+4EOW	H	ok	1	1	1	L	3.976	0	0	0	1
+4ERS	H	ok	1	21	3	A	2.529	1	1	1	1
+4EVN	A	ok	0	0	0			0	0	0	1
+4EVN	C	ok	1	1	1	K	3.439	0	1	1	1
+4EVN	E	ok	0	0	0			0	0	0	1
+4EVN	G	ok	1	9	3	C	2.868	1	1	1	1
+4EVN	I	ok	1	11	4	O	2.992	1	1	1	1
+4EVN	K	ok	0	0	0			0	0	0	1
+4EVN	M	ok	0	0	0			0	0	0	1
+4EVN	O	ok	0	0	0			0	0	0	1
+4F57	H	ok	1	52	7	H,L	2.869	1	1	1	1
+4F58	I	ok	0	0	0			0	0	0	1
+4F58	J	ok	0	0	0			0	0	0	1
+4FNL	I	ok	0	0	0			0	0	0	1
+4FQH	A	ok	1	14	4	A	3.272	1	1	1	1
+4FQL	H	ok	1	58	7	H,L	2.753	1	1	1	1
+4FZE	H	ok	1	4	1	L	3.264	0	0	0	1
+4GW4	A	ok	1	14	2	L	2.562	0	1	1	1
+4GW4	H	ok	1	46	5	A,B	2.59	1	1	1	1
+4GXV	H	ok	1	16	3	I,M	2.756	1	1	1	1
+4GXV	I	ok	1	43	6	H,L	2.709	0	1	1	1
+4HFW	H	ok	1	7	2	H	3.452	0	1	1	1
+4HH9	B	ok	1	74	6	A,B	2.526	0	1	1	1
+4HH9	D	ok	1	71	5	C,D	2.525	0	1	1	1
+4HIE	B	ok	1	19	3	A,B	3.026	1	1	1	1
+4HK0	A	ok	0	0	0			0	0	0	1
+4HK0	C	ok	1	16	2	D	3.315	1	1	1	1
+4HK3	J	ok	0	0	0			0	0	0	1
+4HKB	A	ok	0	0	0			0	0	0	1
+4HKB	C	ok	1	7	1	C	2.719	0	1	1	1
+4HKB	E	ok	0	0	0			0	0	0	1
+4HKB	G	ok	1	12	2	I	3.254	1	1	1	1
+4HKB	I	ok	1	2	1	A	3.061	0	0	0	1
+4HKB	J	ok	0	0	0			0	0	0	1
+4HQQ	H	ok	1	17	3	H	2.805	0	1	1	1
+4IMK	A	ok	1	17	3	C,D	2.864	1	0	1	1
+4IML	A	ok	1	8	1	B	2.953	1	1	1	1
+4IML	H	ok	1	8	1	L	3.058	1	1	1	1
+4JDV	A	ok	1	26	4	H	2.973	1	1	1	1
+4JFX	B	ok	0	0	0			0	0	0	1
+4JFY	B	ok	0	0	0			0	0	0	1
+4JFY	H	ok	0	0	0			0	0	0	1
+4JHA	H	ok	1	61	6	H	2.591	1	1	1	1
+4JZN	A	ok	1	14	3	B,I	2.775	1	1	1	1
+4JZN	C	ok	1	40	5	C,D	2.912	1	1	1	1
+4K7P	Y	ok	1	24	5	H,L,X	3.223	1	1	1	1
+4K8R	H	ok	0	0	0			0	0	0	1
+4KQ3	H	ok	0	0	0			0	0	0	1
+4KV5	J	ok	0	0	0			0	0	0	1
+4KY1	H	ok	1	1	1	H	3.968	1	0	1	1
+4LLU	A	ok	0	0	0			0	0	0	1
+4LLV	E	ok	0	0	0			0	0	0	1
+4LLY	A	ok	0	0	0			0	0	0	1
+4LLY	C	ok	0	0	0			0	0	0	1
+4LRI	C	ok	1	17	4	B	2.503	1	1	1	1
+4LRI	P	ok	1	2	1	B	2.979	0	0	0	1
+4LRN	H	ok	1	68	8	H,L	2.581	1	1	1	1
+4M6M	H	ok	1	30	5	H,L	2.724	1	1	1	1
+4M6N	H	ok	1	25	4	L	2.859	1	1	1	1
+4NHG	A	ok	0	0	0			0	0	0	0
+4NHG	D	ok	0	0	0			0	0	0	1
+4NHG	E	ok	1	19	3	H,M	2.487	0	1	1	1
+4NHG	H	ok	1	2	1	E	3.516	0	0	0	1
+4NHG	I	ok	0	0	0			0	0	0	1
+4NHG	M	ok	1	1	1	E	3.674	1	0	1	1
+4NM4	H	ok	1	14	3	H	3.127	1	1	1	1
+4NM4	I	ok	1	13	3	I,M	3.207	1	1	1	1
+4NRX	D	ok	1	8	3	B	3.359	0	0	0	1
+4NRY	A	ok	1	1	1	A	3.788	1	0	1	1
+4NRY	H	ok	1	4	3	A,H	3.441	1	1	1	1
+4NUG	H	ok	1	17	2	H,L	3.315	1	1	1	1
+4NUJ	B	ok	1	16	3	A,B	2.341	1	1	1	1
+4NWU	H	ok	1	26	4	H	2.694	1	1	1	1
+4NYL	A	ok	1	37	4	H,L	2.69	1	1	1	1
+4NYL	C	ok	1	11	2	E,F	3.453	0	1	1	1
+4NYL	E	ok	1	19	3	C,D	3.196	1	1	1	1
+4NYL	H	ok	1	42	4	A,B	2.69	1	1	1	1
+4NZT	H	ok	1	27	3	H	3.081	1	1	1	1
+4O5L	H	ok	1	59	8	H,L	2.654	1	1	1	1
+4OCR	H	ok	1	37	6	H,L	2.922	1	1	1	1
+4OCS	H	ok	0	0	0			0	0	0	1
+4OCW	H	ok	0	0	0			0	0	0	1
+4OD1	H	ok	0	0	0			0	0	0	1
+4OD3	H	ok	1	4	1	H	3.223	0	0	0	1
+4ODH	H	ok	1	34	5	H,L	2.105	1	1	1	1
+4ORG	A	ok	0	0	0			0	0	0	1
+4ORG	C	ok	0	0	0			0	0	0	1
+4ORG	E	ok	0	0	0			0	0	0	1
+4ORG	H	ok	0	0	0			0	0	0	1
+4PY7	A	ok	0	0	0			0	0	0	1
+4PY7	I	ok	1	1	1	B	3.836	0	0	0	1
+4RIR	A	ok	1	19	4	A	2.5	0	0	0	1
+4RIR	H	ok	1	39	6	H,L	2.941	1	1	1	1
+4RQQ	B	ok	1	2	1	C	3.716	0	0	0	1
+4RQQ	D	ok	1	40	5	H	2.265	1	1	1	1
+4RQQ	H	ok	0	0	0			0	0	0	1
+4TOY	H	ok	1	39	6	H	2.663	1	1	1	1
+4UB0	H	ok	1	2	1	L	3.746	0	1	1	1
+4UOK	A	not_xray									
+4UOM	H	not_xray									
+4UT7	H	ok	1	39	4	H	2.709	1	1	1	1
+4WUK	H	ok	1	45	7	H,L	2.704	1	1	1	1
+4X4X	A	ok	1	28	3	A,B	3.206	0	1	1	1
+4X4X	C	ok	1	15	1	D	2.549	0	1	1	1
+4XBP	A	ok	1	8	3	E	3.22	0	0	0	1
+4XBP	C	ok	0	0	0			0	0	0	1
+4XBP	E	ok	1	8	5	A,B	3.533	0	0	0	1
+4XBP	H	ok	0	0	0			0	0	0	1
+4XCC	H	ok	1	47	8	H	3.169	1	1	1	1
+4XCE	A	ok	1	17	5	A,B	2.672	1	1	1	1
+4XCE	C	ok	0	0	0			0	0	0	1
+4XCE	H	ok	0	0	0			0	0	0	1
+4XCN	G	ok	1	15	3	A,E	3.19	0	1	1	1
+4XCY	C	ok	1	10	3	G,H	3.131	1	1	1	1
+4XCY	E	ok	0	0	0			0	0	0	1
+4XCY	G	ok	1	8	4	C	3.131	1	1	1	1
+4XCY	J	ok	0	0	0			0	0	0	1
+4YAQ	A	ok	1	5	1	H	2.414	0	0	0	1
+4YGV	A	ok	0	0	0			0	0	0	1
+4YGV	F	ok	0	0	0			0	0	0	1
+4YHL	H	ok	1	41	4	H,L	2.973	1	1	1	1
+4YHN	A	ok	0	0	0			0	0	0	1
+4YHN	F	ok	0	0	0			0	0	0	1
+4YHP	A	ok	1	10	3	H,P	2.753	0	1	1	1
+4YHP	E	ok	1	6	3	C,Q	2.843	0	1	1	1
+4ZD3	H	ok	0	0	0			0	0	0	1
+4ZYK	H	ok	1	2	1	A	3.628	0	0	0	1
+5AWN	H	ok	1	35	5	L	2.897	1	1	1	1
+5BK5	B	ok	1	25	4	A	2.623	1	1	1	1
+5BK5	F	ok	1	22	4	E	2.348	1	1	1	1
+5BQ7	A	ok	1	29	3	A,B	2.558	1	1	1	1
+5BVJ	B	ok	1	42	7	A,B,C	2.749	1	1	1	1
+5BVJ	D	ok	1	44	3	C,D	2.778	1	1	1	1
+5BVJ	F	ok	1	36	3	C,E	2.735	1	1	1	1
+5BVJ	H	ok	1	40	7	E,G,H	2.669	1	1	1	1
+5C2B	H	ok	0	0	0			0	0	0	1
+5CD3	A	ok	0	0	0			0	0	0	1
+5CD3	C	ok	0	0	0			0	0	0	1
+5CD3	E	ok	1	45	5	H	2.65	1	1	1	1
+5CD3	G	ok	0	0	0			0	0	0	1
+5CGY	C	ok	1	31	5	L	3.02	1	1	1	1
+5CGY	H	ok	1	38	6	D	2.787	1	1	1	1
+5CHN	A	ok	1	12	3	L	2.941	1	0	1	1
+5CHN	H	ok	1	6	2	B	3.109	1	0	1	1
+5CIP	A	ok	1	12	4	H,L	3.291	1	1	1	1
+5CIP	H	ok	0	0	0			0	0	0	1
+5DK3	G	ok	0	0	0			0	0	0	1
+5DR5	H	ok	1	21	3	H,L	3.051	1	1	1	1
+5ESA	A	ok	1	29	3	A	2.929	1	1	1	1
+5EZJ	A	ok	0	0	0			0	0	0	1
+5F7E	H	ok	1	18	5	H	2.996	1	1	1	1
+5F89	A	ok	1	15	2	H	2.926	1	1	1	1
+5F89	H	ok	1	39	4	A	2.926	1	1	1	1
+5FCS	H	ok	0	0	0			0	0	0	1
+5GRV	L	ok	1	69	6	K,L	2.466	1	1	1	1
+5GRW	A	ok	1	37	4	A,B	2.343	1	1	1	1
+5GRX	G	ok	1	48	4	G,H	2.601	1	1	1	1
+5GRY	G	ok	1	14	2	G	3.119	0	1	1	1
+5GRZ	G	ok	1	23	4	A,G	2.929	0	1	1	1
+5GS1	B	ok	1	8	3	L	3.328	1	1	1	1
+5GS1	C	ok	1	51	4	I,J	2.423	1	1	1	1
+5GS1	N	ok	0	0	0			0	0	0	1
+5GS1	P	ok	1	48	4	E,F	2.495	1	1	1	1
+5GS1	R	ok	0	0	0			0	0	0	1
+5GZR	H	not_xray									
+5GZR	M	not_xray									
+5I16	B	ok	1	41	4	B,H,L	2.827	1	1	1	1
+5I17	B	ok	0	0	0			0	0	0	1
+5I17	H	ok	1	40	6	A,B	2.758	1	1	1	1
+5I19	H	ok	0	0	0			0	0	0	1
+5I1A	B	ok	1	18	3	H	2.661	1	1	1	1
+5I1D	B	ok	1	8	4	H	2.968	1	1	1	1
+5I1D	H	ok	1	5	3	B	3.488	1	0	1	1
+5I1J	H	ok	1	19	4	H	3.042	1	0	1	1
+5I1L	B	ok	1	11	2	H	3.084	0	1	1	1
+5IBT	H	ok	0	0	0			0	0	0	1
+5IBU	G	ok	0	0	0			0	0	0	1
+5IBU	H	ok	1	32	6	L	2.822	1	1	1	1
+5IFH	H	ok	1	5	2	L	3.474	0	0	0	1
+5IHZ	A	ok	0	0	0			0	0	0	1
+5IHZ	C	ok	0	0	0			0	0	0	1
+5IHZ	E	ok	0	0	0			0	0	0	1
+5IHZ	H	ok	0	0	0			0	0	0	1
+5IT2	H	ok	1	23	4	H	2.605	0	0	0	1
+5JO4	A	ok	0	0	0			0	0	0	1
+5JOF	A	ok	1	26	6	F,L	2.988	1	1	1	1
+5JOF	C	ok	1	29	6	F	3.229	1	1	1	1
+5JOF	E	ok	1	6	1	H	2.835	0	1	1	1
+5JOF	H	ok	1	5	1	E	3.272	0	1	1	1
+5JQD	C	ok	1	25	5	B,D	3.145	1	1	1	1
+5JQD	D	ok	1	2	2	A,C	3.295	0	1	1	1
+5N2K	B	ok	1	73	5	D,E,F	1.915	1	1	1	1
+5N2K	D	ok	1	65	5	O,P	1.913	1	1	1	1
+5N2K	F	ok	1	47	4	B	1.915	1	1	1	1
+5N2K	H	ok	1	72	5	K,L	1.952	1	1	1	1
+5N2K	J	ok	0	0	0			0	0	0	1
+5N2K	L	ok	1	76	5	G,H	1.952	1	1	1	1
+5N2K	N	ok	0	0	0			0	0	0	1
+5N2K	P	ok	1	70	5	C,D	1.913	1	1	1	1
+5N4J	H	ok	1	35	6	L	2.71	1	1	1	1
+5OD8	A	ok	1	40	3	A	3.142	1	1	1	1
+5ODB	A	ok	1	7	2	B	2.651	0	0	0	1
+5TDN	B	ok	1	28	3	C	2.807	1	1	1	1
+5TDN	D	ok	0	0	0			0	0	0	1
+5TDO	B	ok	1	23	3	C	2.828	0	1	1	1
+5TDO	D	ok	0	0	0			0	0	0	1
+5TDP	B	ok	1	28	3	C	2.842	1	1	1	1
+5TDP	D	ok	0	0	0			0	0	0	1
+5TF1	H	ok	0	0	0			0	0	0	1
+5TGB	A	ok	1	1	1	H	3.575	0	0	0	1
+5TGB	H	ok	1	14	2	B	2.83	1	1	1	1
+5TPL	H	ok	1	24	4	H,L	2.646	1	1	1	1
+5TQA	A	ok	0	0	0			0	0	0	1
+5TQA	H	ok	0	0	0			0	0	0	1
+5U0R	H	ok	1	14	2	H	2.997	1	1	1	1
+5U0U	G	ok	0	0	0			0	0	0	1
+5U15	A	ok	0	0	0			0	0	0	1
+5U15	H	ok	0	0	0			0	0	0	1
+5U3D	B	ok	1	36	6	C,E	2.648	1	1	1	1
+5U4R	A	ok	1	3	1	H	3.484	0	0	0	1
+5U4R	H	ok	1	7	1	A	2.84	0	0	0	1
+5UIX	H	ok	1	4	1	H	2.775	0	1	1	1
+5UR8	A	ok	1	70	5	A,B	2.741	1	1	1	1
+5UXQ	A	ok	1	10	3	B	2.844	1	0	1	1
+5UXQ	H	ok	1	18	3	L	2.637	1	0	1	1
+5UY3	A	ok	1	5	2	B	3.251	1	0	1	1
+5UY3	H	ok	1	2	1	A	3.716	0	0	0	1
+5V7R	H	ok	1	15	4	H	3.134	1	1	1	1
+5VKK	A	ok	1	36	4	B	2.683	0	1	1	1
+5VKK	H	ok	1	43	5	A,H,L	2.346	1	1	1	1
+5VR9	A	ok	0	0	0			0	0	0	1
+5VR9	H	ok	1	51	5	H,L	2.714	1	0	1	1
+5VSH	A	ok	1	24	4	C	2.745	1	1	1	1
+5VSH	C	ok	1	37	5	A	2.737	1	1	1	1
+5VSH	E	ok	1	36	5	H	2.756	1	1	1	1
+5VSH	H	ok	1	25	4	E	2.844	1	1	1	1
+5VZ1	B	ok	1	112	9	A,B	2.682	1	1	1	1
+5VZ1	D	ok	0	0	0			0	0	0	1
+5W1G	H	ok	1	14	3	H,L	2.78	1	1	1	1
+5WCA	H	ok	1	13	5	L	2.71	1	0	1	1
+5WHJ	H	ok	0	0	0			0	0	0	1
+5WL2	A	ok	1	6	3	A,H	3.42	1	1	1	1
+5WL2	H	ok	1	12	5	A,H	3.32	1	1	1	1
+5WUV	H	ok	1	62	8	H,L	2.839	1	1	1	1
+5XAJ	A	ok	0	0	0			0	0	0	1
+5XAJ	E	ok	0	0	0			0	0	0	1
+5XJ3	A	ok	0	0	0			0	0	0	1
+5XJ3	D	ok	1	14	3	A	3.027	1	1	1	1
+5XJ3	G	ok	1	18	3	J	2.581	1	1	1	1
+5XJ3	J	ok	0	0	0			0	0	0	1
+5XJ4	H	ok	0	0	0			0	0	0	1
+5XRQ	A	ok	1	6	2	L	3.096	1	0	1	1
+5XRQ	H	ok	1	4	2	B	3.136	1	0	1	1
+5Y2K	A	ok	1	12	3	B	2.504	1	0	1	1
+5Y2K	C	ok	1	26	3	D	2.659	1	1	1	1
+5Y2K	E	ok	1	17	3	G	2.525	1	0	1	1
+5Y2K	G	ok	0	0	0			0	0	0	1
+5Y2M	I	ok	0	0	0			0	0	0	1
+5Y2M	K	ok	0	0	0			0	0	0	1
+5Y9K	H	ok	1	45	7	H,L	2.809	1	1	1	1
+6AL4	B	ok	0	0	0			0	0	0	1
+6AL4	D	ok	1	15	4	A,B	2.737	1	0	1	1
+6AL4	F	ok	1	6	2	E	3.547	1	1	1	1
+6AMJ	B	ok	0	0	0			0	0	0	1
+6AMJ	H	ok	1	36	7	B	3.088	1	1	1	1
+6AMM	H	ok	1	1	1	L	3.87	0	0	0	1
+6AND	H	ok	1	5	2	H,K	3.559	1	1	1	1
+6ANI	H	ok	0	0	0			0	0	0	1
+6ANP	B	ok	1	35	6	H	3.197	1	1	1	1
+6ANP	H	ok	1	7	2	A,B	2.484	0	1	1	1
+6APC	H	ok	1	51	5	H,L	2.371	1	1	1	1
+6AZX	A	ok	1	1	1	D	3.772	0	0	0	1
+6AZX	C	ok	1	21	3	B	2.789	1	1	1	1
+6B6Z	B	ok	1	116	9	A,B	2.672	1	1	1	1
+6B6Z	D	ok	0	0	0			0	0	0	1
+6BHZ	H	ok	0	0	0			0	0	0	1
+6BHZ	I	ok	1	31	3	L	2.763	1	1	1	1
+6BI0	I	ok	1	22	4	H,L	2.816	0	1	1	1
+6BI2	H	ok	0	0	0			0	0	0	1
+6BJZ	H	ok	1	42	6	H	2.701	1	1	1	1
+6BTJ	A	ok	1	39	4	H	2.819	1	1	1	1
+6BTJ	H	ok	1	13	3	H	2.91	1	1	1	1
+6CW2	A	ok	0	0	0			0	0	0	1
+6D11	A	ok	1	29	4	D	2.414	1	1	1	1
+6DCV	B	ok	0	0	0			0	0	0	1
+6DCV	H	ok	0	0	0			0	0	0	1
+6DL8	A	ok	0	0	0			0	0	0	1
+6DL8	H	ok	0	0	0			0	0	0	1
+6DLA	H	ok	1	30	5	H,L	2.555	1	1	1	1
+6DLB	H	ok	1	23	5	H,L	2.763	1	1	1	1
+6DSI	A	ok	1	20	3	A	3.21	1	0	1	1
+6DWC	B	ok	1	30	5	H	2.738	1	1	1	1
+6DWC	H	ok	1	14	4	B	2.932	1	0	1	1
+6DWI	B	ok	0	0	0			0	0	0	1
+6DWI	F	ok	0	0	0			0	0	0	1
+6DWI	N	ok	0	0	0			0	0	0	1
+6E65	H	ok	1	17	4	H,L	3.153	1	0	1	1
+6EA5	Q	ok	1	20	6	D,E,F	2.994	1	1	1	1
+6EA7	Q	ok	1	36	6	D,E,F	2.887	1	1	1	1
+6EHV	X	ok	1	13	2	X	2.835	1	1	1	1
+6EHW	B	ok	1	37	4	B	2.921	1	1	1	1
+6EHX	B	ok	1	41	4	B	2.877	1	1	1	1
+6EHY	A	ok	1	21	4	B	3.264	1	1	1	1
+6ELE	A	ok	0	0	0			0	0	0	1
+6ELE	H	ok	0	0	0			0	0	0	1
+6ELJ	A	ok	1	11	4	B,L	2.871	1	0	1	1
+6ELJ	H	ok	0	0	0			0	0	0	1
+6ELL	A	ok	1	4	1	L	2.961	0	0	0	1
+6ELL	H	ok	0	0	0			0	0	0	1
+6EMJ	A	ok	0	0	0			0	0	0	1
+6EMJ	H	ok	0	0	0			0	0	0	1
+6FFJ	A	ok	0	0	0			0	0	0	1
+6FG1	H	ok	0	0	0			0	0	0	1
+6FG2	H	ok	0	0	0			0	0	0	1
+6FG2	I	ok	0	0	0			0	0	0	1
+6FOE	A	ok	0	0	0			0	0	0	1
+6FOE	H	ok	0	0	0			0	0	0	1
+6GC2	H	ok	1	7	3	L	3.464	1	0	1	1
+6GHG	H	ok	1	44	7	A,B	2.722	1	1	1	1
+6J9O	H	ok	1	16	2	H	2.763	1	1	1	1
+6KR0	A	ok	1	29	6	C	3.281	1	1	1	1
+6LUN	A	ok	1	21	2	B	2.734	0	1	1	1
+6LUN	C	ok	1	47	7	B,C,D	2.708	1	1	1	1
+6MEE	A	ok	1	7	3	C	3.51	1	1	1	1
+6MEE	C	ok	1	9	3	A	3.476	1	1	1	1
+6MEF	H	ok	1	6	3	H	3.444	1	1	1	1
+6MEG	H	ok	1	36	2	H	3.442	1	1	1	1
+6MFJ	A	ok	1	22	5	H,L	3.111	1	1	1	1
+6MFJ	H	ok	1	2	1	A	3.391	1	0	1	1
+6MH2	B	ok	0	0	0			0	0	0	1
+6MH2	D	ok	1	18	2	A	2.659	0	1	1	1
+6MNF	H	ok	1	28	3	A	2.537	1	0	1	1
+6MY4	H	ok	0	0	0			0	0	0	1
+6MY5	A	ok	0	0	0			0	0	0	1
+6MY5	H	ok	0	0	0			0	0	0	1
+6N32	H	ok	1	25	4	M	2.903	1	1	1	1
+6NB8	H	ok	1	36	7	H,L	2.523	1	1	1	1
+6NOU	A	ok	0	0	0			0	0	0	1
+6NOV	C	ok	0	0	0			0	0	0	1
+6O41	B	ok	1	22	3	C	2.85	1	1	1	1
+6O41	D	ok	0	0	0			0	0	0	1
+6OC7	H	ok	1	39	5	H,L	2.775	1	1	1	1
+6OED	A	ok	0	0	0			0	0	0	1
+6OED	C	ok	1	2	1	B	3.639	1	0	1	1
+6OED	H	ok	0	0	0			0	0	0	1
+6OKQ	A	ok	0	0	0			0	0	0	1
+6OKQ	D	ok	0	0	0			0	0	0	1
+6OKQ	F	ok	0	0	0			0	0	0	0
+6P9I	A	ok	1	1	1	B	3.932	0	0	0	1
+6P9I	C	ok	0	0	0			0	0	0	1
+6P9J	A	ok	1	20	4	B,L	2.891	1	1	1	1
+6P9J	H	ok	1	16	4	L	3.004	1	1	1	1
+6PE9	A	ok	1	50	7	I	2.716	1	1	1	1
+6PHG	A	ok	1	18	5	A,B	2.542	1	1	1	1
+6PZG	H	ok	1	21	3	H,L	2.703	1	0	1	1
+6PZH	B	ok	1	35	4	H	2.734	1	1	1	1
+6PZH	H	ok	1	51	6	A,B	2.864	1	1	1	1
+6QB9	A	ok	1	92	7	X	2.648	1	1	1	1
+6QBC	H	ok	0	0	0			0	0	0	1
+6QF6	A	ok	0	0	0			0	0	0	1
+6QF9	A	ok	1	19	5	B	2.773	1	1	1	1
+6RCO	A	ok	1	30	3	A	3.155	1	1	1	1
+6RCS	A	ok	0	0	0			0	0	0	1
+6RLM	A	ok	0	0	0			0	0	0	1
+6RLM	E	ok	0	0	0			0	0	0	0
+6RLM	M	ok	0	0	0			0	0	0	0
+6RLM	O	ok	0	0	0			0	0	0	1
+6TKB	HHH	ok	0	0	0			0	0	0	1
+6TKB	III	ok	1	1	1	HHH	3.931	0	0	0	1
+6TKC	HHH	ok	1	3	1	HHH	3.63	1	1	1	1
+6TKD	HHH	ok	1	6	3	HHH	3.435	1	1	1	1
+6TKE	HHH	ok	1	7	2	HHH	3.306	1	1	1	1
+6TKF	HHH	ok	1	9	2	HHH	3.235	1	1	1	1
+6U8C	D	ok	1	38	4	D	2.737	1	1	1	1
+6U8C	H	ok	1	28	4	H	2.67	1	1	1	1
+6UTE	A	ok	0	0	0			0	0	0	1
+6UTE	E	ok	0	0	0			0	0	0	1
+6UTE	G	ok	1	15	3	B	3.054	1	1	1	1
+6UTE	I	ok	0	0	0			0	0	0	1
+6VI2	B	ok	1	30	3	D	2.777	1	1	1	1
+6VI2	D	ok	1	24	3	B,D	2.946	1	1	1	1
+6W4W	H	ok	1	21	2	H	2.673	1	1	1	1
+6W51	M	ok	1	25	4	A,C	2.066	0	1	1	1
+6W51	Q	ok	1	24	2	G,I	2.092	0	0	0	1
+6W51	S	ok	1	20	2	J,L	2.842	1	0	1	1
+6W5A	H	ok	1	4	2	H	3.112	1	1	1	1
+6W5D	A	ok	1	45	6	B	2.395	1	1	1	1
+6W5D	H	ok	1	26	6	L	2.374	1	1	1	1
+6W73	H	ok	1	13	1	H	2.913	1	1	1	1
+6W7Y	A	ok	0	0	0			0	0	0	1
+6W7Y	H	ok	1	3	1	A	3.474	0	0	0	1
+6WGB	A	ok	1	7	3	D	2.922	1	0	1	1
+6WGB	C	ok	0	0	0			0	0	0	1
+6WGJ	A	ok	1	38	4	F	2.951	1	1	1	1
+6WGJ	C	ok	1	30	5	H	3.095	1	1	1	1
+6WGJ	E	ok	1	16	3	D	3.067	1	1	1	1
+6WGJ	G	ok	1	20	4	B	2.931	1	1	1	1
+6WGK	A	ok	1	45	5	F	2.879	1	1	1	1
+6WGK	C	ok	1	32	4	H	2.926	1	1	1	1
+6WGK	E	ok	0	0	0			0	0	0	1
+6WGK	G	ok	0	0	0			0	0	0	1
+6WLA	H1	ok	1	19	4	H2,L2	2.596	1	1	1	1
+6WOR	H	ok	1	6	2	L	3.175	0	0	0	1
+6WOS	H	ok	1	19	4	H	3.113	1	0	1	1
+6WS6	C	ok	1	19	3	D	2.855	1	1	1	1
+6WS6	E	ok	1	29	5	D	2.784	1	1	1	1
+6WYR	H	ok	0	0	0			0	0	0	1
+6XRJ	A	ok	1	12	2	E,F	2.772	1	1	1	1
+6XRJ	C	ok	1	23	2	E	1.813	0	0	0	1
+6XRJ	E	ok	1	22	4	C,E	1.813	0	1	1	1
+6XRJ	H	ok	1	8	1	C	2.58	0	0	0	1
+6XUL	A	ok	1	14	1	A	3.406	0	0	0	1
+6XUL	C	ok	1	3	1	C	3.126	0	0	0	1
+6XUL	E	ok	0	0	0			0	0	0	1
+6XUL	G	ok	1	13	1	G	3.43	0	0	0	1
+6XUL	H	ok	1	8	1	H	3.404	0	0	0	1
+6XUL	J	ok	1	12	1	J	3.564	0	0	0	1
+6ZTD	H	ok	1	1	1	L	3.923	0	0	0	1
+7BM5	B	ok	1	42	5	H,L	2.99	1	1	1	1
+7BM5	D	ok	0	0	0			0	0	0	1
+7BM5	F	ok	0	0	0			0	0	0	1
+7BM5	H	ok	0	0	0			0	0	0	1
+7BM5	K	ok	0	0	0			0	0	0	1
+7DF1	E	ok	1	12	3	B	2.909	0	1	1	1
+7DF1	H	ok	1	13	3	A	2.851	0	1	1	1
+7DUN	H	ok	1	18	3	L	2.531	1	0	1	1
+7JKM	H	ok	1	59	6	K	2.621	1	1	1	1
+7JXD	A	ok	1	19	3	C	2.738	0	1	1	1
+7JXD	C	ok	1	10	2	B	2.204	1	1	1	1
+7JXE	H	ok	1	16	4	H,L	3.282	1	1	1	1
+7K8P	H	ok	0	0	0			0	0	0	1
+7K8Q	H	ok	1	42	6	H	2.652	1	1	1	1
+7KBP	A	ok	1	42	5	B,C,D	2.512	1	1	1	1
+7KFG	A	ok	1	6	2	A	3.702	0	1	1	1
+7KZC	H	ok	0	0	0			0	0	0	1
+7L79	A	ok	1	15	3	L	2.974	1	1	1	1
+7LSB	B	ok	0	0	0			0	0	0	1
+7LSI	A	ok	1	21	4	C	2.861	1	1	1	1
+7LSI	B	ok	0	0	0			0	0	0	1
+7LUD	A	ok	1	42	6	H,L	2.888	1	1	1	1
+7LYW	A	ok	0	0	0			0	0	0	1
+7LYW	C	ok	0	0	0			0	0	0	1
+7LYW	H	ok	0	0	0			0	0	0	1
+7M1C	H	ok	1	23	5	H,L	2.576	1	1	1	1
+7N04	H	ok	1	1	1	L	3.322	1	0	1	1
+7N3E	H	ok	0	0	0			0	0	0	1
+7N3F	H	ok	1	5	4	H,L	3.412	0	0	0	1
+7N6P	A	ok	1	42	5	H	2.295	1	1	1	1
+7N6P	H	ok	1	20	4	A	2.69	1	1	1	1
+7NC0	H	ok	1	3	2	L	3.469	0	0	0	1
+7NFA	C	ok	0	0	0			0	0	0	1
+7NFA	D	ok	0	0	0			0	0	0	1
+7RE9	A	ok	1	21	3	B	2.282	0	1	1	1
+7RE9	H	ok	1	2	2	H	3.421	0	1	1	1
+7RPT	A	ok	1	16	3	B	2.848	1	1	1	1
+7RPT	C	ok	0	0	0			0	0	0	1
+7RPT	E	ok	1	15	3	F	2.933	1	1	1	1
+7RPT	G	ok	1	8	2	E	3.5	0	1	1	1
+7RQP	A	ok	1	23	6	B	2.807	1	1	1	1
+7S8G	H	ok	1	11	5	h	2.956	1	1	1	1
+7S8G	h	ok	1	37	4	H	2.257	1	1	1	1
+7SEN	H	ok	1	23	3	H	3.028	1	1	1	1
+7SJM	H	ok	1	25	6	H,L	2.706	1	0	1	1
+7SN1	H	ok	1	66	8	H,L	2.717	1	1	1	1
+7T97	A	ok	1	52	5	A,B,C	2.709	1	1	1	1
+7T97	C	ok	1	28	6	A,C,D	3.161	1	1	1	1
+7T97	E	ok	1	12	6	F,H	3.186	1	1	1	1
+7T97	H	ok	1	40	6	E	2.771	1	1	1	1
+7T98	A	ok	1	27	3	B	2.105	1	1	1	1
+7T98	H	ok	1	25	4	L	2.407	1	1	1	1
+7T99	A	ok	1	35	3	H,L	2.35	1	1	1	1
+7T99	E	ok	1	39	6	C,D,H	2.358	1	1	1	1
+7TQG	H	ok	0	0	0			0	0	0	1
+7U04	H	ok	1	36	7	H	2.87	1	1	1	1
+7U0B	H	ok	1	6	3	H,L	3.568	1	1	1	1
+7U0C	A	ok	1	26	4	C	2.705	1	1	1	1
+7U0C	C	ok	1	25	4	A	2.796	1	1	1	1
+7U0C	H	ok	1	31	4	H	3.153	1	1	1	1
+7UCE	H	ok	1	12	2	H,L	2.991	1	1	1	1
+7UGM	H	ok	1	30	5	H	2.916	1	1	1	1
+7UI1	H	ok	1	34	3	K	2.882	1	1	1	1
+7VEN	B	ok	1	19	4	A,B	2.913	1	0	1	1
+7VMZ	H	ok	1	9	2	L	3.342	0	1	1	1
+7WC0	A	ok	0	0	0			0	0	0	1
+7WC0	H	ok	1	1	1	L	3.268	0	0	0	1
+7WS1	K	not_xray									
+7WS7	K	not_xray									
+7WVI	A	ok	1	17	4	C	2.637	0	1	1	1
+7WVI	C	ok	1	14	2	A	2.637	1	0	1	1
+7XQ8	C	not_xray									
+7XQ8	v	not_xray									
+7YD3	E	ok	1	38	4	H	2.584	1	1	1	1
+7ZFF	H	ok	1	35	6	H,L	2.783	1	1	1	1
+7ZOR	H	ok	1	12	4	H,I	3.295	1	1	1	1
+7ZOR	I	ok	1	8	3	H	3.217	0	1	1	1
+8AWL	H	ok	0	0	0			0	0	0	1
+8C67	A	ok	1	22	3	C,D	2.71	0	1	1	1
+8C67	C	ok	1	26	5	B,L	2.767	1	1	1	1
+8C67	E	ok	1	26	4	B,L	2.518	0	1	1	1
+8C67	H	ok	1	34	3	F	2.631	1	1	1	1
+8DKF	A	ok	1	55	4	B,L	2.499	1	1	1	1
+8DKF	H	ok	1	52	4	B,L	2.42	1	1	1	1
+8DXS	F	not_xray									
+8DY0	A	ok	1	45	6	A	2.613	1	1	1	1
+8DY2	A	ok	0	0	0			0	0	0	1
+8DY4	A	ok	1	23	4	A	2.75	1	1	1	1
+8EK6	H	ok	1	16	2	L	3.067	1	1	1	1
+8EKH	H	ok	0	0	0			0	0	0	1
+8F2V	B	ok	1	5	2	F	3.267	0	0	0	1
+8F2V	D	ok	0	0	0			0	0	0	1
+8F2V	F	ok	0	0	0			0	0	0	1
+8FAB	B	ok	1	81	8	C,D	2.675	1	1	1	1
+8FAB	D	ok	1	84	8	B,D	2.725	1	1	1	1
+8G1B	A	ok	1	20	3	A	2.996	1	0	1	1
+8G1B	C	ok	1	32	4	B,D	2.785	1	1	1	1
+8G1C	A	ok	1	50	6	C,D	2.648	1	1	1	1
+8G1C	C	ok	1	46	5	A	2.673	1	1	1	1
+8G2O	H	ok	1	32	5	L	2.703	1	1	1	1
+8GDO	H	ok	1	31	6	H,L	2.557	1	1	1	1
+8GSI	B	ok	1	52	6	A	2.38	1	1	1	1
+8GV0	A	ok	1	50	7	D	2.694	1	1	1	1
+8GV0	C	ok	1	21	5	A,B,F	3.135	1	0	1	1
+8GV0	E	ok	1	4	2	G,H	3.385	0	0	0	1
+8GV0	G	ok	1	18	4	E	2.941	1	1	1	1
+8GV4	A	ok	1	17	4	C	2.637	0	1	1	1
+8GV4	C	ok	1	14	2	A	2.637	1	0	1	1
+8H3B	A	ok	0	0	0			0	0	0	1
+8H3C	A	ok	0	0	0			0	0	0	1
+8IA6	A	ok	1	32	4	B	2.613	1	1	1	1
+8JBJ	A	ok	1	42	6	B,C,D	2.701	1	0	1	1
+8JBJ	C	ok	1	37	6	A,B	2.608	1	0	1	1
+8JEP	A	ok	0	0	0			0	0	0	1
+8JEP	C	ok	0	0	0			0	0	0	1
+8JSB	A	ok	0	0	0			0	0	0	1
+8OJS	B	ok	0	0	0			0	0	0	1
+8OJS	H	ok	1	5	3	B	3.431	0	1	1	1
+8P2E	A	not_xray									
+8P2E	C	not_xray									
+8P2E	E	not_xray									
+8P2E	G	not_xray									
+8PUK	A	ok	1	14	3	A	3.072	1	1	1	1
+8PUL	C	ok	1	1	1	A	3.591	0	0	0	1
+8R3W	A	ok	1	36	5	R	2.87	1	1	1	1
+8RY2	A	ok	0	0	0			0	0	0	1
+8RY2	H	ok	0	0	0			0	0	0	1
+8SHV	H	ok	1	11	1	H	3.574	0	0	0	1
+8T6I	A	ok	1	47	5	H,L	2.705	1	1	1	1
+8T7F	A	ok	0	0	0			0	0	0	1
+8T7F	F	ok	0	0	0			0	0	0	1
+8T7F	I	ok	0	0	0			0	0	0	1
+8T7I	A	ok	1	29	2	A	3.083	1	1	1	1
+8T7R	l	ok	0	0	0			0	0	0	1
+8T7R	p	ok	0	0	0			0	0	0	1
+8T7R	t	ok	0	0	0			0	0	0	1
+8TFE	C	ok	1	36	4	A,B	2.872	1	1	1	1
+8TGV	K	not_xray									
+8TI4	H	ok	1	8	1	H	3.172	0	1	1	1
+8TJF	B	ok	1	7	2	H	3.259	1	1	1	1
+8TJF	H	ok	1	8	1	B	3.231	0	1	1	1
+8TJT	D	ok	1	1	1	F	3.727	0	0	0	1
+8TJT	E	ok	1	2	2	B	3.385	1	0	1	1
+8TJT	F	ok	1	1	1	D	3.727	0	0	0	1
+8TJT	H	ok	1	2	2	H,L	3.892	1	0	1	1
+8TZY	D	not_xray									
+8U70	B	ok	1	20	3	F	2.774	1	1	1	1
+8U70	D	ok	1	21	3	H	2.702	1	1	1	1
+8U70	F	ok	1	20	3	B	2.774	1	1	1	1
+8U70	H	ok	1	22	3	D	2.702	1	1	1	1
+8U70	J	ok	1	20	3	L	2.837	1	1	1	1
+8U70	L	ok	1	19	3	J	2.837	1	1	1	1
+8UKI	H	ok	1	14	1	H,L	2.825	1	0	1	1
+8ULH	H	ok	1	16	2	H	2.906	1	0	1	1
+8VFU	B	ok	1	32	2	A	2.887	0	1	1	1
+8VK2	C	ok	0	0	0			0	0	0	1
+8VK2	F	ok	0	0	0			0	0	0	1
+8VLT	H	ok	1	27	4	H,L	2.817	0	1	1	1
+8VU1	A	ok	0	0	0			0	0	0	1
+8VU4	A	ok	0	0	0			0	0	0	1
+8VU4	B	ok	1	20	2	A,G	2.691	0	1	1	1
+8VUA	A	ok	1	5	1	G	3.636	0	0	0	1
+8VUC	A	ok	1	22	6	A,B	3.153	1	1	1	1
+8VUC	B	ok	1	16	3	B	3.07	1	1	1	1
+8VVO	B	ok	1	49	5	G,I	3.123	1	1	1	1
+8W70	B	ok	1	21	4	A,B	2.996	1	0	1	1
+8XJ0	B	ok	0	0	0			0	0	0	1
+8XJ0	D	ok	1	39	4	G,H	3.018	1	1	1	1
+8XJ0	F	ok	0	0	0			0	0	0	1
+8XJ0	H	ok	1	38	4	C,D	3.018	1	1	1	1
+8Z95	H	ok	1	23	6	B	2.892	1	1	1	1
+9D7U	A	not_xray									
+9D7V	A	not_xray									
+9D7W	A	not_xray									
+9D7X	A	not_xray									
+9DQ5	J	ok	0	0	0			0	0	0	1
+9DS2	G	ok	0	0	0			0	0	0	1
+9DS2	H	ok	0	0	0			0	0	0	1
+9DS2	K	ok	0	0	0			0	0	0	1
+9DS3	A	ok	1	38	6	A	2.379	1	1	1	1
+9DS3	B	ok	1	35	6	B	2.447	1	1	1	1
+9DSC	A	ok	0	0	0			0	0	0	1
+9DSC	B	ok	0	0	0			0	0	0	1
+9ECX	C	ok	0	0	0			0	0	0	1
+9ECX	H	ok	1	23	2	D	2.338	0	1	1	1
+9FQO	A	ok	1	16	4	B	2.519	1	1	1	1
+9FXF	A	ok	1	63	8	A	2.775	1	1	1	1
+9GFF	H	ok	1	12	3	H	3.129	0	1	1	1
+9GFG	C	ok	1	1	1	G	3.127	1	0	1	1
+9GFH	A	ok	1	19	4	L	3.179	0	1	1	1
+9GFH	C	ok	0	0	0			0	0	0	0
+9GFH	E	ok	0	0	0			0	0	0	1
+9GFH	H	ok	0	0	0			0	0	0	1
+9HXO	C	ok	1	8	2	D	3.142	1	0	1	1
+9HXO	I	ok	1	20	4	M	2.66	1	0	1	1
+9I3X	B	ok	0	0	0			0	0	0	1
+9I45	H	ok	1	9	1	H	3.233	1	1	1	1
+9I4B	A	ok	1	3	3	L	3.588	1	1	1	1
+9I4E	H	ok	1	33	2	A	2.693	1	1	1	1
+9IA4	B	ok	1	29	4	A	2.811	1	1	1	1
+9M5D	A	ok	1	6	1	B	3.067	0	0	0	1
+9MJ6	E	ok	1	4	2	F,L	3.046	0	1	1	1
+9MJ6	H	ok	1	1	1	L	3.141	0	1	1	1
+9MJC	E	ok	1	30	5	H	2.911	1	1	1	1
+9MJC	H	ok	1	30	5	E	2.911	1	1	1	1
+9MJD	E	ok	1	4	1	I	3.593	0	0	0	1
+9MJD	I	ok	0	0	0			0	0	0	1
+9MJD	M	ok	1	5	1	P	3.457	0	1	1	1
+9MJD	P	ok	0	0	0			0	0	0	1
+9MJI	C	ok	0	0	0			0	0	0	1
+9MJI	H	ok	0	0	0			0	0	0	1
+9MK4	C	ok	0	0	0			0	0	0	1
+9MK4	H	ok	0	0	0			0	0	0	1
+9MSN	A	ok	0	0	0			0	0	0	1
+9MSN	H	ok	0	0	0			0	0	0	1
+9MZ9	B	ok	1	16	4	A	2.989	1	1	1	1
+9NOA	A	ok	1	45	4	B,D	2.699	1	1	1	1
+9NOA	C	ok	1	54	3	D	2.71	1	1	1	1
+9NQ3	A	ok	1	4	1	A	3.278	0	0	0	1
+9NQ3	H	ok	1	5	1	H	3.286	0	0	0	1
+9PU2	H	ok	1	1	1	H	3.882	0	0	0	1
+9PUK	A	ok	1	9	1	D	3.285	0	1	1	1
+9PUK	C	ok	1	10	3	B	3.361	0	1	1	1
+9PZI	B	ok	1	36	4	I	2.619	1	1	1	1
+9PZI	D	ok	1	28	4	H	2.75	1	1	1	1
+9Q0P	A	ok	1	3	1	A	3.387	0	0	0	1
+9QR9	A	ok	0	0	0			0	0	0	1
+9QR9	H	ok	0	0	0			0	0	0	1
+9R6H	B	ok	1	12	2	B	3.415	0	0	0	1
+9ULN	A	ok	0	0	0			0	0	0	1
+9V5N	A	ok	1	27	5	B,D	2.791	1	1	1	1
+9VXL	B	ok	1	8	2	A	3.304	0	1	1	1
+9XL8	B	ok	1	47	4	C	2.888	0	1	1	1
+9YJS	H	ok	0	0	0			0	0	0	1
+9YK6	H	ok	0	0	0			0	0	0	1
+9Z1G	K	ok	0	0	0			0	0	0	1
+9Z5G	A	ok	1	6	1	B	2.557	1	0	1	1
+9Z5G	H	ok	0	0	0			0	0	0	1
+9Z5H	C	ok	1	10	3	C	2.951	1	1	1	1

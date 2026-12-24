@@ -1,0 +1,346 @@
+stage	item	entry	chain	set	check	value	threshold	outcome	detail
+S3	chain	7UI1	H1	A	chain_resolution_fallback	H		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3b	chain	3EYO_B		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3EYQ_D		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3F12_B		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3F12_D		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3LRS_A		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3LRS_C		A	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	3LRS_E		A	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	3LRS_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MME_C		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_B		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_D		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_F		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_J		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_L		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4NUJ_B		A	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4OCR_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4OCS_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4OCW_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4OD1_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4OD3_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4ORG_A		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4ORG_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4YAQ_A		A	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	4ZYK_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5Y2K_C		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5Y2K_G		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6AMM_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6ANP_B		A	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	6ANP_H		A	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3	chain	22JX	C	D	chain_selection	not exactly one H domain (domains: none)		excluded	route=author_id
+S3	chain	22JX	D	D	chain_selection	not exactly one H domain (domains: none)		excluded	route=author_id
+S3	chain	22JZ	C	D	chain_selection	not exactly one H domain (domains: none)		excluded	route=author_id
+S3	chain	2A9M	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	2A9M	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	2A9M	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3AUV	A2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3AUV	B2	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A2		excluded	route=fallback_sequence
+S3	chain	3AUV	B2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3AUV	C2	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A2		excluded	route=fallback_sequence
+S3	chain	3AUV	C2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3AUV	D2	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A2		excluded	route=fallback_sequence
+S3	chain	3AUV	D2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3AUV	E2	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A2		excluded	route=fallback_sequence
+S3	chain	3AUV	E2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3AUV	F2	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A2		excluded	route=fallback_sequence
+S3	chain	3AUV	F2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3JUY	A1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3JUY	B1	D	chain_selection	fallback resolved to chain B, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	3JUY	B1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3JUY	C1	D	chain_selection	fallback resolved to chain B, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	3JUY	C1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3JUY	D1	D	chain_selection	fallback resolved to chain B, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	3JUY	D1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3JUY	E1	D	chain_selection	fallback resolved to chain B, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	3JUY	E1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	3JUY	F1	D	chain_selection	fallback resolved to chain B, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	3JUY	F1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	4BUH	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	4KV5	E1	D	chain_resolution_fallback	J		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	4KV5	G1	D	chain_selection	fallback resolved to chain J, already assigned to SAbDab chain E1		excluded	route=fallback_sequence
+S3	chain	4KV5	G1	D	chain_resolution_fallback	J		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	4KV5	H1	D	chain_selection	fallback resolved to chain J, already assigned to SAbDab chain E1		excluded	route=fallback_sequence
+S3	chain	4KV5	H1	D	chain_resolution_fallback	J		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	4KV5	J1	D	chain_selection	fallback resolved to chain J, already assigned to SAbDab chain E1		excluded	route=fallback_sequence
+S3	chain	4KV5	J1	D	chain_resolution_fallback	J		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5C2B	H1	D	chain_resolution_fallback	H		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5FCS	H2	D	chain_resolution_fallback	H		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRW	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRW	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	5GRW	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRX	G1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRX	H1	D	chain_selection	fallback resolved to chain G, already assigned to SAbDab chain G1		excluded	route=fallback_sequence
+S3	chain	5GRX	H1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRY	A1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRY	G1	D	chain_selection	fallback resolved to chain G, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	5GRY	G1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRZ	A1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GRZ	G1	D	chain_selection	fallback resolved to chain G, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	5GRZ	G1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	C1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	D1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	D1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	E1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	E1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	F1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	F1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	G1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	G1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	H1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	H1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	I1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	I1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	J1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	J1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	K1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	K1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS1	L1	D	chain_selection	fallback resolved to chain C, already assigned to SAbDab chain C1		excluded	route=fallback_sequence
+S3	chain	5GS1	L1	D	chain_resolution_fallback	C		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS3	A1	D	chain_selection	chain not found by author ID or by CDR-H2+H3 sequence		excluded	route=fallback_sequence
+S3	chain	5GS3	A1	D	chain_resolution_fallback			note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5GS3	H1	D	chain_selection	chain not found by author ID or by CDR-H2+H3 sequence		excluded	route=fallback_sequence
+S3	chain	5GS3	H1	D	chain_resolution_fallback			note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5HCG	H1	D	chain_selection	not exactly one H domain (domains: ['H', 'H'])		excluded	route=fallback_sequence
+S3	chain	5HCG	H1	D	chain_resolution_fallback	H		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5U0U	A1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5U0U	C1	D	chain_selection	fallback resolved to chain G, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	5U0U	C1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5U0U	E1	D	chain_selection	fallback resolved to chain G, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	5U0U	E1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5U0U	G1	D	chain_selection	fallback resolved to chain G, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	5U0U	G1	D	chain_resolution_fallback	G		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	5WHZ	H2	D	chain_selection	chain not found by author ID or by CDR-H2+H3 sequence		excluded	route=fallback_sequence
+S3	chain	5WHZ	H2	D	chain_resolution_fallback			note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6DSI	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6EHV	X1	D	chain_resolution_fallback	X		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6EHW	B1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6EHX	B1	D	chain_resolution_fallback	B		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6EHY	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6EHY	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6EHY	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6FFJ	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6FFJ	C1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6FFJ	C1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6FFJ	E1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6FFJ	E1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6FFJ	G1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6FFJ	G1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6KR0	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6KR0	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6KR0	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6KR0	C1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6KR0	C1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6KR0	D1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6KR0	D1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6NOU	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6O89	H1	D	chain_selection	not exactly one H domain (domains: ['H', 'H'])		excluded	route=fallback_sequence
+S3	chain	6O89	H1	D	chain_resolution_fallback	H		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6QB9	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6QF6	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6QF6	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6QF6	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6QF6	C1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6QF6	C1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6QF6	D1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6QF6	D1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6QF9	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6QF9	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	6QF9	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	6WLA	B	D	chain_resolution_fallback	H1		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	7BM5	I	D	chain_selection	not exactly one H domain (domains: none)		excluded	route=author_id
+S3	chain	7JZ1	H	D	chain_selection	processing error: AssertionError: ANARCI span/sequence mismatch		excluded	route=author_id
+S3	chain	7KBP	D1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	7KZC	C	D	chain_selection	not exactly one H domain (domains: none)		excluded	route=author_id
+S3	chain	7UI1	H1	D	chain_resolution_fallback	H		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8BLQ	A1	D	chain_selection	not exactly one H domain (domains: ['H', 'H'])		excluded	route=fallback_sequence
+S3	chain	8BLQ	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8DY0	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8DY0	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8DY0	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8DY2	B2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8DY2	C2	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain B2		excluded	route=fallback_sequence
+S3	chain	8DY2	C2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8DY2	D2	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain B2		excluded	route=fallback_sequence
+S3	chain	8DY2	D2	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8DY4	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8H3B	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8H3B	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8H3B	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8H3C	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8H3C	C1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8H3C	C1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8H3C	E1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8H3C	E1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8IA6	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8JSB	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8JSB	B1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8JSB	B1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8JSB	C1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8JSB	C1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8JSB	D1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8JSB	D1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8R3W	A1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	8R3W	R1	D	chain_selection	fallback resolved to chain A, already assigned to SAbDab chain A1		excluded	route=fallback_sequence
+S3	chain	8R3W	R1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3	chain	9JRN	A	D	chain_selection	not exactly one H domain (domains: none)		excluded	route=author_id
+S3	chain	9V5N	C1	D	chain_resolution_fallback	A		note	SAbDab Hchain not an author chain ID; matched by CDR-H2+H3
+S3b	chain	1FGV_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_F		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_J		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_L		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_N		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	1RZI_P		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	2FGW_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	2HFF_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	3B9V_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	3EYO_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3EYQ_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3F12_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3F12_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3LRS_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3LRS_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	3LRS_E		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	3LRS_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MME_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_F		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_J		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3MUG_L		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3PIQ_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3PIQ_E		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3Q6F_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	3Q6F_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	3Q6F_F		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	3Q6F_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	3Q6F_J		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	3Q6F_L		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	3QEG_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	3U6R_A		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=4			excluded	
+S3b	chain	4FNL_I		D	nonmonotonic_pairs=1			excluded	
+S3b	chain	4HK0_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4HQQ_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4JZN_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4LLV_E		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4LRI_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4LRI_P		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	4LRN_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=5			flag	
+S3b	chain	4NHG_A		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	4NHG_D		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	4NHG_E		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	4NHG_H		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	4NHG_I		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	4NHG_M		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	4NRX_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4NRY_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4NUJ_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4NWU_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	4OCR_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4OCS_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4OCW_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4OD1_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4OD3_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4ORG_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4ORG_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4RQQ_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	4RQQ_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	4RQQ_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	4X4X_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4XCN_G		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	4XCY_E		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	4XCY_G		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	4XCY_J		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	4YAQ_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	4ZYK_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5BK5_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	5BK5_F		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	5I17_B		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3			excluded	
+S3b	chain	5I17_B		D	incomplete_loop			flag	
+S3b	chain	5I1D_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5I1J_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5IHZ_E		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5IHZ_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5JQD_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	5TDN_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5TDO_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5TDP_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5TGB_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5UXQ_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	5UY3_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	5UY3_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	5VKK_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	5VR9_A		D	incomplete_loop			flag	
+S3b	chain	5VZ1_D		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3			excluded	
+S3b	chain	5VZ1_D		D	incomplete_loop			flag	
+S3b	chain	5WL2_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5Y2K_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	5Y2K_G		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6AMM_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6ANP_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	6ANP_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6B6Z_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	6BHZ_I		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6BI0_I		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6ELE_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6ELL_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6EMJ_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6MEE_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6MH2_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6MH2_D		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6OED_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	6OED_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	6OED_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	6RCS_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	6TKD_HHH		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6U8C_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	6WGB_A		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	6WGB_C		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=2			excluded	
+S3b	chain	6WGB_C		D	incomplete_loop			flag	
+S3b	chain	6WGJ_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	6WGJ_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	6WGJ_G		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	6WOR_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=5			flag	
+S3b	chain	6WOS_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	6WYR_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	7BM5_D		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3			excluded	
+S3b	chain	7BM5_D		D	incomplete_loop			flag	
+S3b	chain	7BM5_F		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=3			excluded	
+S3b	chain	7BM5_F		D	incomplete_loop			flag	
+S3b	chain	7KZC_H		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	7KZC_H		D	incomplete_loop			flag	
+S3b	chain	7U0C_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=4			flag	
+S3b	chain	8GV0_E		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	8GV0_G		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	8P2E_E		D	numbering_disagrees_with_full_VH_numbering_outside_fit=2			flag	
+S3b	chain	8PUL_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	8TGV_K		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=1			excluded	
+S3b	chain	8TGV_K		D	anchor_23_-_expected_C			flag	
+S3b	chain	8TGV_K		D	sparse_framework_45			flag	
+S3b	chain	8TGV_K		D	incomplete_loop			flag	
+S3b	chain	8TZY_D		D	numbering_disagrees_with_full_VH_numbering_in_fit_or_window=2			excluded	
+S3b	chain	8TZY_D		D	incomplete_loop			flag	
+S3b	chain	8UKI_H		D	nonmonotonic_pairs=4			excluded	
+S3b	chain	8W70_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=3			flag	
+S3b	chain	9IA4_B		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	9PUK_C		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	9QR9_A		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S3b	chain	9QR9_H		D	numbering_disagrees_with_full_VH_numbering_outside_fit=1			flag	
+S4b	chain	3RPI_A		D	11OU:pruned_vs_unpruned_window_delta_0.52			flag	
+S4b	chain	3RPI_H		D	11OU:pruned_vs_unpruned_window_delta_0.51			flag	
+S4b	chain	7ZOR_H		D	11OU:framework_rmsd_1.02>1.0			flag	
+S4b	chain	8DXS_F		D	11OU:framework_rmsd_1.07>1.0			flag	
+S4b	chain	1VGE_H		D	11OL:pruned_vs_unpruned_window_delta_0.52			flag	
+S4b	chain	3RPI_A		D	11OL:pruned_vs_unpruned_window_delta_0.80			flag	
+S4b	chain	3RPI_H		D	11OL:pruned_vs_unpruned_window_delta_0.70			flag	
+S4b	chain	4RQQ_H		D	11OL:framework_rmsd_1.00>1.0			flag	
+S4b	chain	5VR9_H		D	11OL:pruned_vs_unpruned_window_delta_0.52			flag	
+S4b	chain	7ZOR_I		D	11OL:framework_rmsd_1.00>1.0			flag	
+S4b	chain	8DXS_F		D	11OL:framework_rmsd_1.07>1.0			flag	
+S4b	chain	9FXF_A		D	11OL:matchmaker_vs_anarci_window_delta_0.56			flag	

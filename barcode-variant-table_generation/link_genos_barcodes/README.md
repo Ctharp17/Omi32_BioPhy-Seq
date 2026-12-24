@@ -1,4 +1,4 @@
-# Pipeline adapted from Bloom Lab deep mutational scanning (DMS) of viral entry proteins (VEPs), version 3, to assign barcodes to antibody variants in the Omi32 combinatorial library from Tharp et al, 2026 (see README in dms-vep-pipeline-3 folder for more details on the full pipeline).
+# Pipeline adapted from Bloom Lab deep mutational scanning (DMS) of viral entry proteins (VEPs), version 3, to assign barcodes to antibody variants in the Omi32 combinatorial library (see README in dms-vep-pipeline-3 folder for more details on the full pipeline).
 
 ## Running the pipeline
 

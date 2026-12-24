@@ -1,0 +1,236 @@
+"""snakemake file that runs analysis
+
+Started by Jeffrey Chang
+Adapted for BioPhy-Seq analysis by Cole Tharp
+
+"""
+
+import pandas as pd
+from glob import glob
+import os
+
+# -------------
+# Config
+# -------------
+
+# One config per run: metadata/config_psr.yaml, config_WH.yaml, config_BA1.yaml, config_BA4.yaml
+# (see metadata/CONFIGS.md). Edit the line below to pick the run, or leave it and pass
+# --configfile metadata/config_<RUN>.yaml on the snakemake command line to override it.
+configfile: 'metadata/config_psr.yaml'
+
+sample_table = pd.read_table(config["sample_table_filename"]).set_index('sample_name')
+replicate_table = pd.read_table(config["replicate_table_filename"]).set_index('replicate')
+samples = sample_table.index
+sample_table["flow_file"] = sample_table.apply(
+            lambda r:
+            os.path.join(
+                 config["cytometry_data_dir"],
+                 replicate_table['cytometry_data_subdir'][r['replicate']],
+                 f'export_Sorted_%s%s_%s%s%d.csv' % (
+                     r['construct'],
+                     r['replicate'],
+                     r['concentration'] if r['concentration'] != "F" else "",
+                     "_PE" if r["concentration"] != "F" else "mycFITC_FITC",
+                     int(r['bin'])
+                     ))
+            if r["concentration"] != "unsorted"
+            else "",
+            axis=1).to_list()
+result = config['experiment_name'] #'results_' + 
+
+def lanes_fastq_filename(wc):
+    sample_id = int(sample_table['sample_id'][wc.sample])
+    replicate = sample_table['replicate'][wc.sample]
+    print(sample_id)
+    filename = os.path.join(
+        config['sequencing_data_dir'],
+        replicate_table['sequencing_data_subdir'][replicate],
+        f'{wc.sample}_S{sample_id}_L00?_R{wc.read}_001.fastq.gz'
+    )
+    print(filename)
+    return glob(filename)
+
+
+def get_fastq_for_parse(sample, read):
+    """Resolve FASTQ path for parse_fastqs: grouped (after concat) or single Illumina file."""
+    if config['concat_lanes']:
+        return result + f'/grouped_fastq/{sample}_R{read}.fastq.gz'
+    class _Wc:
+        pass
+    wc = _Wc()
+    wc.sample = sample
+    wc.read = read
+    files = lanes_fastq_filename(wc)
+    if len(files) == 0:
+        raise ValueError(
+            f"No FASTQ found for sample={sample} read={read} "
+            f"(concat_lanes=false requires exactly one lane file)"
+        )
+    if len(files) > 1:
+        raise ValueError(
+            f"Found {len(files)} FASTQs for sample={sample} read={read}: {files}. "
+            f"Set concat_lanes=true to concatenate, or use a single lane."
+        )
+    return files[0]
+
+def get_col_inline_index(wildcards):
+    index_no = sample_table.loc[wildcards.sample]['col_i']
+    return config['col_inline_indices'][index_no - 1]
+
+
+def get_row_inline_index(wildcards):
+    index_no = sample_table.loc[wildcards.sample]['row_i']
+    return config['row_inline_indices'][index_no - 1]
+
+
+def get_all_sample_table_entries_for_replicate(wildcards):
+    return sample_table[(sample_table.replicate == wildcards.replicate)
+                        & (sample_table.construct == wildcards.construct)]
+
+
+def construct_replicates_tsv(wildcards):
+    construct = wildcards.construct
+    solute = wildcards.solute
+    return [result + f'/Kds/Kds_{construct}{rep}.tsv' for rep in
+    	    sample_table[(sample_table.construct == construct)
+    	   		 & (sample_table.solute == solute)].replicate.unique()]
+
+def construct_replicates(wildcards):
+    construct = wildcards.construct
+    solute = wildcards.solute
+    return list(sample_table[(sample_table.construct == construct)
+    	    & (sample_table.solute == solute)].replicate.unique())
+
+
+# -------------
+# Rules
+# -------------
+
+rule all:
+    input:
+        result + '/stats/fastq_stats.tsv',
+        result + '/stats/indexing_stats.tsv',
+        result + '/stats/geno_stats.tsv',
+        result + '/stats/count_stats.tsv',
+        result + '/count_table.tsv',
+        result + '/fluorescence.tsv',
+        expand(result + '/Kds/Kds_{construct}{replicate}.tsv',
+                construct=sample_table.construct.unique(),
+                replicate=sample_table.replicate.unique()),
+        #expand(result + '/Kds/cleaned_Kds_{construct}_{solute}.tsv',
+        #        construct=sample_table.construct.unique(),
+        #        solute=sample_table.solute.unique())
+
+rule generate_regexes:
+    output:
+        read_1_regex=result + '/regexes/read_1_regex.txt',
+        read_2_regex=result + '/regexes/read_2_regex.txt'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/generate_regex_BPS.py'
+
+if config['concat_lanes']:
+    rule concat_lanes:
+        input: lanes_fastq_filename
+        output: result + '/grouped_fastq/{sample}_R{read}.fastq.gz'
+        shell: 'cat {input} > {output}'
+
+rule parse_fastqs:
+    input:
+        read_1_fastq=lambda wc: get_fastq_for_parse(wc.sample, '1'),
+        read_2_fastq=lambda wc: get_fastq_for_parse(wc.sample, '2'),
+        read_1_regex=result + '/regexes/read_1_regex.txt',
+        read_2_regex=result + '/regexes/read_2_regex.txt'
+    output:
+        tsv=result + '/parsed_fastq/{sample}.tsv',
+        stats=result + '/parsed_fastq/{sample}_stats.tsv'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/parse_fastqs_BPS.py'
+
+rule collate_fastq_stats:
+    input: stats=expand(rules.parse_fastqs.output.stats, sample=samples)
+    output: stats=result + '/stats/fastq_stats.tsv'
+    script: 'scripts/collate_stats_BPS.py'
+
+rule parse_indices:
+    input:
+        tsv=rules.parse_fastqs.output.tsv
+    params:
+        col_inline_idx=get_col_inline_index,
+        row_inline_idx=get_row_inline_index
+    output:
+        tsv=result + '/indexed_fastq/{sample}.tsv',
+        stats=result + '/indexed_fastq/{sample}_stats.tsv'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/parse_indices_BPS.py'
+
+rule collate_index_stats:
+    input: stats=expand(rules.parse_indices.output.stats, sample=samples)
+    output: stats=result + '/stats/indexing_stats.tsv'
+    script: 'scripts/collate_stats_BPS.py'
+
+rule parse_genotype:
+    input:
+        tsv=rules.parse_indices.output.tsv
+    output:
+        tsv=result + '/genotypes/{sample}.tsv',
+        bad_reads=result + '/genotypes/{sample}_rejected_reads.tsv.gz',
+        stats=result + '/genotypes/{sample}_stats.tsv'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/parse_genotype_BPS.py'
+
+rule collate_geno_stats:
+    input: stats=expand(rules.parse_genotype.output.stats, sample=samples)
+    output: stats=result + '/stats/geno_stats.tsv'
+    script: 'scripts/collate_stats_BPS.py'
+
+rule deduplicate_UMIs_and_count:
+    input: tsv=rules.parse_genotype.output.tsv
+    output:
+        tsv=result + '/counts/{sample}.tsv',
+        stats=result + '/counts/{sample}_stats.tsv'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/count_UMIs_BPS.py'
+
+rule collate_count_stats:
+    input: stats=expand(rules.deduplicate_UMIs_and_count.output.stats, sample=samples)
+    output: stats=result + '/stats/count_stats.tsv'
+    script: 'scripts/collate_stats_BPS.py'
+
+rule assemble_count_table:
+    input: tsv=expand(result + '/counts/{sample}.tsv', sample=samples)
+    params: samples=samples
+    output: tsv=result + '/count_table.tsv'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/assemble_count_table_BPS.py'
+
+rule apply_corrections:
+    # Declared metadata corrections are applied to the assembled count table here, inside
+    # the DAG, so that a FASTQ reparse cannot silently drop them. With no `corrections:`
+    # key in the config this is a pass-through copy. See metadata/CORRECTIONS.md.
+    input: tsv=rules.assemble_count_table.output.tsv
+    params: corrections=config.get('corrections', [])
+    output:
+        tsv=result + '/count_table_corrected.tsv',
+        marker=result + '/CORRECTIONS_APPLIED.json'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/apply_corrections_BPS.py'
+
+rule fluorescence:
+    params:
+        sample_table=sample_table
+    output:
+        tsv=result + '/fluorescence.tsv'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/flow_BPS.py'
+
+rule compute_Kds:
+    input:
+        count_table=rules.apply_corrections.output.tsv,
+        corrections_marker=rules.apply_corrections.output.marker,
+        fluorescence=rules.fluorescence.output.tsv,
+    params:
+        sample_info = get_all_sample_table_entries_for_replicate
+    output:
+        tsv=result + '/Kds/Kds_{construct}{replicate}.tsv'
+    conda: '../../envs/ht-pipeline.yml'
+    script: 'scripts/hill-expr_inference_BPS.py'

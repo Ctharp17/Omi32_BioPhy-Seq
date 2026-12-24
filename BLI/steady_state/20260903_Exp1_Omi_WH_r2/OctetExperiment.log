@@ -1,0 +1,440 @@
+2026/09/03 07:54:41	Instrument is busy
+2026/09/03 07:54:42	Instrument is finished
+2026/09/03 07:54:42	Ready
+2026/09/03 08:14:43	Experiment started
+2026/09/03 08:14:43	Plate 1 temperature = 25 C
+2026/09/03 08:14:43	Starting new step
+2026/09/03 08:14:43	Waiting to pick up sensor location E7
+2026/09/03 08:14:43	Picking sensors location E7
+2026/09/03 08:14:51	Checking sensors location E7
+2026/09/03 08:14:52	Sensor 1: Integration Time = 1.61 ms
+2026/09/03 08:14:52	Sensor 2: Integration Time = 1.44 ms
+2026/09/03 08:14:59	Picking sensors completed location E7
+2026/09/03 08:14:59	Plate 1 temperature = 25 C
+2026/09/03 08:15:00	Ready to move to sample location A1
+2026/09/03 08:15:00	Moving to sample location A1
+2026/09/03 08:15:05	Arrived at sample location A1
+2026/09/03 08:15:05	Waiting to start sample location A1
+2026/09/03 08:15:05	Processing sample location A1
+2026/09/03 08:16:04	Sample completed location A1
+2026/09/03 08:16:05	Waiting to start new step
+2026/09/03 08:16:05	Starting new step
+2026/09/03 08:16:05	Ready to move to sample location A2
+2026/09/03 08:16:05	Moving to sample location A2
+2026/09/03 08:16:12	Arrived at sample location A2
+2026/09/03 08:16:12	Waiting to start sample location A2
+2026/09/03 08:16:12	Processing sample location A2
+2026/09/03 08:16:57	Sample completed location A2
+2026/09/03 08:16:57	Waiting to start new step
+2026/09/03 08:16:57	Starting new step
+2026/09/03 08:16:57	Ready to move to sample location A11
+2026/09/03 08:16:57	Moving to sample location A11
+2026/09/03 08:17:08	Arrived at sample location A11
+2026/09/03 08:17:08	Waiting to start sample location A11
+2026/09/03 08:17:08	Processing sample location A11
+2026/09/03 08:17:12	Sample completed location A11
+2026/09/03 08:17:12	Waiting to start new step
+2026/09/03 08:17:13	Starting new step
+2026/09/03 08:17:13	Ready to move to sample location A12
+2026/09/03 08:17:13	Moving to sample location A12
+2026/09/03 08:17:25	Arrived at sample location A12
+2026/09/03 08:17:25	Waiting to start sample location A12
+2026/09/03 08:17:25	Processing sample location A12
+2026/09/03 08:17:30	Sample completed location A12
+2026/09/03 08:17:30	Waiting to start new step
+2026/09/03 08:17:31	Starting new step
+2026/09/03 08:17:31	Ready to move to sample location A11
+2026/09/03 08:17:31	Moving to sample location A11
+2026/09/03 08:17:43	Arrived at sample location A11
+2026/09/03 08:17:43	Waiting to start sample location A11
+2026/09/03 08:17:43	Processing sample location A11
+2026/09/03 08:17:48	Sample completed location A11
+2026/09/03 08:17:48	Waiting to start new step
+2026/09/03 08:17:49	Starting new step
+2026/09/03 08:17:49	Ready to move to sample location A12
+2026/09/03 08:17:49	Moving to sample location A12
+2026/09/03 08:18:01	Arrived at sample location A12
+2026/09/03 08:18:01	Waiting to start sample location A12
+2026/09/03 08:18:01	Processing sample location A12
+2026/09/03 08:18:06	Sample completed location A12
+2026/09/03 08:18:06	Waiting to start new step
+2026/09/03 08:18:06	Starting new step
+2026/09/03 08:18:06	Ready to move to sample location A11
+2026/09/03 08:18:06	Moving to sample location A11
+2026/09/03 08:18:19	Arrived at sample location A11
+2026/09/03 08:18:19	Waiting to start sample location A11
+2026/09/03 08:18:19	Processing sample location A11
+2026/09/03 08:18:24	Sample completed location A11
+2026/09/03 08:18:24	Waiting to start new step
+2026/09/03 08:18:25	Starting new step
+2026/09/03 08:18:25	Ready to move to sample location A12
+2026/09/03 08:18:25	Moving to sample location A12
+2026/09/03 08:18:37	Arrived at sample location A12
+2026/09/03 08:18:37	Waiting to start sample location A12
+2026/09/03 08:18:37	Processing sample location A12
+2026/09/03 08:18:42	Sample completed location A12
+2026/09/03 08:18:42	Waiting to start new step
+2026/09/03 08:18:43	Starting new step
+2026/09/03 08:18:43	Ready to move to sample location A1
+2026/09/03 08:18:43	Moving to sample location A1
+2026/09/03 08:18:53	Arrived at sample location A1
+2026/09/03 08:18:54	Waiting to start sample location A1
+2026/09/03 08:18:54	Processing sample location A1
+2026/09/03 08:19:53	Sample completed location A1
+2026/09/03 08:19:53	Waiting to start new step
+2026/09/03 08:19:54	Starting new step
+2026/09/03 08:19:54	Ready to move to sample location A3
+2026/09/03 08:19:54	Moving to sample location A3
+2026/09/03 08:20:01	Arrived at sample location A3
+2026/09/03 08:20:01	Waiting to start sample location A3
+2026/09/03 08:20:01	Processing sample location A3
+2026/09/03 10:20:01	Sample completed location A3
+2026/09/03 10:20:01	Waiting to start new step
+2026/09/03 10:20:01	Starting new step
+2026/09/03 10:20:01	Ready to move to sample location A1
+2026/09/03 10:20:01	Moving to sample location A1
+2026/09/03 10:20:08	Arrived at sample location A1
+2026/09/03 10:20:09	Waiting to start sample location A1
+2026/09/03 10:20:09	Processing sample location A1
+2026/09/03 10:30:08	Sample completed location A1
+2026/09/03 10:30:08	Waiting to start new step
+2026/09/03 10:30:09	Starting new step
+2026/09/03 10:30:09	Ready to move to sample location A11
+2026/09/03 10:30:09	Moving to sample location A11
+2026/09/03 10:30:19	Arrived at sample location A11
+2026/09/03 10:30:19	Waiting to start sample location A11
+2026/09/03 10:30:19	Processing sample location A11
+2026/09/03 10:30:24	Sample completed location A11
+2026/09/03 10:30:24	Waiting to start new step
+2026/09/03 10:30:24	Starting new step
+2026/09/03 10:30:24	Ready to move to sample location A12
+2026/09/03 10:30:24	Moving to sample location A12
+2026/09/03 10:30:37	Arrived at sample location A12
+2026/09/03 10:30:37	Waiting to start sample location A12
+2026/09/03 10:30:37	Processing sample location A12
+2026/09/03 10:30:41	Sample completed location A12
+2026/09/03 10:30:42	Waiting to start new step
+2026/09/03 10:30:42	Starting new step
+2026/09/03 10:30:42	Ready to move to sample location A11
+2026/09/03 10:30:42	Moving to sample location A11
+2026/09/03 10:30:54	Arrived at sample location A11
+2026/09/03 10:30:55	Waiting to start sample location A11
+2026/09/03 10:30:55	Processing sample location A11
+2026/09/03 10:30:59	Sample completed location A11
+2026/09/03 10:31:00	Waiting to start new step
+2026/09/03 10:31:00	Starting new step
+2026/09/03 10:31:00	Ready to move to sample location A12
+2026/09/03 10:31:00	Moving to sample location A12
+2026/09/03 10:31:13	Arrived at sample location A12
+2026/09/03 10:31:13	Waiting to start sample location A12
+2026/09/03 10:31:13	Processing sample location A12
+2026/09/03 10:31:17	Sample completed location A12
+2026/09/03 10:31:18	Waiting to start new step
+2026/09/03 10:31:18	Starting new step
+2026/09/03 10:31:18	Ready to move to sample location A11
+2026/09/03 10:31:18	Moving to sample location A11
+2026/09/03 10:31:30	Arrived at sample location A11
+2026/09/03 10:31:31	Waiting to start sample location A11
+2026/09/03 10:31:31	Processing sample location A11
+2026/09/03 10:31:35	Sample completed location A11
+2026/09/03 10:31:36	Waiting to start new step
+2026/09/03 10:31:36	Starting new step
+2026/09/03 10:31:36	Ready to move to sample location A12
+2026/09/03 10:31:36	Moving to sample location A12
+2026/09/03 10:31:48	Arrived at sample location A12
+2026/09/03 10:31:49	Waiting to start sample location A12
+2026/09/03 10:31:49	Processing sample location A12
+2026/09/03 10:31:53	Sample completed location A12
+2026/09/03 10:31:53	Waiting to start new step
+2026/09/03 10:31:54	Starting new step
+2026/09/03 10:31:54	Ready to move to sample location A1
+2026/09/03 10:31:54	Moving to sample location A1
+2026/09/03 10:32:05	Arrived at sample location A1
+2026/09/03 10:32:05	Waiting to start sample location A1
+2026/09/03 10:32:05	Processing sample location A1
+2026/09/03 10:33:04	Sample completed location A1
+2026/09/03 10:33:04	Waiting to start new step
+2026/09/03 10:33:05	Starting new step
+2026/09/03 10:33:05	Ready to move to sample location A4
+2026/09/03 10:33:05	Moving to sample location A4
+2026/09/03 10:33:12	Arrived at sample location A4
+2026/09/03 10:33:12	Waiting to start sample location A4
+2026/09/03 10:33:13	Processing sample location A4
+2026/09/03 12:33:12	Sample completed location A4
+2026/09/03 12:33:13	Waiting to start new step
+2026/09/03 12:33:13	Starting new step
+2026/09/03 12:33:13	Ready to move to sample location A1
+2026/09/03 12:33:13	Moving to sample location A1
+2026/09/03 12:33:20	Arrived at sample location A1
+2026/09/03 12:33:21	Waiting to start sample location A1
+2026/09/03 12:33:21	Processing sample location A1
+2026/09/03 12:43:20	Sample completed location A1
+2026/09/03 12:43:21	Waiting to start new step
+2026/09/03 12:43:21	Starting new step
+2026/09/03 12:43:21	Ready to move to sample location A11
+2026/09/03 12:43:21	Moving to sample location A11
+2026/09/03 12:43:31	Arrived at sample location A11
+2026/09/03 12:43:31	Waiting to start sample location A11
+2026/09/03 12:43:31	Processing sample location A11
+2026/09/03 12:43:36	Sample completed location A11
+2026/09/03 12:43:36	Waiting to start new step
+2026/09/03 12:43:36	Starting new step
+2026/09/03 12:43:36	Ready to move to sample location A12
+2026/09/03 12:43:36	Moving to sample location A12
+2026/09/03 12:43:49	Arrived at sample location A12
+2026/09/03 12:43:49	Waiting to start sample location A12
+2026/09/03 12:43:49	Processing sample location A12
+2026/09/03 12:43:54	Sample completed location A12
+2026/09/03 12:43:54	Waiting to start new step
+2026/09/03 12:43:54	Starting new step
+2026/09/03 12:43:54	Ready to move to sample location A11
+2026/09/03 12:43:54	Moving to sample location A11
+2026/09/03 12:44:07	Arrived at sample location A11
+2026/09/03 12:44:07	Waiting to start sample location A11
+2026/09/03 12:44:07	Processing sample location A11
+2026/09/03 12:44:12	Sample completed location A11
+2026/09/03 12:44:12	Waiting to start new step
+2026/09/03 12:44:12	Starting new step
+2026/09/03 12:44:12	Ready to move to sample location A12
+2026/09/03 12:44:12	Moving to sample location A12
+2026/09/03 12:44:25	Arrived at sample location A12
+2026/09/03 12:44:25	Waiting to start sample location A12
+2026/09/03 12:44:25	Processing sample location A12
+2026/09/03 12:44:29	Sample completed location A12
+2026/09/03 12:44:30	Waiting to start new step
+2026/09/03 12:44:30	Starting new step
+2026/09/03 12:44:30	Ready to move to sample location A11
+2026/09/03 12:44:30	Moving to sample location A11
+2026/09/03 12:44:42	Arrived at sample location A11
+2026/09/03 12:44:42	Waiting to start sample location A11
+2026/09/03 12:44:43	Processing sample location A11
+2026/09/03 12:44:47	Sample completed location A11
+2026/09/03 12:44:47	Waiting to start new step
+2026/09/03 12:44:48	Starting new step
+2026/09/03 12:44:48	Ready to move to sample location A12
+2026/09/03 12:44:48	Moving to sample location A12
+2026/09/03 12:45:00	Arrived at sample location A12
+2026/09/03 12:45:00	Waiting to start sample location A12
+2026/09/03 12:45:00	Processing sample location A12
+2026/09/03 12:45:05	Sample completed location A12
+2026/09/03 12:45:05	Waiting to start new step
+2026/09/03 12:45:06	Starting new step
+2026/09/03 12:45:06	Ready to move to sample location A1
+2026/09/03 12:45:06	Moving to sample location A1
+2026/09/03 12:45:16	Arrived at sample location A1
+2026/09/03 12:45:16	Waiting to start sample location A1
+2026/09/03 12:45:16	Processing sample location A1
+2026/09/03 12:46:16	Sample completed location A1
+2026/09/03 12:46:16	Waiting to start new step
+2026/09/03 12:46:17	Starting new step
+2026/09/03 12:46:17	Ready to move to sample location A5
+2026/09/03 12:46:17	Moving to sample location A5
+2026/09/03 12:46:25	Arrived at sample location A5
+2026/09/03 12:46:25	Waiting to start sample location A5
+2026/09/03 12:46:25	Processing sample location A5
+2026/09/03 14:46:24	Sample completed location A5
+2026/09/03 14:46:25	Waiting to start new step
+2026/09/03 14:46:25	Starting new step
+2026/09/03 14:46:25	Ready to move to sample location A1
+2026/09/03 14:46:25	Moving to sample location A1
+2026/09/03 14:46:33	Arrived at sample location A1
+2026/09/03 14:46:33	Waiting to start sample location A1
+2026/09/03 14:46:33	Processing sample location A1
+2026/09/03 14:56:33	Sample completed location A1
+2026/09/03 14:56:33	Waiting to start new step
+2026/09/03 14:56:33	Starting new step
+2026/09/03 14:56:33	Ready to move to sample location A11
+2026/09/03 14:56:33	Moving to sample location A11
+2026/09/03 14:56:43	Arrived at sample location A11
+2026/09/03 14:56:43	Waiting to start sample location A11
+2026/09/03 14:56:43	Processing sample location A11
+2026/09/03 14:56:48	Sample completed location A11
+2026/09/03 14:56:48	Waiting to start new step
+2026/09/03 14:56:49	Starting new step
+2026/09/03 14:56:49	Ready to move to sample location A12
+2026/09/03 14:56:49	Moving to sample location A12
+2026/09/03 14:57:01	Arrived at sample location A12
+2026/09/03 14:57:01	Waiting to start sample location A12
+2026/09/03 14:57:01	Processing sample location A12
+2026/09/03 14:57:06	Sample completed location A12
+2026/09/03 14:57:06	Waiting to start new step
+2026/09/03 14:57:07	Starting new step
+2026/09/03 14:57:07	Ready to move to sample location A11
+2026/09/03 14:57:07	Moving to sample location A11
+2026/09/03 14:57:19	Arrived at sample location A11
+2026/09/03 14:57:19	Waiting to start sample location A11
+2026/09/03 14:57:19	Processing sample location A11
+2026/09/03 14:57:24	Sample completed location A11
+2026/09/03 14:57:24	Waiting to start new step
+2026/09/03 14:57:24	Starting new step
+2026/09/03 14:57:24	Ready to move to sample location A12
+2026/09/03 14:57:25	Moving to sample location A12
+2026/09/03 14:57:37	Arrived at sample location A12
+2026/09/03 14:57:37	Waiting to start sample location A12
+2026/09/03 14:57:37	Processing sample location A12
+2026/09/03 14:57:42	Sample completed location A12
+2026/09/03 14:57:42	Waiting to start new step
+2026/09/03 14:57:42	Starting new step
+2026/09/03 14:57:42	Ready to move to sample location A11
+2026/09/03 14:57:43	Moving to sample location A11
+2026/09/03 14:57:55	Arrived at sample location A11
+2026/09/03 14:57:55	Waiting to start sample location A11
+2026/09/03 14:57:55	Processing sample location A11
+2026/09/03 14:58:00	Sample completed location A11
+2026/09/03 14:58:00	Waiting to start new step
+2026/09/03 14:58:00	Starting new step
+2026/09/03 14:58:00	Ready to move to sample location A12
+2026/09/03 14:58:01	Moving to sample location A12
+2026/09/03 14:58:13	Arrived at sample location A12
+2026/09/03 14:58:13	Waiting to start sample location A12
+2026/09/03 14:58:13	Processing sample location A12
+2026/09/03 14:58:17	Sample completed location A12
+2026/09/03 14:58:18	Waiting to start new step
+2026/09/03 14:58:18	Starting new step
+2026/09/03 14:58:18	Ready to move to sample location A1
+2026/09/03 14:58:18	Moving to sample location A1
+2026/09/03 14:58:29	Arrived at sample location A1
+2026/09/03 14:58:29	Waiting to start sample location A1
+2026/09/03 14:58:29	Processing sample location A1
+2026/09/03 14:59:29	Sample completed location A1
+2026/09/03 14:59:29	Waiting to start new step
+2026/09/03 14:59:29	Starting new step
+2026/09/03 14:59:29	Ready to move to sample location A6
+2026/09/03 14:59:29	Moving to sample location A6
+2026/09/03 14:59:37	Arrived at sample location A6
+2026/09/03 14:59:37	Waiting to start sample location A6
+2026/09/03 14:59:37	Processing sample location A6
+2026/09/03 16:59:37	Sample completed location A6
+2026/09/03 16:59:37	Waiting to start new step
+2026/09/03 16:59:38	Starting new step
+2026/09/03 16:59:38	Ready to move to sample location A1
+2026/09/03 16:59:38	Moving to sample location A1
+2026/09/03 16:59:46	Arrived at sample location A1
+2026/09/03 16:59:46	Waiting to start sample location A1
+2026/09/03 16:59:46	Processing sample location A1
+2026/09/03 17:09:46	Sample completed location A1
+2026/09/03 17:09:46	Waiting to start new step
+2026/09/03 17:09:47	Starting new step
+2026/09/03 17:09:47	Ready to move to sample location A11
+2026/09/03 17:09:47	Moving to sample location A11
+2026/09/03 17:09:57	Arrived at sample location A11
+2026/09/03 17:09:57	Waiting to start sample location A11
+2026/09/03 17:09:57	Processing sample location A11
+2026/09/03 17:10:01	Sample completed location A11
+2026/09/03 17:10:02	Waiting to start new step
+2026/09/03 17:10:02	Starting new step
+2026/09/03 17:10:02	Ready to move to sample location A12
+2026/09/03 17:10:02	Moving to sample location A12
+2026/09/03 17:10:14	Arrived at sample location A12
+2026/09/03 17:10:15	Waiting to start sample location A12
+2026/09/03 17:10:15	Processing sample location A12
+2026/09/03 17:10:19	Sample completed location A12
+2026/09/03 17:10:20	Waiting to start new step
+2026/09/03 17:10:20	Starting new step
+2026/09/03 17:10:20	Ready to move to sample location A11
+2026/09/03 17:10:20	Moving to sample location A11
+2026/09/03 17:10:32	Arrived at sample location A11
+2026/09/03 17:10:32	Waiting to start sample location A11
+2026/09/03 17:10:33	Processing sample location A11
+2026/09/03 17:10:37	Sample completed location A11
+2026/09/03 17:10:38	Waiting to start new step
+2026/09/03 17:10:38	Starting new step
+2026/09/03 17:10:38	Ready to move to sample location A12
+2026/09/03 17:10:38	Moving to sample location A12
+2026/09/03 17:10:50	Arrived at sample location A12
+2026/09/03 17:10:51	Waiting to start sample location A12
+2026/09/03 17:10:51	Processing sample location A12
+2026/09/03 17:10:55	Sample completed location A12
+2026/09/03 17:10:55	Waiting to start new step
+2026/09/03 17:10:56	Starting new step
+2026/09/03 17:10:56	Ready to move to sample location A11
+2026/09/03 17:10:56	Moving to sample location A11
+2026/09/03 17:11:09	Arrived at sample location A11
+2026/09/03 17:11:09	Waiting to start sample location A11
+2026/09/03 17:11:09	Processing sample location A11
+2026/09/03 17:11:13	Sample completed location A11
+2026/09/03 17:11:14	Waiting to start new step
+2026/09/03 17:11:14	Starting new step
+2026/09/03 17:11:14	Ready to move to sample location A12
+2026/09/03 17:11:14	Moving to sample location A12
+2026/09/03 17:11:27	Arrived at sample location A12
+2026/09/03 17:11:27	Waiting to start sample location A12
+2026/09/03 17:11:27	Processing sample location A12
+2026/09/03 17:11:31	Sample completed location A12
+2026/09/03 17:11:32	Waiting to start new step
+2026/09/03 17:11:32	Starting new step
+2026/09/03 17:11:32	Ready to move to sample location A1
+2026/09/03 17:11:32	Moving to sample location A1
+2026/09/03 17:11:43	Arrived at sample location A1
+2026/09/03 17:11:43	Waiting to start sample location A1
+2026/09/03 17:11:43	Processing sample location A1
+2026/09/03 17:12:43	Sample completed location A1
+2026/09/03 17:12:43	Waiting to start new step
+2026/09/03 17:12:43	Starting new step
+2026/09/03 17:12:43	Ready to move to sample location A7
+2026/09/03 17:12:43	Moving to sample location A7
+2026/09/03 17:12:52	Arrived at sample location A7
+2026/09/03 17:12:52	Waiting to start sample location A7
+2026/09/03 17:12:52	Processing sample location A7
+2026/09/03 19:12:52	Sample completed location A7
+2026/09/03 19:12:52	Waiting to start new step
+2026/09/03 19:12:52	Starting new step
+2026/09/03 19:12:52	Ready to move to sample location A1
+2026/09/03 19:12:52	Moving to sample location A1
+2026/09/03 19:13:01	Arrived at sample location A1
+2026/09/03 19:13:01	Waiting to start sample location A1
+2026/09/03 19:13:01	Processing sample location A1
+2026/09/03 19:23:01	Sample completed location A1
+2026/09/03 19:23:01	Waiting to start new step
+2026/09/03 19:23:02	Starting new step
+2026/09/03 19:23:02	Ready to move to sample location A11
+2026/09/03 19:23:02	Moving to sample location A11
+2026/09/03 19:23:12	Arrived at sample location A11
+2026/09/03 19:23:12	Waiting to start sample location A11
+2026/09/03 19:23:12	Processing sample location A11
+2026/09/03 19:23:17	Sample completed location A11
+2026/09/03 19:23:17	Waiting to start new step
+2026/09/03 19:23:17	Starting new step
+2026/09/03 19:23:17	Ready to move to sample location A12
+2026/09/03 19:23:17	Moving to sample location A12
+2026/09/03 19:23:30	Arrived at sample location A12
+2026/09/03 19:23:30	Waiting to start sample location A12
+2026/09/03 19:23:30	Processing sample location A12
+2026/09/03 19:23:35	Sample completed location A12
+2026/09/03 19:23:35	Waiting to start new step
+2026/09/03 19:23:35	Starting new step
+2026/09/03 19:23:35	Ready to move to sample location A11
+2026/09/03 19:23:35	Moving to sample location A11
+2026/09/03 19:23:48	Arrived at sample location A11
+2026/09/03 19:23:48	Waiting to start sample location A11
+2026/09/03 19:23:48	Processing sample location A11
+2026/09/03 19:23:53	Sample completed location A11
+2026/09/03 19:23:53	Waiting to start new step
+2026/09/03 19:23:53	Starting new step
+2026/09/03 19:23:53	Ready to move to sample location A12
+2026/09/03 19:23:54	Moving to sample location A12
+2026/09/03 19:24:06	Arrived at sample location A12
+2026/09/03 19:24:06	Waiting to start sample location A12
+2026/09/03 19:24:06	Processing sample location A12
+2026/09/03 19:24:11	Sample completed location A12
+2026/09/03 19:24:11	Waiting to start new step
+2026/09/03 19:24:11	Starting new step
+2026/09/03 19:24:11	Ready to move to sample location A11
+2026/09/03 19:24:11	Moving to sample location A11
+2026/09/03 19:24:24	Arrived at sample location A11
+2026/09/03 19:24:24	Waiting to start sample location A11
+2026/09/03 19:24:24	Processing sample location A11
+2026/09/03 19:24:28	Sample completed location A11
+2026/09/03 19:24:29	Waiting to start new step
+2026/09/03 19:24:29	Starting new step
+2026/09/03 19:24:29	Ready to move to sample location A12
+2026/09/03 19:24:29	Moving to sample location A12
+2026/09/03 19:24:41	Arrived at sample location A12
+2026/09/03 19:24:41	Waiting to start sample location A12
+2026/09/03 19:24:42	Processing sample location A12
+2026/09/03 19:24:46	Sample completed location A12
+2026/09/03 19:24:47	Waiting for ejection start location E7
+2026/09/03 19:24:47	Ejecting sensor location E7
+2026/09/03 19:25:10	Ejecting completed location E7
+2026/09/03 19:25:10	Experiment finished
+2026/09/03 19:25:10	Ready

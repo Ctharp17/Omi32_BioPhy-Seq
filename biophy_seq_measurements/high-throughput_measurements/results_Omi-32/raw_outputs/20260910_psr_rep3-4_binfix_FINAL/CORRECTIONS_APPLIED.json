@@ -1,0 +1,14 @@
+{
+  "source": "results_Omi-32/psr_3p_p0-3_binfix2/count_table.tsv",
+  "written": "2026-09-10T12:41:14",
+  "applied": [
+    {
+      "id": "rep_j_conc5_bin2x4",
+      "swap_columns": [
+        "Omi32_j_5_2",
+        "Omi32_j_5_4"
+      ],
+      "reason": "gate 2/4 libraries exchanged at indexing; see metadata/CORRECTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+unbound_label	unbound_entry	bound_label	bound_entry	role	primary_unbound	group	note	res	method
+2G75_A	2G75	2DD8_H	2DD8	primary	False	2G75_C		2.3	XRAY
+2G75_C	2G75	2DD8_H	2DD8	primary	True	2G75_C		2.3	XRAY
+6NB8_H	6NB8	6NB6_H	6NB6	primary	True	6NB8_H	only 2 bound entries, both EM >=4.2	4.2	ELECTRON_MICROSCOPY
+6NB8_H	6NB8	6NB6_I	6NB6	primary	True	6NB8_H	only 2 bound entries, both EM >=4.2	4.2	ELECTRON_MICROSCOPY
+6W7Y_A	6W7Y	7LOP_B	7LOP	primary	True	6W7Y_A	VH/VL N-terminal differences (see same_antibody_rule.tsv)	2.246	XRAY
+6W7Y_H	6W7Y	7LOP_B	7LOP	primary	False	6W7Y_A	VH/VL N-terminal differences (see same_antibody_rule.tsv)	2.246	XRAY
+6W7Y_A	6W7Y	7LOP_W	7LOP	primary	True	6W7Y_A	VH/VL N-terminal differences (see same_antibody_rule.tsv)	2.246	XRAY
+6W7Y_H	6W7Y	7LOP_W	7LOP	primary	False	6W7Y_A	VH/VL N-terminal differences (see same_antibody_rule.tsv)	2.246	XRAY
+6W7Y_A	6W7Y	8FAH_H	8FAH	sensitivity	True	6W7Y_A	identical sequence, EM 4.22	4.22	XRAY
+6W7Y_H	6W7Y	8FAH_H	8FAH	sensitivity	False	6W7Y_A	identical sequence, EM 4.22	4.22	XRAY
+6WS6_C	6WS6	7R6W_A	7R6W	primary	False	6WS6_E	Fab A/B of 7R6W (S309 side)	1.83	XRAY
+6WS6_E	6WS6	7R6W_A	7R6W	primary	True	6WS6_E	Fab A/B of 7R6W (S309 side)	1.83	XRAY
+7JXD_A	7JXD	7JVC_C	7JVC	primary	False	7JXD_C	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY
+7JXD_C	7JXD	7JVC_C	7JVC	primary	True	7JXD_C	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY
+7JXD_A	7JXD	7JVC_F	7JVC	primary	False	7JXD_C	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY
+7JXD_C	7JXD	7JVC_F	7JVC	primary	True	7JXD_C	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY
+7JXD_A	7JXD	7JVC_H	7JVC	primary	False	7JXD_C	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY
+7JXD_C	7JXD	7JVC_H	7JVC	primary	True	7JXD_C	3.3 A preferred over 7JVA (3.6)	3.3	ELECTRON_MICROSCOPY
+7JXE_H	7JXE	7R6W_H	7R6W	primary	True	7JXE_H	Fab H/L of 7R6W	1.83	XRAY
+7K8P_H	7K8P	7K8V_H	7K8V	primary	True	7K8P_H		3.8	ELECTRON_MICROSCOPY
+7K8P_H	7K8P	7K8V_M	7K8V	primary	True	7K8P_H		3.8	ELECTRON_MICROSCOPY
+7K8Q_H	7K8Q	7K8X_D	7K8X	primary	True	7K8Q_H	7K8X 3.9 preferred over 7K8Y 4.4	3.9	ELECTRON_MICROSCOPY
+7K8Q_H	7K8Q	7K8X_E	7K8X	primary	True	7K8Q_H	7K8X 3.9 preferred over 7K8Y 4.4	3.9	ELECTRON_MICROSCOPY
+7N3E_H	7N3E	7R8M_D	7R8M	primary	True	7N3E_H		3.4	ELECTRON_MICROSCOPY
+7N3E_H	7N3E	7R8M_H	7R8M	primary	True	7N3E_H		3.4	ELECTRON_MICROSCOPY
+7SN1_H	7SN1	7SN3_D	7SN3	primary	True	7SN1_H		3.1	ELECTRON_MICROSCOPY
+7SN1_H	7SN1	7SN3_F	7SN3	primary	True	7SN1_H		3.1	ELECTRON_MICROSCOPY
+7SN1_H	7SN1	7SN3_H	7SN3	primary	True	7SN1_H		3.1	ELECTRON_MICROSCOPY
+7WC0_A	7WC0	7WCD_A	7WCD	primary	False	7WC0_H		3.3	ELECTRON_MICROSCOPY
+7WC0_H	7WC0	7WCD_A	7WCD	primary	True	7WC0_H		3.3	ELECTRON_MICROSCOPY
+7WC0_A	7WC0	7WCD_E	7WCD	primary	False	7WC0_H		3.3	ELECTRON_MICROSCOPY
+7WC0_H	7WC0	7WCD_E	7WCD	primary	True	7WC0_H		3.3	ELECTRON_MICROSCOPY
+7WC0_A	7WC0	7WCD_G	7WCD	primary	False	7WC0_H		3.3	ELECTRON_MICROSCOPY
+7WC0_H	7WC0	7WCD_G	7WCD	primary	True	7WC0_H		3.3	ELECTRON_MICROSCOPY
+7WS1_K	7WS1	7WS2_E	7WS2	primary	True	7WS1_K	S1-only complex preferred over trimers	3.3	ELECTRON_MICROSCOPY
+7ZFF_H	7ZFF	8CBF_H	8CBF	primary	True	7ZFF_H	S1/RBD X-ray preferred over 7ZR7 trimer-fibritin EM	2.33	XRAY
+9ECX_C	9ECX	9MI3_B	9MI3	primary	True	9ECX_C	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY
+9ECX_H	9ECX	9MI3_B	9MI3	primary	False	9ECX_C	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY
+9ECX_C	9ECX	9MI3_E	9MI3	primary	True	9ECX_C	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY
+9ECX_H	9ECX	9MI3_E	9MI3	primary	False	9ECX_C	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY
+9ECX_C	9ECX	9MI3_H	9MI3	primary	True	9ECX_C	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY
+9ECX_H	9ECX	9MI3_H	9MI3	primary	False	9ECX_C	3.23 A preferred over 9ECZ (3.89); epitope checked	3.23	ELECTRON_MICROSCOPY
+9Z1G_K	9Z1G	8SDF_B	8SDF	primary	True	9Z1G_K	flagged: same antibody also in 8YUB (S2prime)	1.79	XRAY
+9Z1G_K	9Z1G	8SDF_H	8SDF	primary	True	9Z1G_K	flagged: same antibody also in 8YUB (S2prime)	1.79	XRAY
+9Z1G_K	9Z1G	8YUB_A	8YUB	primary	True	9Z1G_K	flagged: same antibody also in 8SDF (S1)	2.49	XRAY
+9Z1G_K	9Z1G	8YUB_D	8YUB	primary	True	9Z1G_K	flagged: same antibody also in 8SDF (S1)	2.49	XRAY
+germline_unbound	germline_unbound	germline_BA4	germline_BA4	omi32_reference	True	11OU->11OO			
+Omi32_unbound	Omi32_unbound	Omi32_BA4	Omi32_BA4	omi32_reference	True	11OR->11OL			

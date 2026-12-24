@@ -1,0 +1,10 @@
+step	entries	chains	distinct_VH
+SAbDab export (all rows)	1419	2438	1160
+human heavy + XRAY/EM + VH + unique(entry,Hchain), refs 11OU/11OR removed	697	1231	578
+ANARCI: single domain	697	1231	578
+chain type H	697	1231	578
+IGHV germline call	697	1231	578
+IMGT CDR-H2 (56-65) length 8  = set D	494	900	413
+set C (IGHV3 family)	249	497	196
+set A (IGHV3-30/-30-3/-30-5/-33)	60	113	52
+set B (A with Trp IMGT57)	10	16	9

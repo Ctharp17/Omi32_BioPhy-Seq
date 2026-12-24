@@ -1,0 +1,33 @@
+# Thresholds for stages S1-S4b of the HCDR2 pipeline (structure selection, numbering, superposition, fit QC). Later stages state their thresholds in the header of the script that applies them.
+# Changing QC thresholds re-runs only the QC/summary stages; changing pruning/framework/window re-measures.
+sets:
+  set_a_genes: [IGHV3-30, IGHV3-30-3, IGHV3-30-5, IGHV3-33]
+  cdr2_length: 8
+  methods: [XRAY, ELECTRON_MICROSCOPY]
+  reference_entries: [11OU, 11OR]
+germline_flag:
+  fw_identity_min: 0.85            # flag only (divergent framework); never an exclusion
+  framework_imgt: [[1, 26], [39, 55], [66, 104]]   # CDRs excluded (IMGT CDR1 27-38, CDR2 56-65)
+chain_selection:
+  vh_identity_min: 0.95            # ANARCI-numbered VH vs SAbDab VH over aligned modeled positions
+numbering_qc:
+  anchors: {23: C, 41: W, 104: C}
+  min_framework_positions: 60      # of the D3 fit positions
+fit:
+  framework_imgt: [[1, 26], [39, 53], [68, 104]]   # D3 fit positions (Calpha)
+  prune_cutoff: 2.0
+  window_main: [56, 66]            # IMGT, seq 51-59
+  window_secondary: [56, 65]       # IMGT, seq 51-58
+  perres_seq_range: [48, 62]       # Omi-32 sequential numbering, converted via crosswalk
+fit_qc:
+  rmsd_pass: 1.0
+  rmsd_flag: 1.5                   # > flag => fail
+  min_pairs_kept_frac: 0.80
+  anchor_flag: 1.5
+  anchor_fail: 2.5
+  matchmaker_delta_flag: 0.5
+  prune_delta_flag: 0.5
+crystal_contacts:
+  distance: 4.0
+flags_only_not_decided:            # flagged in per_chain.tsv context_flags; the main analysis layer applies resolution <= 3.5 A in 06_near_hits_phi.py
+  resolution_worse_than: 3.5

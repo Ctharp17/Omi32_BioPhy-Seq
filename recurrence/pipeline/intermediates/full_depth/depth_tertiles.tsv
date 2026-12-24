@@ -1,0 +1,1255 @@
+chain	scope	stratum	stratum_type	tertile	metric	kind	estimator	estimate	n_donors	median_clones_per_donor	n_clones_in_metric	estimate_v1
+HC	germline	all_studies	all	low	HC51	positional	donor_balanced	0.5000216794362298	25	327.0	7484	0.6230627616252915
+HC	germline	all_studies	all	low	HC51	positional	glmm_marginal	0.4871549152794365	25	327.0	7484	0.6073869094467845
+HC	germline	all_studies	all	low	HC55	positional	donor_balanced	1.2953521353121935	25	327.0	7484	1.627178368804422
+HC	germline	all_studies	all	low	HC55	positional	glmm_marginal	1.3010959769464103	25	327.0	7484	1.6359746566861766
+HC	germline	all_studies	all	low	S55G	specific	donor_balanced	1.6594838032806756	25	327.0	7484	2.952457475382285
+HC	germline	all_studies	all	low	S55G	specific	glmm_marginal	1.7405444675882906	25	327.0	7484	3.0959981526799445
+HC	germline	all_studies	all	low	HC58	positional	donor_balanced	2.023878778695406	25	327.0	7484	2.575354013352129
+HC	germline	all_studies	all	low	HC58	positional	glmm_marginal	1.96683699356956	25	327.0	7484	2.5034800253815725
+HC	germline	all_studies	all	low	Y58F	specific	donor_balanced	3.733216105661594	25	327.0	7484	6.633863678154644
+HC	germline	all_studies	all	low	Y58F	specific	glmm_marginal	3.4410754393967435	25	327.0	7484	6.113536424485314
+HC	germline	all_studies	all	low	HC51-55	pair_positional	donor_balanced	-0.139433380697161	25	327.0	7484	0.150688871177232
+HC	germline	all_studies	all	low	HC51-55	pair_positional	glmm_marginal	-0.1332459450053305	25	327.0	7484	0.3026215474817927
+HC	germline	all_studies	all	low	HC51-58	pair_positional	donor_balanced	0.0598190933794751	25	327.0	7484	0.3148509454196624
+HC	germline	all_studies	all	low	HC51-58	pair_positional	glmm_marginal	0.0588633054972974	25	327.0	7484	0.5071195093256787
+HC	germline	all_studies	all	low	HC55-58	pair_positional	donor_balanced	0.6388278525293327	25	327.0	7484	0.8782185798698076
+HC	germline	all_studies	all	low	HC55-58	pair_positional	glmm_marginal	0.9435918928852396	25	327.0	7484	1.4020044893692032
+HC	germline	all_studies	all	mid	HC51	positional	donor_balanced	0.5014681693695359	25	889.0	24666	0.6268404696083553
+HC	germline	all_studies	all	mid	HC51	positional	glmm_marginal	0.4818321854504565	25	889.0	24666	0.602370200146753
+HC	germline	all_studies	all	mid	HC55	positional	donor_balanced	1.3583539358626429	25	889.0	24666	1.7109106436455923
+HC	germline	all_studies	all	mid	HC55	positional	glmm_marginal	1.3594592594455377	25	889.0	24666	1.714379599578552
+HC	germline	all_studies	all	mid	S55G	specific	donor_balanced	2.248434940654916	25	889.0	24666	4.003178794205107
+HC	germline	all_studies	all	mid	S55G	specific	glmm_marginal	1.9126943206468887	25	889.0	24666	3.4069326710450123
+HC	germline	all_studies	all	mid	HC58	positional	donor_balanced	1.66082513804578	25	889.0	24666	2.117808890009554
+HC	germline	all_studies	all	mid	HC58	positional	glmm_marginal	1.6526667686181995	25	889.0	24666	2.1086520558463406
+HC	germline	all_studies	all	mid	Y58F	specific	donor_balanced	2.676060839441459	25	889.0	24666	4.759061344788059
+HC	germline	all_studies	all	mid	Y58F	specific	glmm_marginal	2.679394450688566	25	889.0	24666	4.7668250322074135
+HC	germline	all_studies	all	mid	HC51-55	pair_positional	donor_balanced	-0.2069650118485372	25	889.0	24666	0.0764089839698795
+HC	germline	all_studies	all	mid	HC51-55	pair_positional	glmm_marginal	-0.3059563502083962	25	889.0	24666	0.1358121719152854
+HC	germline	all_studies	all	mid	HC51-58	pair_positional	donor_balanced	-0.0728386346763745	25	889.0	24666	0.1726936932988195
+HC	germline	all_studies	all	mid	HC51-58	pair_positional	glmm_marginal	-0.1390683682297042	25	889.0	24666	0.3161992340150018
+HC	germline	all_studies	all	mid	HC55-58	pair_positional	donor_balanced	0.535702665956434	25	889.0	24666	0.7646604645297748
+HC	germline	all_studies	all	mid	HC55-58	pair_positional	glmm_marginal	0.8392387426806273	25	889.0	24666	1.3052908349586978
+HC	germline	all_studies	all	high	HC51	positional	donor_balanced	0.4438323442255767	25	2741.0	83829	0.5538931079553057
+HC	germline	all_studies	all	high	HC51	positional	glmm_marginal	0.4428943821836263	25	2741.0	83829	0.5534830819160634
+HC	germline	all_studies	all	high	HC55	positional	donor_balanced	1.380538680594109	25	2741.0	83829	1.736539911453726
+HC	germline	all_studies	all	high	HC55	positional	glmm_marginal	1.3420525361041895	25	2741.0	83829	1.6900813046171808
+HC	germline	all_studies	all	high	S55G	specific	donor_balanced	1.6657016080240088	25	2741.0	83829	2.965078582188717
+HC	germline	all_studies	all	high	S55G	specific	glmm_marginal	1.6022751568447455	25	2741.0	83829	2.8529189582821566
+HC	germline	all_studies	all	high	HC58	positional	donor_balanced	1.813038813093404	25	2741.0	83829	2.309932735216464
+HC	germline	all_studies	all	high	HC58	positional	glmm_marginal	1.747317974280972	25	2741.0	83829	2.227890878891936
+HC	germline	all_studies	all	high	Y58F	specific	donor_balanced	3.023275936515278	25	2741.0	83829	5.375235556095967
+HC	germline	all_studies	all	high	Y58F	specific	glmm_marginal	2.8514656567080805	25	2741.0	83829	5.0703540393749815
+HC	germline	all_studies	all	high	HC51-55	pair_positional	donor_balanced	-0.1613195262581285	25	2741.0	83829	0.1309966888830116
+HC	germline	all_studies	all	high	HC51-55	pair_positional	glmm_marginal	-0.2287051304789998	25	2741.0	83829	0.2106097907877372
+HC	germline	all_studies	all	high	HC51-58	pair_positional	donor_balanced	-0.0672517769076634	25	2741.0	83829	0.1893194133615809
+HC	germline	all_studies	all	high	HC51-58	pair_positional	glmm_marginal	-0.1175531943075974	25	2741.0	83829	0.336252117259361
+HC	germline	all_studies	all	high	HC55-58	pair_positional	donor_balanced	0.6468456861125635	25	2741.0	83829	0.8876108772539935
+HC	germline	all_studies	all	high	HC55-58	pair_positional	glmm_marginal	0.8893886657799114	25	2741.0	83829	1.3523584825685266
+HC	germline	Bernardes_2020	within_study	low	HC51	positional	donor_balanced	0.5764100545139375	5	511.0	3041	0.7189205836057541
+HC	germline	Bernardes_2020	within_study	low	HC51	positional	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	low	HC55	positional	donor_balanced	1.2462536776542616	5	511.0	3041	1.5670457051926563
+HC	germline	Bernardes_2020	within_study	low	HC55	positional	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	low	S55G	specific	donor_balanced	1.0149308402709305	5	511.0	3041	1.8064311130813195
+HC	germline	Bernardes_2020	within_study	low	S55G	specific	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	low	HC58	positional	donor_balanced	1.8558855463048467	5	511.0	3041	2.364126225512805
+HC	germline	Bernardes_2020	within_study	low	HC58	positional	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	low	Y58F	specific	donor_balanced	2.937956907896842	5	511.0	3041	5.222832548503477
+HC	germline	Bernardes_2020	within_study	low	Y58F	specific	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0367682349217572	5	511.0	3041	0.0795093135099852
+HC	germline	Bernardes_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.0801126719840949	5	511.0	3041	0.1663332282923168
+HC	germline	Bernardes_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.2218472095531656	5	511.0	3041	0.2973508009347267
+HC	germline	Bernardes_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		5	511.0	3041	
+HC	germline	Bernardes_2020	within_study	mid	HC51	positional	donor_balanced	0.4329507743999387	4	1302.0	5112	0.5410956493137792
+HC	germline	Bernardes_2020	within_study	mid	HC51	positional	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	mid	HC55	positional	donor_balanced	1.2796115373383072	4	1302.0	5112	1.6116886481326405
+HC	germline	Bernardes_2020	within_study	mid	HC55	positional	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	mid	S55G	specific	donor_balanced	1.2456503498404343	4	1302.0	5112	2.21814247400419
+HC	germline	Bernardes_2020	within_study	mid	S55G	specific	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	mid	HC58	positional	donor_balanced	1.732165480728019	4	1302.0	5112	2.2090143250966667
+HC	germline	Bernardes_2020	within_study	mid	HC58	positional	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	mid	Y58F	specific	donor_balanced	2.4866843388597064	4	1302.0	5112	4.422960660255176
+HC	germline	Bernardes_2020	within_study	mid	Y58F	specific	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0901779549318756	4	1302.0	5112	0.017069101790375
+HC	germline	Bernardes_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	-0.0254213174076241	4	1302.0	5112	0.0531261731900295
+HC	germline	Bernardes_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.1925264428099541	4	1302.0	5112	0.2609448788026616
+HC	germline	Bernardes_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		4	1302.0	5112	
+HC	germline	Bernardes_2020	within_study	high	HC51	positional	donor_balanced	0.5159525420336262	4	2140.0	8624	0.6448286598706066
+HC	germline	Bernardes_2020	within_study	high	HC51	positional	glmm_marginal		4	2140.0	8624	
+HC	germline	Bernardes_2020	within_study	high	HC55	positional	donor_balanced	1.366592811895774	4	2140.0	8624	1.7208681387189133
+HC	germline	Bernardes_2020	within_study	high	HC55	positional	glmm_marginal		4	2140.0	8624	
+HC	germline	Bernardes_2020	within_study	high	S55G	specific	donor_balanced	1.3110731853475528	4	2140.0	8624	2.333293313202761
+HC	germline	Bernardes_2020	within_study	high	S55G	specific	glmm_marginal		4	2140.0	8624	
+HC	germline	Bernardes_2020	within_study	high	HC58	positional	donor_balanced	1.79535407488599	4	2140.0	8624	2.288528253945349
+HC	germline	Bernardes_2020	within_study	high	HC58	positional	glmm_marginal		4	2140.0	8624	
+HC	germline	Bernardes_2020	within_study	high	Y58F	specific	donor_balanced	2.6842512939969376	4	2140.0	8624	4.77170441230954
+HC	germline	Bernardes_2020	within_study	high	Y58F	specific	glmm_marginal		4	2140.0	8624	
+HC	germline	Bernardes_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.028607096403798	4	2140.0	8624	0.0616712397557101
+HC	germline	Bernardes_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		4	2140.0	8624	
+HC	germline	Bernardes_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.033822346990199	4	2140.0	8624	0.0989372667852256
+HC	germline	Bernardes_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		4	2140.0	8624	
+HC	germline	Bernardes_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.1891146470308037	4	2140.0	8624	0.2455514158145285
+HC	germline	Bernardes_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		4	2140.0	8624	
+HC	germline	Galson_2020	within_study	low	HC51	positional	donor_balanced	0.4504000677559568	7	430.0	2910	0.5630523780856602
+HC	germline	Galson_2020	within_study	low	HC51	positional	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	low	HC55	positional	donor_balanced	1.622158204859746	7	430.0	2910	2.0436905748953373
+HC	germline	Galson_2020	within_study	low	HC55	positional	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	low	S55G	specific	donor_balanced	1.0842907889986049	7	430.0	2910	1.930981799242512
+HC	germline	Galson_2020	within_study	low	S55G	specific	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	low	HC58	positional	donor_balanced	1.837984276049568	7	430.0	2910	2.344474511170591
+HC	germline	Galson_2020	within_study	low	HC58	positional	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	low	Y58F	specific	donor_balanced	3.3825639665603395	7	430.0	2910	6.0170327628886895
+HC	germline	Galson_2020	within_study	low	Y58F	specific	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.1256119228416473	7	430.0	2910	0.0406950761949438
+HC	germline	Galson_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	low	HC51-58	pair_positional	donor_balanced	-0.0073195120225022	7	430.0	2910	0.1208696847225735
+HC	germline	Galson_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.39377308573007	7	430.0	2910	0.5074759909099223
+HC	germline	Galson_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		7	430.0	2910	
+HC	germline	Galson_2020	within_study	mid	HC51	positional	donor_balanced	0.7363656127072312	6	865.0	5564	0.9191306890681724
+HC	germline	Galson_2020	within_study	mid	HC51	positional	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	mid	HC55	positional	donor_balanced	1.7053906382653763	6	865.0	5564	2.1457643136789604
+HC	germline	Galson_2020	within_study	mid	HC55	positional	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	mid	S55G	specific	donor_balanced	4.454070484102956	6	865.0	5564	7.932273310270405
+HC	germline	Galson_2020	within_study	mid	S55G	specific	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	mid	HC58	positional	donor_balanced	1.5454116969963734	6	865.0	5564	1.9696287211884704
+HC	germline	Galson_2020	within_study	mid	HC58	positional	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	mid	Y58F	specific	donor_balanced	3.211284941076999	6	865.0	5564	5.712128705049949
+HC	germline	Galson_2020	within_study	mid	Y58F	specific	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0324773772602998	6	865.0	5564	0.0991343553931277
+HC	germline	Galson_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	-0.0129748877027913	6	865.0	5564	0.0859488433127379
+HC	germline	Galson_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.2446628371032215	6	865.0	5564	0.3317113211562407
+HC	germline	Galson_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		6	865.0	5564	
+HC	germline	Galson_2020	within_study	high	HC51	positional	donor_balanced	0.4174587196485217	6	3240.0	22935	0.5206657813309419
+HC	germline	Galson_2020	within_study	high	HC51	positional	glmm_marginal		6	3240.0	22935	
+HC	germline	Galson_2020	within_study	high	HC55	positional	donor_balanced	1.2317300685186006	6	3240.0	22935	1.5486725131030803
+HC	germline	Galson_2020	within_study	high	HC55	positional	glmm_marginal		6	3240.0	22935	
+HC	germline	Galson_2020	within_study	high	S55G	specific	donor_balanced	1.0004044296884944	6	3240.0	22935	1.7806491731948029
+HC	germline	Galson_2020	within_study	high	S55G	specific	glmm_marginal		6	3240.0	22935	
+HC	germline	Galson_2020	within_study	high	HC58	positional	donor_balanced	1.238624122124344	6	3240.0	22935	1.5777304209639131
+HC	germline	Galson_2020	within_study	high	HC58	positional	glmm_marginal		6	3240.0	22935	
+HC	germline	Galson_2020	within_study	high	Y58F	specific	donor_balanced	2.344706917569873	6	3240.0	22935	4.168311826955532
+HC	germline	Galson_2020	within_study	high	Y58F	specific	glmm_marginal		6	3240.0	22935	
+HC	germline	Galson_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.0646137100577075	6	3240.0	22935	0.049135824044068
+HC	germline	Galson_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		6	3240.0	22935	
+HC	germline	Galson_2020	within_study	high	HC51-58	pair_positional	donor_balanced	-0.1003054044779343	6	3240.0	22935	-0.0158475494646348
+HC	germline	Galson_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		6	3240.0	22935	
+HC	germline	Galson_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.1365607242103726	6	3240.0	22935	0.2106151070096671
+HC	germline	Galson_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		6	3240.0	22935	
+HC	germline	Kim_2020	within_study	low	HC51	positional	donor_balanced	0.483311278178466	6	1185.5	7203	0.6031991884791897
+HC	germline	Kim_2020	within_study	low	HC51	positional	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	low	HC55	positional	donor_balanced	1.4689292034602257	6	1185.5	7203	1.8478550390711537
+HC	germline	Kim_2020	within_study	low	HC55	positional	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	low	S55G	specific	donor_balanced	1.6093841675296694	6	1185.5	7203	2.8666219143296328
+HC	germline	Kim_2020	within_study	low	S55G	specific	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	low	HC58	positional	donor_balanced	1.7382071234954886	6	1185.5	7203	2.2154646370010966
+HC	germline	Kim_2020	within_study	low	HC58	positional	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	low	Y58F	specific	donor_balanced	2.631808961234513	6	1185.5	7203	4.682042262136231
+HC	germline	Kim_2020	within_study	low	Y58F	specific	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0553391092027818	6	1185.5	7203	0.080159932721926
+HC	germline	Kim_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	low	HC51-58	pair_positional	donor_balanced	-0.0374418084513378	6	1185.5	7203	0.0648289134083111
+HC	germline	Kim_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.2823872365313006	6	1185.5	7203	0.3728762999450126
+HC	germline	Kim_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		6	1185.5	7203	
+HC	germline	Kim_2020	within_study	mid	HC51	positional	donor_balanced	0.4392890117672727	5	2204.0	12590	0.5468269033535355
+HC	germline	Kim_2020	within_study	mid	HC51	positional	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	mid	HC55	positional	donor_balanced	1.5436040082662357	5	2204.0	12590	1.9379650612437207
+HC	germline	Kim_2020	within_study	mid	HC55	positional	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	mid	S55G	specific	donor_balanced	2.2290114386955464	5	2204.0	12590	3.9686662826099792
+HC	germline	Kim_2020	within_study	mid	S55G	specific	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	mid	HC58	positional	donor_balanced	2.0568217835697804	5	2204.0	12590	2.61790636511935
+HC	germline	Kim_2020	within_study	mid	HC58	positional	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	mid	Y58F	specific	donor_balanced	3.9870852883278447	5	2204.0	12590	7.089790536105365
+HC	germline	Kim_2020	within_study	mid	Y58F	specific	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.1021819949896176	5	2204.0	12590	0.0643586159606277
+HC	germline	Kim_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	-0.0403453654570819	5	2204.0	12590	0.0894547657988269
+HC	germline	Kim_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.4916232404059563	5	2204.0	12590	0.6074997799950348
+HC	germline	Kim_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		5	2204.0	12590	
+HC	germline	Kim_2020	within_study	high	HC51	positional	donor_balanced	0.4264508998404344	5	6541.0	28875	0.5316793160451391
+HC	germline	Kim_2020	within_study	high	HC51	positional	glmm_marginal		5	6541.0	28875	
+HC	germline	Kim_2020	within_study	high	HC55	positional	donor_balanced	1.4327160836726958	5	6541.0	28875	1.8001940673613426
+HC	germline	Kim_2020	within_study	high	HC55	positional	glmm_marginal		5	6541.0	28875	
+HC	germline	Kim_2020	within_study	high	S55G	specific	donor_balanced	1.5937492448452422	5	6541.0	28875	2.8338891492998357
+HC	germline	Kim_2020	within_study	high	S55G	specific	glmm_marginal		5	6541.0	28875	
+HC	germline	Kim_2020	within_study	high	HC58	positional	donor_balanced	1.9375927887774629	5	6541.0	28875	2.466102330801035
+HC	germline	Kim_2020	within_study	high	HC58	positional	glmm_marginal		5	6541.0	28875	
+HC	germline	Kim_2020	within_study	high	Y58F	specific	donor_balanced	3.2486977529728547	5	6541.0	28875	5.769628951431597
+HC	germline	Kim_2020	within_study	high	Y58F	specific	glmm_marginal		5	6541.0	28875	
+HC	germline	Kim_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.122691341962237	5	6541.0	28875	0.0109864437752429
+HC	germline	Kim_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		5	6541.0	28875	
+HC	germline	Kim_2020	within_study	high	HC51-58	pair_positional	donor_balanced	-0.0366902902770131	5	6541.0	28875	0.0641843286588512
+HC	germline	Kim_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		5	6541.0	28875	
+HC	germline	Kim_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.3253772785769094	5	6541.0	28875	0.4146394936227897
+HC	germline	Kim_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		5	6541.0	28875	
+HC	germline	Montague_2021	within_study	low	HC51	positional	donor_balanced	0.3396855359864149	7	156.0	1188	0.4232996008818259
+HC	germline	Montague_2021	within_study	low	HC51	positional	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	low	HC55	positional	donor_balanced	1.207212281727481	7	156.0	1188	1.516630612178027
+HC	germline	Montague_2021	within_study	low	HC55	positional	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	low	S55G	specific	donor_balanced	1.8594865712370303	7	156.0	1188	3.3107311574658715
+HC	germline	Montague_2021	within_study	low	S55G	specific	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	low	HC58	positional	donor_balanced	2.298763283717689	7	156.0	1188	2.925696246584224
+HC	germline	Montague_2021	within_study	low	HC58	positional	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	low	Y58F	specific	donor_balanced	2.70538070832072	7	156.0	1188	4.8108784408790655
+HC	germline	Montague_2021	within_study	low	Y58F	specific	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	low	HC51-55	pair_positional	donor_balanced	-0.1880254479164541	7	156.0	1188	-0.0330764863752446
+HC	germline	Montague_2021	within_study	low	HC51-55	pair_positional	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	low	HC51-58	pair_positional	donor_balanced	-0.2587816875401222	7	156.0	1188	-0.1390684337430065
+HC	germline	Montague_2021	within_study	low	HC51-58	pair_positional	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	low	HC55-58	pair_positional	donor_balanced	0.3594761941701424	7	156.0	1188	0.4660292320230838
+HC	germline	Montague_2021	within_study	low	HC55-58	pair_positional	glmm_marginal		7	156.0	1188	
+HC	germline	Montague_2021	within_study	mid	HC51	positional	donor_balanced	0.541841228796576	6	345.5	2038	0.6751842036390203
+HC	germline	Montague_2021	within_study	mid	HC51	positional	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	mid	HC55	positional	donor_balanced	1.068833377970402	6	345.5	2038	1.3426782667541834
+HC	germline	Montague_2021	within_study	mid	HC55	positional	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	mid	S55G	specific	donor_balanced	2.299048437612893	6	345.5	2038	4.09259487305021
+HC	germline	Montague_2021	within_study	mid	S55G	specific	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	mid	HC58	positional	donor_balanced	1.8990274102681184	6	345.5	2038	2.4166475900692883
+HC	germline	Montague_2021	within_study	mid	HC58	positional	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	mid	Y58F	specific	donor_balanced	4.205229014233263	6	345.5	2038	7.476678256127149
+HC	germline	Montague_2021	within_study	mid	Y58F	specific	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	mid	HC51-55	pair_positional	donor_balanced	0.0458172937227251	6	345.5	2038	0.185387998023019
+HC	germline	Montague_2021	within_study	mid	HC51-55	pair_positional	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0049720923702097	6	345.5	2038	0.1111729688622197
+HC	germline	Montague_2021	within_study	mid	HC51-58	pair_positional	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	mid	HC55-58	pair_positional	donor_balanced	0.2662693481550872	6	345.5	2038	0.360178100894716
+HC	germline	Montague_2021	within_study	mid	HC55-58	pair_positional	glmm_marginal		6	345.5	2038	
+HC	germline	Montague_2021	within_study	high	HC51	positional	donor_balanced	0.3724794242887289	6	627.0	3927	0.466009657448765
+HC	germline	Montague_2021	within_study	high	HC51	positional	glmm_marginal		6	627.0	3927	
+HC	germline	Montague_2021	within_study	high	HC55	positional	donor_balanced	0.994739291626076	6	627.0	3927	1.2534463966659548
+HC	germline	Montague_2021	within_study	high	HC55	positional	glmm_marginal		6	627.0	3927	
+HC	germline	Montague_2021	within_study	high	S55G	specific	donor_balanced	2.0286326425642245	6	627.0	3927	3.6083718694403313
+HC	germline	Montague_2021	within_study	high	S55G	specific	glmm_marginal		6	627.0	3927	
+HC	germline	Montague_2021	within_study	high	HC58	positional	donor_balanced	1.4703126939350435	6	627.0	3927	1.874188276806811
+HC	germline	Montague_2021	within_study	high	HC58	positional	glmm_marginal		6	627.0	3927	
+HC	germline	Montague_2021	within_study	high	Y58F	specific	donor_balanced	2.1348260623481075	6	627.0	3927	3.793108730371023
+HC	germline	Montague_2021	within_study	high	Y58F	specific	glmm_marginal		6	627.0	3927	
+HC	germline	Montague_2021	within_study	high	HC51-55	pair_positional	donor_balanced	-0.1859976966654631	6	627.0	3927	-0.0618923911540468
+HC	germline	Montague_2021	within_study	high	HC51-55	pair_positional	glmm_marginal		6	627.0	3927	
+HC	germline	Montague_2021	within_study	high	HC51-58	pair_positional	donor_balanced	-0.082528485578831	6	627.0	3927	0.0098840707734864
+HC	germline	Montague_2021	within_study	high	HC51-58	pair_positional	glmm_marginal		6	627.0	3927	
+HC	germline	Montague_2021	within_study	high	HC55-58	pair_positional	donor_balanced	0.2084829148190259	6	627.0	3927	0.2894708067381678
+HC	germline	Montague_2021	within_study	high	HC55-58	pair_positional	glmm_marginal		6	627.0	3927	
+HC	germline	Nielsen_2020	within_study	low	HC51	positional	donor_balanced	0.834847104663007	2	641.5	1283	1.03264027182107
+HC	germline	Nielsen_2020	within_study	low	HC51	positional	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	low	HC55	positional	donor_balanced	1.100451777754286	2	641.5	1283	1.3721204217574208
+HC	germline	Nielsen_2020	within_study	low	HC55	positional	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	low	S55G	specific	donor_balanced	2.0365333624514665	2	641.5	1283	3.6012251979582044
+HC	germline	Nielsen_2020	within_study	low	S55G	specific	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	low	HC58	positional	donor_balanced	2.303036588247982	2	641.5	1283	2.908921651908874
+HC	germline	Nielsen_2020	within_study	low	HC58	positional	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	low	Y58F	specific	donor_balanced	7.377592722742288	2	641.5	1283	13.029406377787447
+HC	germline	Nielsen_2020	within_study	low	Y58F	specific	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0352451186452267	2	641.5	1283	0.0307339567580565
+HC	germline	Nielsen_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.3028047789133578	2	641.5	1283	0.3502055236403442
+HC	germline	Nielsen_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.1937159084331204	2	641.5	1283	0.2348463785647171
+HC	germline	Nielsen_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		2	641.5	1283	
+HC	germline	Nielsen_2020	within_study	mid	HC51	positional	donor_balanced	0.3009839344158287	2	1542.0	3084	0.3793271798148898
+HC	germline	Nielsen_2020	within_study	mid	HC51	positional	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	mid	HC55	positional	donor_balanced	1.0980715793790012	2	1542.0	3084	1.3923017260644064
+HC	germline	Nielsen_2020	within_study	mid	HC55	positional	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	mid	S55G	specific	donor_balanced	0.9902771575598456	2	1542.0	3084	1.7645384045533816
+HC	germline	Nielsen_2020	within_study	mid	S55G	specific	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	mid	HC58	positional	donor_balanced	2.0120263730659	2	1542.0	3084	2.575764260822964
+HC	germline	Nielsen_2020	within_study	mid	HC58	positional	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	mid	Y58F	specific	donor_balanced	1.631023752322014	2	1542.0	3084	2.903695463962204
+HC	germline	Nielsen_2020	within_study	mid	Y58F	specific	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.034495394378232	2	1542.0	3084	-0.0030563440218785
+HC	germline	Nielsen_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	-0.013891665423929	2	1542.0	3084	0.0073432437924486
+HC	germline	Nielsen_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.0446723095519423	2	1542.0	3084	0.0625705919878096
+HC	germline	Nielsen_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		2	1542.0	3084	
+HC	germline	Nielsen_2020	within_study	high	HC51	positional	donor_balanced	0.4403892008634515	2	2526.0	5052	0.5540906885622925
+HC	germline	Nielsen_2020	within_study	high	HC51	positional	glmm_marginal		2	2526.0	5052	
+HC	germline	Nielsen_2020	within_study	high	HC55	positional	donor_balanced	1.0592910401808115	2	2526.0	5052	1.3412876129587863
+HC	germline	Nielsen_2020	within_study	high	HC55	positional	glmm_marginal		2	2526.0	5052	
+HC	germline	Nielsen_2020	within_study	high	S55G	specific	donor_balanced	2.829641375679196	2	2526.0	5052	5.0445863533940685
+HC	germline	Nielsen_2020	within_study	high	S55G	specific	glmm_marginal		2	2526.0	5052	
+HC	germline	Nielsen_2020	within_study	high	HC58	positional	donor_balanced	1.58218183825314	2	2526.0	5052	2.024504079945347
+HC	germline	Nielsen_2020	within_study	high	HC58	positional	glmm_marginal		2	2526.0	5052	
+HC	germline	Nielsen_2020	within_study	high	Y58F	specific	donor_balanced	1.5174542410961551	2	2526.0	5052	2.7026101790180963
+HC	germline	Nielsen_2020	within_study	high	Y58F	specific	glmm_marginal		2	2526.0	5052	
+HC	germline	Nielsen_2020	within_study	high	HC51-55	pair_positional	donor_balanced	0.0020302230074051	2	2526.0	5052	0.0439614936647817
+HC	germline	Nielsen_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		2	2526.0	5052	
+HC	germline	Nielsen_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.0168172040609621	2	2526.0	5052	0.0456425918074355
+HC	germline	Nielsen_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		2	2526.0	5052	
+HC	germline	Nielsen_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.1110374470818545	2	2526.0	5052	0.1356582650541537
+HC	germline	Nielsen_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		2	2526.0	5052	
+HC	family	all_studies	all	low	HC51	positional	donor_balanced	0.5182272419189291	26	4865.5	107927	0.6571913227999427
+HC	family	all_studies	all	low	HC51	positional	glmm_marginal	0.5138297305803068	26	4865.5	107927	0.6516634383720097
+HC	family	all_studies	all	low	HC55	positional	donor_balanced	1.7922080981105788	26	4865.5	106948	2.2686399725775783
+HC	family	all_studies	all	low	HC55	positional	glmm_marginal	1.7789796315538438	26	4865.5	106948	2.252087804133076
+HC	family	all_studies	all	low	S55G	specific	donor_balanced	1.686885622905803	25	4865.5	70610	2.9667836479444896
+HC	family	all_studies	all	low	S55G	specific	glmm_marginal	1.7142433453145645	25	4865.5	70610	3.0153585355547587
+HC	family	all_studies	all	low	HC58	positional	donor_balanced	1.8318074733091103	26	4865.5	106936	2.343512424458996
+HC	family	all_studies	all	low	HC58	positional	glmm_marginal	1.829977679678463	26	4865.5	106936	2.341420778253445
+HC	family	all_studies	all	low	Y58F	specific	donor_balanced	2.718322358022135	26	4865.5	88370	4.831935954355724
+HC	family	all_studies	all	low	Y58F	specific	glmm_marginal	2.680845016001484	26	4865.5	88370	4.76265964159281
+HC	family	all_studies	all	low	HC51-55	pair_positional	donor_balanced	-0.0740325145120678	26	4865.5	106760	0.2078137367568313
+HC	family	all_studies	all	low	HC51-55	pair_positional	glmm_marginal	-0.1179223455265146	26	4865.5	106760	0.3406803161623459
+HC	family	all_studies	all	low	HC51-58	pair_positional	donor_balanced	-0.0357182251158342	26	4865.5	106754	0.2259811881315498
+HC	family	all_studies	all	low	HC51-58	pair_positional	glmm_marginal	-0.0651825227072655	26	4865.5	106754	0.4089386900913427
+HC	family	all_studies	all	low	HC55-58	pair_positional	donor_balanced	0.8593240182212465	26	4865.5	105769	1.1209407741663937
+HC	family	all_studies	all	low	HC55-58	pair_positional	glmm_marginal	1.1663811965840831	26	4865.5	105769	1.636991835458982
+HC	family	all_studies	all	mid	HC51	positional	donor_balanced	0.5152940687021917	26	12823.0	359651	0.6534537448942669
+HC	family	all_studies	all	mid	HC51	positional	glmm_marginal	0.5135854515178552	26	12823.0	359651	0.6512859822504464
+HC	family	all_studies	all	mid	HC55	positional	donor_balanced	1.8217572278732148	26	12823.0	357063	2.3056152166106227
+HC	family	all_studies	all	mid	HC55	positional	glmm_marginal	1.8000093599041231	26	12823.0	357063	2.278355620078768
+HC	family	all_studies	all	mid	S55G	specific	donor_balanced	1.8929645989870088	26	12823.0	220343	3.330111839559554
+HC	family	all_studies	all	mid	S55G	specific	glmm_marginal	1.887076246241173	26	12823.0	220343	3.323356384287772
+HC	family	all_studies	all	mid	HC58	positional	donor_balanced	1.8566019992190308	26	12823.0	356073	2.3744491424533747
+HC	family	all_studies	all	mid	HC58	positional	glmm_marginal	1.8429612426388269	26	12823.0	356073	2.3573083350337134
+HC	family	all_studies	all	mid	Y58F	specific	donor_balanced	2.8225392988916544	26	12823.0	287141	5.016861087289399
+HC	family	all_studies	all	mid	Y58F	specific	glmm_marginal	2.822664245894594	26	12823.0	287141	5.0154368945075705
+HC	family	all_studies	all	mid	HC51-55	pair_positional	donor_balanced	-0.0780339357786844	26	12823.0	356164	0.225719003587261
+HC	family	all_studies	all	mid	HC51-55	pair_positional	glmm_marginal	-0.1163727740065482	26	12823.0	356164	0.3426473907481058
+HC	family	all_studies	all	mid	HC51-58	pair_positional	donor_balanced	-0.0181424938316955	26	12823.0	355189	0.2670447547006436
+HC	family	all_studies	all	mid	HC51-58	pair_positional	glmm_marginal	-0.0231045493001739	26	12823.0	355189	0.4513095575250941
+HC	family	all_studies	all	mid	HC55-58	pair_positional	donor_balanced	0.908267694681068	26	12823.0	352588	1.191947571048198
+HC	family	all_studies	all	mid	HC55-58	pair_positional	glmm_marginal	1.170793674236841	26	12823.0	352588	1.6417816451247331
+HC	family	all_studies	all	high	HC51	positional	donor_balanced	0.5592177717162269	26	29242.0	945378	0.7080232158924671
+HC	family	all_studies	all	high	HC51	positional	glmm_marginal	0.5505135937689185	26	29242.0	945378	0.6970943158940016
+HC	family	all_studies	all	high	I51Y	specific	donor_balanced		3	29242.0	3	
+HC	family	all_studies	all	high	I51Y	specific	glmm_marginal		3	29242.0	3	
+HC	family	all_studies	all	high	HC55	positional	donor_balanced	1.805153886067216	26	29242.0	936609	2.282257232372921
+HC	family	all_studies	all	high	HC55	positional	glmm_marginal	1.7793550175135806	26	29242.0	936609	2.250089023729959
+HC	family	all_studies	all	high	S55G	specific	donor_balanced	1.913065118300808	26	29242.0	553752	3.3639743261664545
+HC	family	all_studies	all	high	S55G	specific	glmm_marginal	1.8905012005672608	26	29242.0	553752	3.3254854677922987
+HC	family	all_studies	all	high	HC58	positional	donor_balanced	1.8696794268751296	26	29242.0	940046	2.388933530326324
+HC	family	all_studies	all	high	HC58	positional	glmm_marginal	1.845305109956564	26	29242.0	940046	2.3577679250832366
+HC	family	all_studies	all	high	Y58F	specific	donor_balanced	2.9961381858355094	26	29242.0	747270	5.326501202186154
+HC	family	all_studies	all	high	Y58F	specific	glmm_marginal	2.9246474311895163	26	29242.0	747270	5.197886552622497
+HC	family	all_studies	all	high	HC51-55	pair_positional	donor_balanced	-0.0167996294596506	26	29242.0	932722	0.2860608833684769
+HC	family	all_studies	all	high	HC51-55	pair_positional	glmm_marginal	-0.0400611099643214	26	29242.0	932722	0.4163172861411867
+HC	family	all_studies	all	high	HC51-58	pair_positional	donor_balanced	0.0453402148529382	26	29242.0	936257	0.3314748527147073
+HC	family	all_studies	all	high	HC51-58	pair_positional	glmm_marginal	0.0496795746536469	26	29242.0	936257	0.5213678445984393
+HC	family	all_studies	all	high	HC55-58	pair_positional	donor_balanced	0.8897435732720504	26	29242.0	927394	1.171581836304118
+HC	family	all_studies	all	high	HC55-58	pair_positional	glmm_marginal	1.145907954218371	26	29242.0	927394	1.614426045124986
+HC	family	Bernardes_2020	within_study	low	HC51	positional	donor_balanced	0.5513294094617466	5	10760.0	42216	0.699553619829559
+HC	family	Bernardes_2020	within_study	low	HC51	positional	glmm_marginal		5	10760.0	42216	
+HC	family	Bernardes_2020	within_study	low	HC55	positional	donor_balanced	1.8962589035921384	5	10760.0	41849	2.400489890009794
+HC	family	Bernardes_2020	within_study	low	HC55	positional	glmm_marginal		5	10760.0	41849	
+HC	family	Bernardes_2020	within_study	low	S55G	specific	donor_balanced	1.6226147784906328	5	10760.0	24003	2.849041137965224
+HC	family	Bernardes_2020	within_study	low	S55G	specific	glmm_marginal		5	10760.0	24003	
+HC	family	Bernardes_2020	within_study	low	HC58	positional	donor_balanced	1.8955928764599776	5	10760.0	41815	2.4241926158103966
+HC	family	Bernardes_2020	within_study	low	HC58	positional	glmm_marginal		5	10760.0	41815	
+HC	family	Bernardes_2020	within_study	low	Y58F	specific	donor_balanced	2.7443830425054165	5	10760.0	33978	4.881403673188048
+HC	family	Bernardes_2020	within_study	low	Y58F	specific	glmm_marginal		5	10760.0	33978	
+HC	family	Bernardes_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0086596373436975	5	10760.0	41694	0.1149009407344997
+HC	family	Bernardes_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		5	10760.0	41694	
+HC	family	Bernardes_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.0039191606606308	5	10760.0	41665	0.1104382530245946
+HC	family	Bernardes_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		5	10760.0	41665	
+HC	family	Bernardes_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.4720509256961788	5	10760.0	41293	0.5767972902194349
+HC	family	Bernardes_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		5	10760.0	41293	
+HC	family	Bernardes_2020	within_study	mid	HC51	positional	donor_balanced	0.5781669586183288	4	15607.5	63689	0.7343860884152961
+HC	family	Bernardes_2020	within_study	mid	HC51	positional	glmm_marginal		4	15607.5	63689	
+HC	family	Bernardes_2020	within_study	mid	HC55	positional	donor_balanced	1.7692797517200896	4	15607.5	63166	2.241462080361968
+HC	family	Bernardes_2020	within_study	mid	HC55	positional	glmm_marginal		4	15607.5	63166	
+HC	family	Bernardes_2020	within_study	mid	S55G	specific	donor_balanced	1.6890553785545177	4	15607.5	37591	2.971173209276865
+HC	family	Bernardes_2020	within_study	mid	S55G	specific	glmm_marginal		4	15607.5	37591	
+HC	family	Bernardes_2020	within_study	mid	HC58	positional	donor_balanced	1.8403612251081145	4	15607.5	62875	2.353642432609269
+HC	family	Bernardes_2020	within_study	mid	HC58	positional	glmm_marginal		4	15607.5	62875	
+HC	family	Bernardes_2020	within_study	mid	Y58F	specific	donor_balanced	2.784519813481663	4	15607.5	50756	4.953024145730596
+HC	family	Bernardes_2020	within_study	mid	Y58F	specific	glmm_marginal		4	15607.5	50756	
+HC	family	Bernardes_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0170423317080673	4	15607.5	63028	0.0733123663565216
+HC	family	Bernardes_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		4	15607.5	63028	
+HC	family	Bernardes_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0089167200773524	4	15607.5	62737	0.0846095524246774
+HC	family	Bernardes_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		4	15607.5	62737	
+HC	family	Bernardes_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.336989547857587	4	15607.5	62214	0.4132499653868088
+HC	family	Bernardes_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		4	15607.5	62214	
+HC	family	Bernardes_2020	within_study	high	HC51	positional	donor_balanced	0.5545757144586954	4	20817.0	86919	0.7040069298393853
+HC	family	Bernardes_2020	within_study	high	HC51	positional	glmm_marginal		4	20817.0	86919	
+HC	family	Bernardes_2020	within_study	high	HC55	positional	donor_balanced	1.854691119824201	4	20817.0	86657	2.348945398266028
+HC	family	Bernardes_2020	within_study	high	HC55	positional	glmm_marginal		4	20817.0	86657	
+HC	family	Bernardes_2020	within_study	high	S55G	specific	donor_balanced	1.57888125174084	4	20817.0	49850	2.7723034612784017
+HC	family	Bernardes_2020	within_study	high	S55G	specific	glmm_marginal		4	20817.0	49850	
+HC	family	Bernardes_2020	within_study	high	HC58	positional	donor_balanced	1.8035094451337488	4	20817.0	86548	2.304304194789484
+HC	family	Bernardes_2020	within_study	high	HC58	positional	glmm_marginal		4	20817.0	86548	
+HC	family	Bernardes_2020	within_study	high	Y58F	specific	donor_balanced	2.437269454217589	4	20817.0	68563	4.33376521948744
+HC	family	Bernardes_2020	within_study	high	Y58F	specific	glmm_marginal		4	20817.0	68563	
+HC	family	Bernardes_2020	within_study	high	HC51-55	pair_positional	donor_balanced	0.0053377210977558	4	20817.0	85936	0.111783929127139
+HC	family	Bernardes_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		4	20817.0	85936	
+HC	family	Bernardes_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.0050908656780478	4	20817.0	85840	0.0974532850436458
+HC	family	Bernardes_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		4	20817.0	85840	
+HC	family	Bernardes_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.3872593410147231	4	20817.0	85565	0.4790349445433481
+HC	family	Bernardes_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		4	20817.0	85565	
+HC	family	Galson_2020	within_study	low	HC51	positional	donor_balanced	0.5672917271232295	7	5804.0	40704	0.7183075697481975
+HC	family	Galson_2020	within_study	low	HC51	positional	glmm_marginal		7	5804.0	40704	
+HC	family	Galson_2020	within_study	low	HC55	positional	donor_balanced	2.037077409484255	7	5804.0	40519	2.5751569003853434
+HC	family	Galson_2020	within_study	low	HC55	positional	glmm_marginal		7	5804.0	40519	
+HC	family	Galson_2020	within_study	low	S55G	specific	donor_balanced	1.8750712944187309	7	5804.0	26175	3.288133504426693
+HC	family	Galson_2020	within_study	low	S55G	specific	glmm_marginal		7	5804.0	26175	
+HC	family	Galson_2020	within_study	low	HC58	positional	donor_balanced	1.899871803241647	7	5804.0	40479	2.426106822376391
+HC	family	Galson_2020	within_study	low	HC58	positional	glmm_marginal		7	5804.0	40479	
+HC	family	Galson_2020	within_study	low	Y58F	specific	donor_balanced	2.9655808944347486	7	5804.0	32614	5.254828989527801
+HC	family	Galson_2020	within_study	low	Y58F	specific	glmm_marginal		7	5804.0	32614	
+HC	family	Galson_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0064219698830222	7	5804.0	40395	0.1388009922886222
+HC	family	Galson_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		7	5804.0	40395	
+HC	family	Galson_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.0049535787675196	7	5804.0	40356	0.1298469797579356
+HC	family	Galson_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		7	5804.0	40356	
+HC	family	Galson_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.5599854832824579	7	5804.0	40170	0.682726044209911
+HC	family	Galson_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		7	5804.0	40170	
+HC	family	Galson_2020	within_study	mid	HC51	positional	donor_balanced	0.5792735073101694	6	14243.0	84148	0.7315510967152736
+HC	family	Galson_2020	within_study	mid	HC51	positional	glmm_marginal		6	14243.0	84148	
+HC	family	Galson_2020	within_study	mid	HC55	positional	donor_balanced	1.8723465396572008	6	14243.0	83789	2.361115868426661
+HC	family	Galson_2020	within_study	mid	HC55	positional	glmm_marginal		6	14243.0	83789	
+HC	family	Galson_2020	within_study	mid	S55G	specific	donor_balanced	1.6905581791012734	6	14243.0	54092	2.962569722974033
+HC	family	Galson_2020	within_study	mid	S55G	specific	glmm_marginal		6	14243.0	54092	
+HC	family	Galson_2020	within_study	mid	HC58	positional	donor_balanced	1.6956109872032097	6	14243.0	83479	2.1628170517934766
+HC	family	Galson_2020	within_study	mid	HC58	positional	glmm_marginal		6	14243.0	83479	
+HC	family	Galson_2020	within_study	mid	Y58F	specific	donor_balanced	2.6371600724594546	6	14243.0	68650	4.670335564924124
+HC	family	Galson_2020	within_study	mid	Y58F	specific	glmm_marginal		6	14243.0	68650	
+HC	family	Galson_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0251313511739749	6	14243.0	83609	0.1162782537433865
+HC	family	Galson_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		6	14243.0	83609	
+HC	family	Galson_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	-0.036658180704552	6	14243.0	83300	0.0829403801108923
+HC	family	Galson_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		6	14243.0	83300	
+HC	family	Galson_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.4575389153309128	6	14243.0	82940	0.5755513578906863
+HC	family	Galson_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		6	14243.0	82940	
+HC	family	Galson_2020	within_study	high	HC51	positional	donor_balanced	0.5756371684410686	6	26342.0	186049	0.7251337392886317
+HC	family	Galson_2020	within_study	high	HC51	positional	glmm_marginal		6	26342.0	186049	
+HC	family	Galson_2020	within_study	high	I51Y	specific	donor_balanced		2	26342.0	2	
+HC	family	Galson_2020	within_study	high	I51Y	specific	glmm_marginal		2	26342.0	2	
+HC	family	Galson_2020	within_study	high	HC55	positional	donor_balanced	1.7335302479097194	6	26342.0	185367	2.1824739122490247
+HC	family	Galson_2020	within_study	high	HC55	positional	glmm_marginal		6	26342.0	185367	
+HC	family	Galson_2020	within_study	high	S55G	specific	donor_balanced	1.475198945531068	6	26342.0	120539	2.584544218708816
+HC	family	Galson_2020	within_study	high	S55G	specific	glmm_marginal		6	26342.0	120539	
+HC	family	Galson_2020	within_study	high	HC58	positional	donor_balanced	1.729506652053249	6	26342.0	185095	2.2012810671579106
+HC	family	Galson_2020	within_study	high	HC58	positional	glmm_marginal		6	26342.0	185095	
+HC	family	Galson_2020	within_study	high	Y58F	specific	donor_balanced	2.7564929063158465	6	26342.0	154162	4.872000724029819
+HC	family	Galson_2020	within_study	high	Y58F	specific	glmm_marginal		6	26342.0	154162	
+HC	family	Galson_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.0102002416363138	6	26342.0	184759	0.1192204321028462
+HC	family	Galson_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		6	26342.0	184759	
+HC	family	Galson_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.0166018577621534	6	26342.0	184501	0.1259216908831285
+HC	family	Galson_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		6	26342.0	184501	
+HC	family	Galson_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.4052787806136202	6	26342.0	183805	0.5117903633906729
+HC	family	Galson_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		6	26342.0	183805	
+HC	family	Kim_2020	within_study	low	HC51	positional	donor_balanced	0.5772947526101703	6	24591.5	133496	0.7327015199375757
+HC	family	Kim_2020	within_study	low	HC51	positional	glmm_marginal		6	24591.5	133496	
+HC	family	Kim_2020	within_study	low	HC55	positional	donor_balanced	1.909109185382972	6	24591.5	132809	2.419518488485991
+HC	family	Kim_2020	within_study	low	HC55	positional	glmm_marginal		6	24591.5	132809	
+HC	family	Kim_2020	within_study	low	S55G	specific	donor_balanced	2.863600423841073	6	24591.5	77770	5.068923575631584
+HC	family	Kim_2020	within_study	low	S55G	specific	glmm_marginal		6	24591.5	77770	
+HC	family	Kim_2020	within_study	low	HC58	positional	donor_balanced	1.9592750287035825	6	24591.5	132865	2.508932544299104
+HC	family	Kim_2020	within_study	low	HC58	positional	glmm_marginal		6	24591.5	132865	
+HC	family	Kim_2020	within_study	low	Y58F	specific	donor_balanced	3.0080815214554506	6	24591.5	99798	5.3601671242971545
+HC	family	Kim_2020	within_study	low	Y58F	specific	glmm_marginal		6	24591.5	99798	
+HC	family	Kim_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0030525017320685	6	24591.5	132249	0.1461206290068319
+HC	family	Kim_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		6	24591.5	132249	
+HC	family	Kim_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.0581851869487417	6	24591.5	132328	0.1883846483623794
+HC	family	Kim_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		6	24591.5	132328	
+HC	family	Kim_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.6014525613666831	6	24591.5	131618	0.7295733998427545
+HC	family	Kim_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		6	24591.5	131618	
+HC	family	Kim_2020	within_study	mid	HC51	positional	donor_balanced	0.5536784368750959	5	32003.0	172605	0.7010542024994934
+HC	family	Kim_2020	within_study	mid	HC51	positional	glmm_marginal		5	32003.0	172605	
+HC	family	Kim_2020	within_study	mid	HC55	positional	donor_balanced	1.8520691809647585	5	32003.0	171023	2.340937541947475
+HC	family	Kim_2020	within_study	mid	HC55	positional	glmm_marginal		5	32003.0	171023	
+HC	family	Kim_2020	within_study	mid	S55G	specific	donor_balanced	1.7933113559138056	5	32003.0	98518	3.153671598620722
+HC	family	Kim_2020	within_study	mid	S55G	specific	glmm_marginal		5	32003.0	98518	
+HC	family	Kim_2020	within_study	mid	HC58	positional	donor_balanced	1.9882236519799903	5	32003.0	171798	2.5410880870310053
+HC	family	Kim_2020	within_study	mid	HC58	positional	glmm_marginal		5	32003.0	171798	
+HC	family	Kim_2020	within_study	mid	Y58F	specific	donor_balanced	3.18493646174763	5	32003.0	139292	5.669092403598548
+HC	family	Kim_2020	within_study	mid	Y58F	specific	glmm_marginal		5	32003.0	139292	
+HC	family	Kim_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0056875212603699	5	32003.0	170193	0.1397027804685956
+HC	family	Kim_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		5	32003.0	170193	
+HC	family	Kim_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0247060796585391	5	32003.0	170997	0.1514936879579734
+HC	family	Kim_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		5	32003.0	170997	
+HC	family	Kim_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.551008888476471	5	32003.0	169386	0.6749473469684012
+HC	family	Kim_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		5	32003.0	169386	
+HC	family	Kim_2020	within_study	high	HC51	positional	donor_balanced	0.5240124209421085	5	64617.0	322652	0.6638965098682903
+HC	family	Kim_2020	within_study	high	HC51	positional	glmm_marginal		5	64617.0	322652	
+HC	family	Kim_2020	within_study	high	HC55	positional	donor_balanced	1.87315981784703	5	64617.0	317093	2.369117843490046
+HC	family	Kim_2020	within_study	high	HC55	positional	glmm_marginal		5	64617.0	317093	
+HC	family	Kim_2020	within_study	high	S55G	specific	donor_balanced	1.9117769889370435	5	64617.0	182345	3.362638135066584
+HC	family	Kim_2020	within_study	high	S55G	specific	glmm_marginal		5	64617.0	182345	
+HC	family	Kim_2020	within_study	high	HC58	positional	donor_balanced	1.9533319125558777	5	64617.0	320288	2.49796327555691
+HC	family	Kim_2020	within_study	high	HC58	positional	glmm_marginal		5	64617.0	320288	
+HC	family	Kim_2020	within_study	high	Y58F	specific	donor_balanced	3.2762207139561155	5	64617.0	256584	5.844904905752219
+HC	family	Kim_2020	within_study	high	Y58F	specific	glmm_marginal		5	64617.0	256584	
+HC	family	Kim_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.0264793357933393	5	64617.0	315807	0.1246032025438241
+HC	family	Kim_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		5	64617.0	315807	
+HC	family	Kim_2020	within_study	high	HC51-58	pair_positional	donor_balanced	-0.0049658067917117	5	64617.0	319025	0.1271501558981416
+HC	family	Kim_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		5	64617.0	319025	
+HC	family	Kim_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.5626270914205935	5	64617.0	313447	0.6918726237772513
+HC	family	Kim_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		5	64617.0	313447	
+HC	family	Montague_2021	within_study	low	HC51	positional	donor_balanced	0.5080996747088048	7	2474.0	17938	0.644131724478447
+HC	family	Montague_2021	within_study	low	HC51	positional	glmm_marginal		7	2474.0	17938	
+HC	family	Montague_2021	within_study	low	HC55	positional	donor_balanced	1.656316989134278	7	2474.0	17695	2.096420955661501
+HC	family	Montague_2021	within_study	low	HC55	positional	glmm_marginal		7	2474.0	17695	
+HC	family	Montague_2021	within_study	low	S55G	specific	donor_balanced	1.5615974590366193	7	2474.0	12106	2.748881674939521
+HC	family	Montague_2021	within_study	low	S55G	specific	glmm_marginal		7	2474.0	12106	
+HC	family	Montague_2021	within_study	low	HC58	positional	donor_balanced	1.7338372100197272	7	2474.0	17700	2.2188113383880905
+HC	family	Montague_2021	within_study	low	HC58	positional	glmm_marginal		7	2474.0	17700	
+HC	family	Montague_2021	within_study	low	Y58F	specific	donor_balanced	2.8493912062822333	7	2474.0	15395	5.073826103588767
+HC	family	Montague_2021	within_study	low	Y58F	specific	glmm_marginal		7	2474.0	15395	
+HC	family	Montague_2021	within_study	low	HC51-55	pair_positional	donor_balanced	-0.047125056155305	7	2474.0	17692	0.1112490670883078
+HC	family	Montague_2021	within_study	low	HC51-55	pair_positional	glmm_marginal		7	2474.0	17692	
+HC	family	Montague_2021	within_study	low	HC51-58	pair_positional	donor_balanced	-0.032546288653437	7	2474.0	17698	0.1051712758559659
+HC	family	Montague_2021	within_study	low	HC51-58	pair_positional	glmm_marginal		7	2474.0	17698	
+HC	family	Montague_2021	within_study	low	HC55-58	pair_positional	donor_balanced	0.5172522926522591	7	2474.0	17454	0.6561938187458997
+HC	family	Montague_2021	within_study	low	HC55-58	pair_positional	glmm_marginal		7	2474.0	17454	
+HC	family	Montague_2021	within_study	mid	HC51	positional	donor_balanced	0.4529322140915613	6	5593.0	33551	0.5745566212248796
+HC	family	Montague_2021	within_study	mid	HC51	positional	glmm_marginal		6	5593.0	33551	
+HC	family	Montague_2021	within_study	mid	HC55	positional	donor_balanced	1.6648556504282404	6	5593.0	33153	2.1061997001971013
+HC	family	Montague_2021	within_study	mid	HC55	positional	glmm_marginal		6	5593.0	33153	
+HC	family	Montague_2021	within_study	mid	S55G	specific	donor_balanced	1.3982895733804246	6	5593.0	22501	2.461023765986788
+HC	family	Montague_2021	within_study	mid	S55G	specific	glmm_marginal		6	5593.0	22501	
+HC	family	Montague_2021	within_study	mid	HC58	positional	donor_balanced	1.862410253237243	6	5593.0	33253	2.383847068958821
+HC	family	Montague_2021	within_study	mid	HC58	positional	glmm_marginal		6	5593.0	33253	
+HC	family	Montague_2021	within_study	mid	Y58F	specific	donor_balanced	2.12452691804569	6	5593.0	28246	3.777482716473677
+HC	family	Montague_2021	within_study	mid	Y58F	specific	glmm_marginal		6	5593.0	28246	
+HC	family	Montague_2021	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0789815083142202	6	5593.0	33111	0.0560721783310593
+HC	family	Montague_2021	within_study	mid	HC51-55	pair_positional	glmm_marginal		6	5593.0	33111	
+HC	family	Montague_2021	within_study	mid	HC51-58	pair_positional	donor_balanced	-0.0505333684892202	6	5593.0	33215	0.0637199262877581
+HC	family	Montague_2021	within_study	mid	HC51-58	pair_positional	glmm_marginal		6	5593.0	33215	
+HC	family	Montague_2021	within_study	mid	HC55-58	pair_positional	donor_balanced	0.5329376784097587	6	5593.0	32813	0.6506418010967319
+HC	family	Montague_2021	within_study	mid	HC55-58	pair_positional	glmm_marginal		6	5593.0	32813	
+HC	family	Montague_2021	within_study	high	HC51	positional	donor_balanced	0.414073058042451	6	10355.0	65941	0.5264887201658981
+HC	family	Montague_2021	within_study	high	HC51	positional	glmm_marginal		6	10355.0	65941	
+HC	family	Montague_2021	within_study	high	HC55	positional	donor_balanced	1.7140248615303268	6	10355.0	65345	2.176718166983496
+HC	family	Montague_2021	within_study	high	HC55	positional	glmm_marginal		6	10355.0	65345	
+HC	family	Montague_2021	within_study	high	S55G	specific	donor_balanced	2.272175247573222	6	10355.0	45087	4.018343789345164
+HC	family	Montague_2021	within_study	high	S55G	specific	glmm_marginal		6	10355.0	45087	
+HC	family	Montague_2021	within_study	high	HC58	positional	donor_balanced	1.918223772421736	6	10355.0	65085	2.461420755495431
+HC	family	Montague_2021	within_study	high	HC58	positional	glmm_marginal		6	10355.0	65085	
+HC	family	Montague_2021	within_study	high	Y58F	specific	donor_balanced	2.784458581763711	6	10355.0	54738	4.966519754099416
+HC	family	Montague_2021	within_study	high	Y58F	specific	glmm_marginal		6	10355.0	54738	
+HC	family	Montague_2021	within_study	high	HC51-55	pair_positional	donor_balanced	-0.1031192346250783	6	10355.0	65301	0.0423153066924241
+HC	family	Montague_2021	within_study	high	HC51-55	pair_positional	glmm_marginal		6	10355.0	65301	
+HC	family	Montague_2021	within_study	high	HC51-58	pair_positional	donor_balanced	-0.047124633102161	6	10355.0	65042	0.0771687768062888
+HC	family	Montague_2021	within_study	high	HC51-58	pair_positional	glmm_marginal		6	10355.0	65042	
+HC	family	Montague_2021	within_study	high	HC55-58	pair_positional	donor_balanced	0.5390227597290094	6	10355.0	64447	0.6647299436174863
+HC	family	Montague_2021	within_study	high	HC55-58	pair_positional	glmm_marginal		6	10355.0	64447	
+HC	family	Nielsen_2020	within_study	low	HC51	positional	donor_balanced	0.3792575060891491	2	11790.5	23534	0.4803070468942065
+HC	family	Nielsen_2020	within_study	low	HC51	positional	glmm_marginal		2	11790.5	23534	
+HC	family	Nielsen_2020	within_study	low	HC55	positional	donor_balanced	1.4714842524118958	2	11790.5	23467	1.8609007190604352
+HC	family	Nielsen_2020	within_study	low	HC55	positional	glmm_marginal		2	11790.5	23467	
+HC	family	Nielsen_2020	within_study	low	S55G	specific	donor_balanced	1.5974274949534473	2	11790.5	14535	2.803763750204015
+HC	family	Nielsen_2020	within_study	low	S55G	specific	glmm_marginal		2	11790.5	14535	
+HC	family	Nielsen_2020	within_study	low	HC58	positional	donor_balanced	1.6333979186449774	2	11790.5	23210	2.083533492981429
+HC	family	Nielsen_2020	within_study	low	HC58	positional	glmm_marginal		2	11790.5	23210	
+HC	family	Nielsen_2020	within_study	low	Y58F	specific	donor_balanced	3.5727046931896367	2	11790.5	17066	6.317617288386978
+HC	family	Nielsen_2020	within_study	low	Y58F	specific	glmm_marginal		2	11790.5	17066	
+HC	family	Nielsen_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0455934745938761	2	11790.5	23420	0.0038276508395001
+HC	family	Nielsen_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		2	11790.5	23420	
+HC	family	Nielsen_2020	within_study	low	HC51-58	pair_positional	donor_balanced	-0.0008132155997933	2	11790.5	23164	0.0395280448500737
+HC	family	Nielsen_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		2	11790.5	23164	
+HC	family	Nielsen_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.1817713378282242	2	11790.5	23096	0.2218823930111739
+HC	family	Nielsen_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		2	11790.5	23096	
+HC	family	Nielsen_2020	within_study	mid	HC51	positional	donor_balanced	0.5319875876203473	2	15886.0	31760	0.6746516920269621
+HC	family	Nielsen_2020	within_study	mid	HC51	positional	glmm_marginal		2	15886.0	31760	
+HC	family	Nielsen_2020	within_study	mid	HC55	positional	donor_balanced	1.6737253263226444	2	15886.0	31654	2.1171999186843764
+HC	family	Nielsen_2020	within_study	mid	HC55	positional	glmm_marginal		2	15886.0	31654	
+HC	family	Nielsen_2020	within_study	mid	S55G	specific	donor_balanced	1.3972804194213233	2	15886.0	19811	2.4413684458299345
+HC	family	Nielsen_2020	within_study	mid	S55G	specific	glmm_marginal		2	15886.0	19811	
+HC	family	Nielsen_2020	within_study	mid	HC58	positional	donor_balanced	1.7494990515675026	2	15886.0	31619	2.235848513133002
+HC	family	Nielsen_2020	within_study	mid	HC58	positional	glmm_marginal		2	15886.0	31619	
+HC	family	Nielsen_2020	within_study	mid	Y58F	specific	donor_balanced	2.277859619241295	2	15886.0	26165	4.025591453391149
+HC	family	Nielsen_2020	within_study	mid	Y58F	specific	glmm_marginal		2	15886.0	26165	
+HC	family	Nielsen_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0153655217432695	2	15886.0	31642	0.0250446463871896
+HC	family	Nielsen_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		2	15886.0	31642	
+HC	family	Nielsen_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0241111045585063	2	15886.0	31607	0.0561129522475151
+HC	family	Nielsen_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		2	15886.0	31607	
+HC	family	Nielsen_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.154344978334889	2	15886.0	31501	0.1864756909990173
+HC	family	Nielsen_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		2	15886.0	31501	
+HC	family	Nielsen_2020	within_study	high	HC51	positional	donor_balanced	0.5002620384992006	2	30593.5	61156	0.6367984320435509
+HC	family	Nielsen_2020	within_study	high	HC51	positional	glmm_marginal		2	30593.5	61156	
+HC	family	Nielsen_2020	within_study	high	HC55	positional	donor_balanced	1.4677687729990538	2	30593.5	60939	1.8641525376961232
+HC	family	Nielsen_2020	within_study	high	HC55	positional	glmm_marginal		2	30593.5	60939	
+HC	family	Nielsen_2020	within_study	high	S55G	specific	donor_balanced	2.242020217716515	2	30593.5	34567	3.952585853335744
+HC	family	Nielsen_2020	within_study	high	S55G	specific	glmm_marginal		2	30593.5	34567	
+HC	family	Nielsen_2020	within_study	high	HC58	positional	donor_balanced	1.713031448297153	2	30593.5	60753	2.193363421429283
+HC	family	Nielsen_2020	within_study	high	HC58	positional	glmm_marginal		2	30593.5	60753	
+HC	family	Nielsen_2020	within_study	high	Y58F	specific	donor_balanced	3.4190681106056253	2	30593.5	40500	6.064984032748605
+HC	family	Nielsen_2020	within_study	high	Y58F	specific	glmm_marginal		2	30593.5	40500	
+HC	family	Nielsen_2020	within_study	high	HC51-55	pair_positional	donor_balanced	0.0116119228944808	2	30593.5	60908	0.0484194132941283
+HC	family	Nielsen_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		2	30593.5	60908	
+HC	family	Nielsen_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.010276535620396	2	30593.5	60722	0.0404889957192918
+HC	family	Nielsen_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		2	30593.5	60722	
+HC	family	Nielsen_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.1539422830890713	2	30593.5	60505	0.1838769971895378
+HC	family	Nielsen_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		2	30593.5	60505	
+HC	broad	all_studies	all	low	HC51	positional	donor_balanced	0.7959016945457865	27	14598.0	355095	1.0215716728233868
+HC	broad	all_studies	all	low	HC51	positional	glmm_marginal	0.7777027620316961	27	14598.0	355095	0.9984779947957484
+HC	broad	all_studies	all	low	I51Y	specific	donor_balanced	4.33850363351388	22	14598.0	4647	8.404755063309633
+HC	broad	all_studies	all	low	I51Y	specific	glmm_marginal	6.154006461653736	22	14598.0	4647	11.923910708317376
+HC	broad	all_studies	all	low	HC55	positional	donor_balanced	1.5475773000394824	27	14598.0	354688	1.993260896554964
+HC	broad	all_studies	all	low	HC55	positional	glmm_marginal	1.525714626683419	27	14598.0	354688	1.9671379134602045
+HC	broad	all_studies	all	low	S55G	specific	donor_balanced	2.1720831258599502	25	14598.0	116769	3.835623658794305
+HC	broad	all_studies	all	low	S55G	specific	glmm_marginal	2.1392927310970635	25	14598.0	116769	3.783547813363637
+HC	broad	all_studies	all	low	HC58	positional	donor_balanced	1.880031296726815	27	14598.0	353186	2.4349506427272
+HC	broad	all_studies	all	low	HC58	positional	glmm_marginal	1.860634456838453	27	14598.0	353186	2.4106548681120503
+HC	broad	all_studies	all	low	Y58F	specific	donor_balanced	2.620783880207304	26	14598.0	182312	4.724983333911433
+HC	broad	all_studies	all	low	Y58F	specific	glmm_marginal	2.632737961999392	26	14598.0	182312	4.739296563227292
+HC	broad	all_studies	all	low	HC51-55	pair_positional	donor_balanced	0.0355904300143353	27	14598.0	353682	0.2688185098927677
+HC	broad	all_studies	all	low	HC51-55	pair_positional	glmm_marginal	0.099621823070685	27	14598.0	353682	0.5841503269785985
+HC	broad	all_studies	all	low	HC51-58	pair_positional	donor_balanced	0.2940265283707299	27	14598.0	352198	0.5485742122066833
+HC	broad	all_studies	all	low	HC51-58	pair_positional	glmm_marginal	0.4091707243600221	27	14598.0	352198	0.9017782362993108
+HC	broad	all_studies	all	low	HC55-58	pair_positional	donor_balanced	0.6248802137822805	27	14598.0	351773	0.8501789341128279
+HC	broad	all_studies	all	low	HC55-58	pair_positional	glmm_marginal	0.9572069774786096	27	14598.0	351773	1.455319497476241
+HC	broad	all_studies	all	mid	HC51	positional	donor_balanced	0.8098687269213859	26	34900.0	926025	1.0383930122813474
+HC	broad	all_studies	all	mid	HC51	positional	glmm_marginal	0.8022350999277872	26	34900.0	926025	1.0289892868545238
+HC	broad	all_studies	all	mid	I51Y	specific	donor_balanced	5.983942800708624	25	34900.0	9364	11.594035573131768
+HC	broad	all_studies	all	mid	I51Y	specific	glmm_marginal	6.002060458263534	25	34900.0	9364	11.629308992623864
+HC	broad	all_studies	all	mid	HC55	positional	donor_balanced	1.4784633668245433	26	34900.0	924064	1.9058660917052224
+HC	broad	all_studies	all	mid	HC55	positional	glmm_marginal	1.4586275629664205	26	34900.0	924064	1.883623114964465
+HC	broad	all_studies	all	mid	S55G	specific	donor_balanced	1.8875355305820696	26	34900.0	283537	3.3387736297032777
+HC	broad	all_studies	all	mid	S55G	specific	glmm_marginal	1.9203355279682284	26	34900.0	283537	3.4011849059717365
+HC	broad	all_studies	all	mid	HC58	positional	donor_balanced	1.7260644072489202	26	34900.0	919188	2.234325451985791
+HC	broad	all_studies	all	mid	HC58	positional	glmm_marginal	1.7269671108604372	26	34900.0	919188	2.236316684400631
+HC	broad	all_studies	all	mid	Y58F	specific	donor_balanced	2.27212945522061	26	34900.0	464115	4.1049520351216
+HC	broad	all_studies	all	mid	Y58F	specific	glmm_marginal	2.2944001520836483	26	34900.0	464115	4.135471614595098
+HC	broad	all_studies	all	mid	HC51-55	pair_positional	donor_balanced	0.0586806338571052	26	34900.0	922227	0.3188992714864111
+HC	broad	all_studies	all	mid	HC51-55	pair_positional	glmm_marginal	0.1300923299874009	26	34900.0	922227	0.6169537177897867
+HC	broad	all_studies	all	mid	HC51-58	pair_positional	donor_balanced	0.1921639523729387	26	34900.0	917381	0.4824831900004295
+HC	broad	all_studies	all	mid	HC51-58	pair_positional	glmm_marginal	0.2851543833253018	26	34900.0	917381	0.7760481703952166
+HC	broad	all_studies	all	mid	HC55-58	pair_positional	donor_balanced	0.5921673082129632	26	34900.0	915390	0.8441587191171005
+HC	broad	all_studies	all	mid	HC55-58	pair_positional	glmm_marginal	0.8571012011553951	26	34900.0	915390	1.3565095947230736
+HC	broad	all_studies	all	high	HC51	positional	donor_balanced	0.7752731204996467	27	56162.0	1887611	0.9940733344097368
+HC	broad	all_studies	all	high	HC51	positional	glmm_marginal	0.7689839829628112	27	56162.0	1887611	0.98641668079987
+HC	broad	all_studies	all	high	I51Y	specific	donor_balanced	13.381967053953677	27	56162.0	23723	25.922318923085143
+HC	broad	all_studies	all	high	I51Y	specific	glmm_marginal	11.840155255389192	27	56162.0	23723	22.937006307357503
+HC	broad	all_studies	all	high	HC55	positional	donor_balanced	1.4660399398269897	27	56162.0	1879216	1.8874930303740396
+HC	broad	all_studies	all	high	HC55	positional	glmm_marginal	1.4219014385162565	27	56162.0	1879216	1.8326228546931804
+HC	broad	all_studies	all	high	S55G	specific	donor_balanced	2.029426792314163	27	56162.0	600841	3.584384939432649
+HC	broad	all_studies	all	high	S55G	specific	glmm_marginal	1.9914270960667064	27	56162.0	600841	3.520373513473717
+HC	broad	all_studies	all	high	HC58	positional	donor_balanced	1.7750423614691144	27	56162.0	1876377	2.2976602762268628
+HC	broad	all_studies	all	high	HC58	positional	glmm_marginal	1.7585935633452252	27	56162.0	1876377	2.2769182825685053
+HC	broad	all_studies	all	high	Y58F	specific	donor_balanced	2.428960205073301	27	56162.0	990664	4.381116296495992
+HC	broad	all_studies	all	high	Y58F	specific	glmm_marginal	2.3931232023756377	27	56162.0	990664	4.30946368986824
+HC	broad	all_studies	all	high	HC51-55	pair_positional	donor_balanced	-0.0068366394004299	27	56162.0	1875512	0.2592371915716299
+HC	broad	all_studies	all	high	HC51-55	pair_positional	glmm_marginal	0.0012429905294644	27	56162.0	1875512	0.4833862076702202
+HC	broad	all_studies	all	high	HC51-58	pair_positional	donor_balanced	0.2128357213753941	27	56162.0	1872750	0.5025952431554916
+HC	broad	all_studies	all	high	HC51-58	pair_positional	glmm_marginal	0.3020449369883001	27	56162.0	1872750	0.7923100718152226
+HC	broad	all_studies	all	high	HC55-58	pair_positional	donor_balanced	0.6371310285580007	27	56162.0	1864284	0.8972936390655482
+HC	broad	all_studies	all	high	HC55-58	pair_positional	glmm_marginal	0.8742803579239112	27	56162.0	1864284	1.37157243886141
+HC	broad	Bernardes_2020	within_study	low	HC51	positional	donor_balanced	0.7212443976226395	5	20377.0	78917	0.9257850102884794
+HC	broad	Bernardes_2020	within_study	low	HC51	positional	glmm_marginal		5	20377.0	78917	
+HC	broad	Bernardes_2020	within_study	low	I51Y	specific	donor_balanced	8.616148575330358	5	20377.0	1463	16.692414476271292
+HC	broad	Bernardes_2020	within_study	low	I51Y	specific	glmm_marginal		5	20377.0	1463	
+HC	broad	Bernardes_2020	within_study	low	HC55	positional	donor_balanced	1.550714812157232	5	20377.0	78571	1.9943368886378177
+HC	broad	Bernardes_2020	within_study	low	HC55	positional	glmm_marginal		5	20377.0	78571	
+HC	broad	Bernardes_2020	within_study	low	S55G	specific	donor_balanced	1.7129070967615103	5	20377.0	26487	3.0142256595062413
+HC	broad	Bernardes_2020	within_study	low	S55G	specific	glmm_marginal		5	20377.0	26487	
+HC	broad	Bernardes_2020	within_study	low	HC58	positional	donor_balanced	1.8968937721471704	5	20377.0	78356	2.457250698740453
+HC	broad	Bernardes_2020	within_study	low	HC58	positional	glmm_marginal		5	20377.0	78356	
+HC	broad	Bernardes_2020	within_study	low	Y58F	specific	donor_balanced	2.5324493178677865	5	20377.0	41934	4.5461741854298126
+HC	broad	Bernardes_2020	within_study	low	Y58F	specific	glmm_marginal		5	20377.0	41934	
+HC	broad	Bernardes_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0101746347396098	5	20377.0	78395	0.0842199674163517
+HC	broad	Bernardes_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		5	20377.0	78395	
+HC	broad	Bernardes_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.0821305036063899	5	20377.0	78185	0.1795845518072545
+HC	broad	Bernardes_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		5	20377.0	78185	
+HC	broad	Bernardes_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.312127455090037	5	20377.0	77834	0.4017842802388482
+HC	broad	Bernardes_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		5	20377.0	77834	
+HC	broad	Bernardes_2020	within_study	mid	HC51	positional	donor_balanced	0.7388887672075211	4	31598.0	124914	0.9485747746992196
+HC	broad	Bernardes_2020	within_study	mid	HC51	positional	glmm_marginal		4	31598.0	124914	
+HC	broad	Bernardes_2020	within_study	mid	I51Y	specific	donor_balanced	4.175783588002447	4	31598.0	2610	8.090502130564976
+HC	broad	Bernardes_2020	within_study	mid	I51Y	specific	glmm_marginal		4	31598.0	2610	
+HC	broad	Bernardes_2020	within_study	mid	HC55	positional	donor_balanced	1.4798891527443587	4	31598.0	124328	1.9035090966887631
+HC	broad	Bernardes_2020	within_study	mid	HC55	positional	glmm_marginal		4	31598.0	124328	
+HC	broad	Bernardes_2020	within_study	mid	S55G	specific	donor_balanced	1.5353062617499034	4	31598.0	42178	2.699101083302332
+HC	broad	Bernardes_2020	within_study	mid	S55G	specific	glmm_marginal		4	31598.0	42178	
+HC	broad	Bernardes_2020	within_study	mid	HC58	positional	donor_balanced	1.8689341582512609	4	31598.0	123979	2.4199944625467413
+HC	broad	Bernardes_2020	within_study	mid	HC58	positional	glmm_marginal		4	31598.0	123979	
+HC	broad	Bernardes_2020	within_study	mid	Y58F	specific	donor_balanced	2.405627143258344	4	31598.0	68503	4.323502334315914
+HC	broad	Bernardes_2020	within_study	mid	Y58F	specific	glmm_marginal		4	31598.0	68503	
+HC	broad	Bernardes_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0031715477430762	4	31598.0	124198	0.0694431329610325
+HC	broad	Bernardes_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		4	31598.0	124198	
+HC	broad	Bernardes_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0697510161557728	4	31598.0	123850	0.144862196716585
+HC	broad	Bernardes_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		4	31598.0	123850	
+HC	broad	Bernardes_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.2270518093746203	4	31598.0	123263	0.2968091246804563
+HC	broad	Bernardes_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		4	31598.0	123263	
+HC	broad	Bernardes_2020	within_study	high	HC51	positional	donor_balanced	0.755354118910436	4	41943.0	166183	0.97152886284939
+HC	broad	Bernardes_2020	within_study	high	HC51	positional	glmm_marginal		4	41943.0	166183	
+HC	broad	Bernardes_2020	within_study	high	I51Y	specific	donor_balanced	8.15431674121656	4	41943.0	3472	15.798543526538577
+HC	broad	Bernardes_2020	within_study	high	I51Y	specific	glmm_marginal		4	41943.0	3472	
+HC	broad	Bernardes_2020	within_study	high	HC55	positional	donor_balanced	1.491198822431847	4	41943.0	166034	1.922730467960268
+HC	broad	Bernardes_2020	within_study	high	HC55	positional	glmm_marginal		4	41943.0	166034	
+HC	broad	Bernardes_2020	within_study	high	S55G	specific	donor_balanced	1.9302170568967445	4	41943.0	56187	3.4080184357765493
+HC	broad	Bernardes_2020	within_study	high	S55G	specific	glmm_marginal		4	41943.0	56187	
+HC	broad	Bernardes_2020	within_study	high	HC58	positional	donor_balanced	1.8240115247511883	4	41943.0	165359	2.365462378217358
+HC	broad	Bernardes_2020	within_study	high	HC58	positional	glmm_marginal		4	41943.0	165359	
+HC	broad	Bernardes_2020	within_study	high	Y58F	specific	donor_balanced	2.315526264139993	4	41943.0	84461	4.153437578802801
+HC	broad	Bernardes_2020	within_study	high	Y58F	specific	glmm_marginal		4	41943.0	84461	
+HC	broad	Bernardes_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.010580325352351	4	41943.0	165255	0.0629982294008576
+HC	broad	Bernardes_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		4	41943.0	165255	
+HC	broad	Bernardes_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.0750688945615026	4	41943.0	164592	0.1528478839363861
+HC	broad	Bernardes_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		4	41943.0	164592	
+HC	broad	Bernardes_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.2330749383621005	4	41943.0	164431	0.3042794014568163
+HC	broad	Bernardes_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		4	41943.0	164431	
+HC	broad	Galson_2020	within_study	low	HC51	positional	donor_balanced	0.7794915536288971	7	11636.0	82733	1.0022232725461873
+HC	broad	Galson_2020	within_study	low	HC51	positional	glmm_marginal		7	11636.0	82733	
+HC	broad	Galson_2020	within_study	low	I51Y	specific	donor_balanced	4.790009254073424	7	11636.0	1126	9.281012000586951
+HC	broad	Galson_2020	within_study	low	I51Y	specific	glmm_marginal		7	11636.0	1126	
+HC	broad	Galson_2020	within_study	low	HC55	positional	donor_balanced	1.6289557232272147	7	11636.0	82574	2.0981100487802014
+HC	broad	Galson_2020	within_study	low	HC55	positional	glmm_marginal		7	11636.0	82574	
+HC	broad	Galson_2020	within_study	low	S55G	specific	donor_balanced	2.219658684294463	7	11636.0	30487	3.9092705060200736
+HC	broad	Galson_2020	within_study	low	S55G	specific	glmm_marginal		7	11636.0	30487	
+HC	broad	Galson_2020	within_study	low	HC58	positional	donor_balanced	1.9140693457718576	7	11636.0	82298	2.4814207122746432
+HC	broad	Galson_2020	within_study	low	HC58	positional	glmm_marginal		7	11636.0	82298	
+HC	broad	Galson_2020	within_study	low	Y58F	specific	donor_balanced	2.680242356098475	7	11636.0	43574	4.824709968029837
+HC	broad	Galson_2020	within_study	low	Y58F	specific	glmm_marginal		7	11636.0	43574	
+HC	broad	Galson_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0038555920199685	7	11636.0	82424	0.1074831914064888
+HC	broad	Galson_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		7	11636.0	82424	
+HC	broad	Galson_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.1117274267509659	7	11636.0	82149	0.2316523778504995
+HC	broad	Galson_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		7	11636.0	82149	
+HC	broad	Galson_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.3722539842546775	7	11636.0	81989	0.4768836367348338
+HC	broad	Galson_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		7	11636.0	81989	
+HC	broad	Galson_2020	within_study	mid	HC51	positional	donor_balanced	0.7945634561476997	6	30550.5	175199	1.015966643038026
+HC	broad	Galson_2020	within_study	mid	HC51	positional	glmm_marginal		6	30550.5	175199	
+HC	broad	Galson_2020	within_study	mid	I51Y	specific	donor_balanced	8.188413347657244	6	30550.5	1740	15.864514948450813
+HC	broad	Galson_2020	within_study	mid	I51Y	specific	glmm_marginal		6	30550.5	1740	
+HC	broad	Galson_2020	within_study	mid	HC55	positional	donor_balanced	1.5497296154016622	6	30550.5	175014	1.9870165903176824
+HC	broad	Galson_2020	within_study	mid	HC55	positional	glmm_marginal		6	30550.5	175014	
+HC	broad	Galson_2020	within_study	mid	S55G	specific	donor_balanced	1.7169505985579352	6	30550.5	61160	3.017631864649124
+HC	broad	Galson_2020	within_study	mid	S55G	specific	glmm_marginal		6	30550.5	61160	
+HC	broad	Galson_2020	within_study	mid	HC58	positional	donor_balanced	1.6989270912475902	6	30550.5	174162	2.1953600897508734
+HC	broad	Galson_2020	within_study	mid	HC58	positional	glmm_marginal		6	30550.5	174162	
+HC	broad	Galson_2020	within_study	mid	Y58F	specific	donor_balanced	2.27655044010134	6	30550.5	98347	4.105944661640522
+HC	broad	Galson_2020	within_study	mid	Y58F	specific	glmm_marginal		6	30550.5	98347	
+HC	broad	Galson_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0046041531648157	6	30550.5	174443	0.1115761482643394
+HC	broad	Galson_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		6	30550.5	174443	
+HC	broad	Galson_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0657543816480047	6	30550.5	173603	0.1908116375633284
+HC	broad	Galson_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		6	30550.5	173603	
+HC	broad	Galson_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.3268082367321861	6	30550.5	173406	0.4339580059704148
+HC	broad	Galson_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		6	30550.5	173406	
+HC	broad	Galson_2020	within_study	high	HC51	positional	donor_balanced	0.7541044449130386	6	58652.0	407302	0.9683568241190588
+HC	broad	Galson_2020	within_study	high	HC51	positional	glmm_marginal		6	58652.0	407302	
+HC	broad	Galson_2020	within_study	high	I51Y	specific	donor_balanced	5.293148075332749	6	58652.0	9657	10.250987760170869
+HC	broad	Galson_2020	within_study	high	I51Y	specific	glmm_marginal		6	58652.0	9657	
+HC	broad	Galson_2020	within_study	high	HC55	positional	donor_balanced	1.4124313412713625	6	58652.0	406571	1.8184904942487317
+HC	broad	Galson_2020	within_study	high	HC55	positional	glmm_marginal		6	58652.0	406571	
+HC	broad	Galson_2020	within_study	high	S55G	specific	donor_balanced	1.654688836493877	6	58652.0	148315	2.9173113009389824
+HC	broad	Galson_2020	within_study	high	S55G	specific	glmm_marginal		6	58652.0	148315	
+HC	broad	Galson_2020	within_study	high	HC58	positional	donor_balanced	1.745779455782487	6	58652.0	405340	2.2628203666359785
+HC	broad	Galson_2020	within_study	high	HC58	positional	glmm_marginal		6	58652.0	405340	
+HC	broad	Galson_2020	within_study	high	Y58F	specific	donor_balanced	2.312583930347247	6	58652.0	225247	4.166848025661588
+HC	broad	Galson_2020	within_study	high	Y58F	specific	glmm_marginal		6	58652.0	225247	
+HC	broad	Galson_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.011313024583672	6	58652.0	406229	0.070752426486554
+HC	broad	Galson_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		6	58652.0	406229	
+HC	broad	Galson_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.0650104382454233	6	58652.0	405001	0.1558927006835427
+HC	broad	Galson_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		6	58652.0	405001	
+HC	broad	Galson_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.2200487397560034	6	58652.0	404267	0.2953387047914707
+HC	broad	Galson_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		6	58652.0	404267	
+HC	broad	Kim_2020	within_study	low	HC51	positional	donor_balanced	0.7491709213901574	6	39731.0	199021	0.961254366457082
+HC	broad	Kim_2020	within_study	low	HC51	positional	glmm_marginal		6	39731.0	199021	
+HC	broad	Kim_2020	within_study	low	I51Y	specific	donor_balanced	6.40609093399451	5	39731.0	2022	12.410564414625268
+HC	broad	Kim_2020	within_study	low	I51Y	specific	glmm_marginal		5	39731.0	2022	
+HC	broad	Kim_2020	within_study	low	HC55	positional	donor_balanced	1.61698909266898	6	39731.0	198682	2.077567125884459
+HC	broad	Kim_2020	within_study	low	HC55	positional	glmm_marginal		6	39731.0	198682	
+HC	broad	Kim_2020	within_study	low	S55G	specific	donor_balanced	2.7800416801318515	6	39731.0	67998	4.933107980268751
+HC	broad	Kim_2020	within_study	low	S55G	specific	glmm_marginal		6	39731.0	67998	
+HC	broad	Kim_2020	within_study	low	HC58	positional	donor_balanced	1.9543447683237776	6	39731.0	198279	2.52707974448082
+HC	broad	Kim_2020	within_study	low	HC58	positional	glmm_marginal		6	39731.0	198279	
+HC	broad	Kim_2020	within_study	low	Y58F	specific	donor_balanced	2.8385454249620383	6	39731.0	99421	5.092500925451905
+HC	broad	Kim_2020	within_study	low	Y58F	specific	glmm_marginal		6	39731.0	99421	
+HC	broad	Kim_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0056629851170189	6	39731.0	198121	0.1041267653189558
+HC	broad	Kim_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		6	39731.0	198121	
+HC	broad	Kim_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.1146052720374771	6	39731.0	197735	0.2277739683649463
+HC	broad	Kim_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		6	39731.0	197735	
+HC	broad	Kim_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.4148300456680755	6	39731.0	197379	0.5199989756674652
+HC	broad	Kim_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		6	39731.0	197379	
+HC	broad	Kim_2020	within_study	mid	HC51	positional	donor_balanced	0.7612113334579698	5	55802.0	302975	0.9772381498506332
+HC	broad	Kim_2020	within_study	mid	HC51	positional	glmm_marginal		5	55802.0	302975	
+HC	broad	Kim_2020	within_study	mid	I51Y	specific	donor_balanced	24.579680319709794	5	55802.0	3365	47.614907403618695
+HC	broad	Kim_2020	within_study	mid	I51Y	specific	glmm_marginal		5	55802.0	3365	
+HC	broad	Kim_2020	within_study	mid	HC55	positional	donor_balanced	1.5122347223924049	5	55802.0	301780	1.94353754636608
+HC	broad	Kim_2020	within_study	mid	HC55	positional	glmm_marginal		5	55802.0	301780	
+HC	broad	Kim_2020	within_study	mid	S55G	specific	donor_balanced	2.089379412597029	5	55802.0	96931	3.6834237162305183
+HC	broad	Kim_2020	within_study	mid	S55G	specific	glmm_marginal		5	55802.0	96931	
+HC	broad	Kim_2020	within_study	mid	HC58	positional	donor_balanced	1.867524448110595	5	55802.0	301837	2.418584333425869
+HC	broad	Kim_2020	within_study	mid	HC58	positional	glmm_marginal		5	55802.0	301837	
+HC	broad	Kim_2020	within_study	mid	Y58F	specific	donor_balanced	2.741653281114002	5	55802.0	158000	4.934188500348419
+HC	broad	Kim_2020	within_study	mid	Y58F	specific	glmm_marginal		5	55802.0	158000	
+HC	broad	Kim_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0101252659393721	5	55802.0	300972	0.088367975250292
+HC	broad	Kim_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		5	55802.0	300972	
+HC	broad	Kim_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0889008153494027	5	55802.0	301045	0.1886028471588867
+HC	broad	Kim_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		5	55802.0	301045	
+HC	broad	Kim_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.3195109369710798	5	55802.0	299834	0.4145212801003143
+HC	broad	Kim_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		5	55802.0	299834	
+HC	broad	Kim_2020	within_study	high	HC51	positional	donor_balanced	0.7032596733809238	6	94502.5	637894	0.8998803019791581
+HC	broad	Kim_2020	within_study	high	HC51	positional	glmm_marginal		6	94502.5	637894	
+HC	broad	Kim_2020	within_study	high	I51Y	specific	donor_balanced	15.435610546673315	6	94502.5	7276	29.902039169241693
+HC	broad	Kim_2020	within_study	high	I51Y	specific	glmm_marginal		6	94502.5	7276	
+HC	broad	Kim_2020	within_study	high	HC55	positional	donor_balanced	1.588765385646764	6	94502.5	631897	2.034780578162233
+HC	broad	Kim_2020	within_study	high	HC55	positional	glmm_marginal		6	94502.5	631897	
+HC	broad	Kim_2020	within_study	high	S55G	specific	donor_balanced	1.9012670351204737	6	94502.5	219836	3.346447024835744
+HC	broad	Kim_2020	within_study	high	S55G	specific	glmm_marginal		6	94502.5	219836	
+HC	broad	Kim_2020	within_study	high	HC58	positional	donor_balanced	1.8720889308605704	6	94502.5	634513	2.4193814549671675
+HC	broad	Kim_2020	within_study	high	HC58	positional	glmm_marginal		6	94502.5	634513	
+HC	broad	Kim_2020	within_study	high	Y58F	specific	donor_balanced	3.085267871426555	6	94502.5	362783	5.542241591809733
+HC	broad	Kim_2020	within_study	high	Y58F	specific	glmm_marginal		6	94502.5	362783	
+HC	broad	Kim_2020	within_study	high	HC51-55	pair_positional	donor_balanced	-0.0090382622409824	6	94502.5	630293	0.1279382473884326
+HC	broad	Kim_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		6	94502.5	630293	
+HC	broad	Kim_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.1018057753823354	6	94502.5	632951	0.2414642526632497
+HC	broad	Kim_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		6	94502.5	632951	
+HC	broad	Kim_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.4479053257849718	6	94502.5	626916	0.5779861517065782
+HC	broad	Kim_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		6	94502.5	626916	
+HC	broad	Montague_2021	within_study	low	HC51	positional	donor_balanced	1.0242881132605162	7	23263.0	159232	1.3148213340613573
+HC	broad	Montague_2021	within_study	low	HC51	positional	glmm_marginal		7	23263.0	159232	
+HC	broad	Montague_2021	within_study	low	I51Y	specific	donor_balanced	0.0	6	23263.0	406	0.0
+HC	broad	Montague_2021	within_study	low	I51Y	specific	glmm_marginal		6	23263.0	406	
+HC	broad	Montague_2021	within_study	low	HC55	positional	donor_balanced	1.3754408141210228	7	23263.0	159697	1.7945542025108083
+HC	broad	Montague_2021	within_study	low	HC55	positional	glmm_marginal		7	23263.0	159697	
+HC	broad	Montague_2021	within_study	low	S55G	specific	donor_balanced	2.0560630146790224	7	23263.0	34867	3.6769350415626088
+HC	broad	Montague_2021	within_study	low	S55G	specific	glmm_marginal		7	23263.0	34867	
+HC	broad	Montague_2021	within_study	low	HC58	positional	donor_balanced	1.760493068542063	7	23263.0	158728	2.28268689495811
+HC	broad	Montague_2021	within_study	low	HC58	positional	glmm_marginal		7	23263.0	158728	
+HC	broad	Montague_2021	within_study	low	Y58F	specific	donor_balanced	2.0351195617599966	7	23263.0	61073	3.710467666224444
+HC	broad	Montague_2021	within_study	low	Y58F	specific	glmm_marginal		7	23263.0	61073	
+HC	broad	Montague_2021	within_study	low	HC51-55	pair_positional	donor_balanced	0.1791777928473335	7	23263.0	158956	0.2729309402633163
+HC	broad	Montague_2021	within_study	low	HC51-55	pair_positional	glmm_marginal		7	23263.0	158956	
+HC	broad	Montague_2021	within_study	low	HC51-58	pair_positional	donor_balanced	0.2825190773808188	7	23263.0	157996	0.4324100139466671
+HC	broad	Montague_2021	within_study	low	HC51-58	pair_positional	glmm_marginal		7	23263.0	157996	
+HC	broad	Montague_2021	within_study	low	HC55-58	pair_positional	donor_balanced	0.1694461229023149	7	23263.0	158452	0.2521179493398525
+HC	broad	Montague_2021	within_study	low	HC55-58	pair_positional	glmm_marginal		7	23263.0	158452	
+HC	broad	Montague_2021	within_study	mid	HC51	positional	donor_balanced	0.8169909966298134	6	36663.0	226764	1.046385770496837
+HC	broad	Montague_2021	within_study	mid	HC51	positional	glmm_marginal		6	36663.0	226764	
+HC	broad	Montague_2021	within_study	mid	I51Y	specific	donor_balanced	0.7883058329498771	6	36663.0	399	1.5273714381925716
+HC	broad	Montague_2021	within_study	mid	I51Y	specific	glmm_marginal		6	36663.0	399	
+HC	broad	Montague_2021	within_study	mid	HC55	positional	donor_balanced	1.372093260777811	6	36663.0	226333	1.785163782956544
+HC	broad	Montague_2021	within_study	mid	HC55	positional	glmm_marginal		6	36663.0	226333	
+HC	broad	Montague_2021	within_study	mid	S55G	specific	donor_balanced	2.042414852192125	6	36663.0	49002	3.655526485389912
+HC	broad	Montague_2021	within_study	mid	S55G	specific	glmm_marginal		6	36663.0	49002	
+HC	broad	Montague_2021	within_study	mid	HC58	positional	donor_balanced	1.575048142558572	6	36663.0	224456	2.037520625643357
+HC	broad	Montague_2021	within_study	mid	HC58	positional	glmm_marginal		6	36663.0	224456	
+HC	broad	Montague_2021	within_study	mid	Y58F	specific	donor_balanced	1.8661825315195448	6	36663.0	101031	3.4090094875271566
+HC	broad	Montague_2021	within_study	mid	Y58F	specific	glmm_marginal		6	36663.0	101031	
+HC	broad	Montague_2021	within_study	mid	HC51-55	pair_positional	donor_balanced	0.0326011656423297	6	36663.0	226120	0.118479122032581
+HC	broad	Montague_2021	within_study	mid	HC51-55	pair_positional	glmm_marginal		6	36663.0	226120	
+HC	broad	Montague_2021	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0793637121167802	6	36663.0	224246	0.2156714620805758
+HC	broad	Montague_2021	within_study	mid	HC51-58	pair_positional	glmm_marginal		6	36663.0	224246	
+HC	broad	Montague_2021	within_study	mid	HC55-58	pair_positional	donor_balanced	0.1781266113675848	6	36663.0	223812	0.2529719511441762
+HC	broad	Montague_2021	within_study	mid	HC55-58	pair_positional	glmm_marginal		6	36663.0	223812	
+HC	broad	Montague_2021	within_study	high	HC51	positional	donor_balanced	0.9000887848170228	6	52257.0	322819	1.1513419405986522
+HC	broad	Montague_2021	within_study	high	HC51	positional	glmm_marginal		6	52257.0	322819	
+HC	broad	Montague_2021	within_study	high	I51Y	specific	donor_balanced	3.617362693730242	6	52257.0	295	7.0074559275389525
+HC	broad	Montague_2021	within_study	high	I51Y	specific	glmm_marginal		6	52257.0	295	
+HC	broad	Montague_2021	within_study	high	HC55	positional	donor_balanced	1.246572061094531	6	52257.0	322542	1.6212607668841883
+HC	broad	Montague_2021	within_study	high	HC55	positional	glmm_marginal		6	52257.0	322542	
+HC	broad	Montague_2021	within_study	high	S55G	specific	donor_balanced	2.4294076243907186	6	52257.0	66715	4.324037507438133
+HC	broad	Montague_2021	within_study	high	S55G	specific	glmm_marginal		6	52257.0	66715	
+HC	broad	Montague_2021	within_study	high	HC58	positional	donor_balanced	1.5592280767841638	6	52257.0	318870	2.016775724195736
+HC	broad	Montague_2021	within_study	high	HC58	positional	glmm_marginal		6	52257.0	318870	
+HC	broad	Montague_2021	within_study	high	Y58F	specific	donor_balanced	1.3829971344949137	6	52257.0	141183	2.521046586027979
+HC	broad	Montague_2021	within_study	high	Y58F	specific	glmm_marginal		6	52257.0	141183	
+HC	broad	Montague_2021	within_study	high	HC51-55	pair_positional	donor_balanced	0.0272737948589604	6	52257.0	322413	0.1081618142061957
+HC	broad	Montague_2021	within_study	high	HC51-55	pair_positional	glmm_marginal		6	52257.0	322413	
+HC	broad	Montague_2021	within_study	high	HC51-58	pair_positional	donor_balanced	0.122575568177578	6	52257.0	318741	0.2563650708427754
+HC	broad	Montague_2021	within_study	high	HC51-58	pair_positional	glmm_marginal		6	52257.0	318741	
+HC	broad	Montague_2021	within_study	high	HC55-58	pair_positional	donor_balanced	0.1337507635411255	6	52257.0	318466	0.2022748544863188
+HC	broad	Montague_2021	within_study	high	HC55-58	pair_positional	glmm_marginal		6	52257.0	318466	
+HC	broad	Nielsen_2020	within_study	low	HC51	positional	donor_balanced	0.5340011049465955	2	18310.5	36571	0.683547145605849
+HC	broad	Nielsen_2020	within_study	low	HC51	positional	glmm_marginal		2	18310.5	36571	
+HC	broad	Nielsen_2020	within_study	low	I51Y	specific	donor_balanced	0.0	2	18310.5	500	0.0
+HC	broad	Nielsen_2020	within_study	low	I51Y	specific	glmm_marginal		2	18310.5	500	
+HC	broad	Nielsen_2020	within_study	low	HC55	positional	donor_balanced	1.3166367866868864	2	18310.5	36507	1.6852064345673528
+HC	broad	Nielsen_2020	within_study	low	HC55	positional	glmm_marginal		2	18310.5	36507	
+HC	broad	Nielsen_2020	within_study	low	S55G	specific	donor_balanced	1.6492945689078549	2	18310.5	15085	2.8967561004399043
+HC	broad	Nielsen_2020	within_study	low	S55G	specific	glmm_marginal		2	18310.5	15085	
+HC	broad	Nielsen_2020	within_study	low	HC58	positional	donor_balanced	1.6829401959415995	2	18310.5	35994	2.173399034972707
+HC	broad	Nielsen_2020	within_study	low	HC58	positional	glmm_marginal		2	18310.5	35994	
+HC	broad	Nielsen_2020	within_study	low	Y58F	specific	donor_balanced	3.209346864351708	2	18310.5	20216	5.729895147350417
+HC	broad	Nielsen_2020	within_study	low	Y58F	specific	glmm_marginal		2	18310.5	20216	
+HC	broad	Nielsen_2020	within_study	low	HC51-55	pair_positional	donor_balanced	-0.0242381102388387	2	18310.5	36457	0.0150991079587454
+HC	broad	Nielsen_2020	within_study	low	HC51-55	pair_positional	glmm_marginal		2	18310.5	36457	
+HC	broad	Nielsen_2020	within_study	low	HC51-58	pair_positional	donor_balanced	0.0300863657423406	2	18310.5	35945	0.0679771810261123
+HC	broad	Nielsen_2020	within_study	low	HC51-58	pair_positional	glmm_marginal		2	18310.5	35945	
+HC	broad	Nielsen_2020	within_study	low	HC55-58	pair_positional	donor_balanced	0.1399526074447535	2	18310.5	35880	0.175844338603599
+HC	broad	Nielsen_2020	within_study	low	HC55-58	pair_positional	glmm_marginal		2	18310.5	35880	
+HC	broad	Nielsen_2020	within_study	mid	HC51	positional	donor_balanced	0.6607126174093879	2	30257.5	60494	0.8497240446404224
+HC	broad	Nielsen_2020	within_study	mid	HC51	positional	glmm_marginal		2	30257.5	60494	
+HC	broad	Nielsen_2020	within_study	mid	I51Y	specific	donor_balanced	6.062624155947124	2	30257.5	1263	11.748556556552332
+HC	broad	Nielsen_2020	within_study	mid	I51Y	specific	glmm_marginal		2	30257.5	1263	
+HC	broad	Nielsen_2020	within_study	mid	HC55	positional	donor_balanced	1.3383979324357795	2	30257.5	60397	1.722236068919667
+HC	broad	Nielsen_2020	within_study	mid	HC55	positional	glmm_marginal		2	30257.5	60397	
+HC	broad	Nielsen_2020	within_study	mid	S55G	specific	donor_balanced	1.5049099916010311	2	30257.5	21021	2.633348561634864
+HC	broad	Nielsen_2020	within_study	mid	S55G	specific	glmm_marginal		2	30257.5	21021	
+HC	broad	Nielsen_2020	within_study	mid	HC58	positional	donor_balanced	1.7272172848259424	2	30257.5	60057	2.241274534063376
+HC	broad	Nielsen_2020	within_study	mid	HC58	positional	glmm_marginal		2	30257.5	60057	
+HC	broad	Nielsen_2020	within_study	mid	Y58F	specific	donor_balanced	2.517635427342758	2	30257.5	34506	4.516148485994856
+HC	broad	Nielsen_2020	within_study	mid	Y58F	specific	glmm_marginal		2	30257.5	34506	
+HC	broad	Nielsen_2020	within_study	mid	HC51-55	pair_positional	donor_balanced	-0.0117696731925315	2	30257.5	60376	0.0164711234035306
+HC	broad	Nielsen_2020	within_study	mid	HC51-55	pair_positional	glmm_marginal		2	30257.5	60376	
+HC	broad	Nielsen_2020	within_study	mid	HC51-58	pair_positional	donor_balanced	0.0310739043490079	2	30257.5	60036	0.0597575687524166
+HC	broad	Nielsen_2020	within_study	mid	HC51-58	pair_positional	glmm_marginal		2	30257.5	60036	
+HC	broad	Nielsen_2020	within_study	mid	HC55-58	pair_positional	donor_balanced	0.0863990065635731	2	30257.5	59939	0.1133449968743811
+HC	broad	Nielsen_2020	within_study	mid	HC55-58	pair_positional	glmm_marginal		2	30257.5	59939	
+HC	broad	Nielsen_2020	within_study	high	HC51	positional	donor_balanced	0.7160808165415092	2	47268.0	94487	0.9208600648481452
+HC	broad	Nielsen_2020	within_study	high	HC51	positional	glmm_marginal		2	47268.0	94487	
+HC	broad	Nielsen_2020	within_study	high	I51Y	specific	donor_balanced	1.8503483168002928	2	47268.0	1509	3.5840862623975425
+HC	broad	Nielsen_2020	within_study	high	I51Y	specific	glmm_marginal		2	47268.0	1509	
+HC	broad	Nielsen_2020	within_study	high	HC55	positional	donor_balanced	1.2531964217305436	2	47268.0	94288	1.610984246188863
+HC	broad	Nielsen_2020	within_study	high	HC55	positional	glmm_marginal		2	47268.0	94288	
+HC	broad	Nielsen_2020	within_study	high	S55G	specific	donor_balanced	2.2781922912351016	2	47268.0	35979	4.02010876152448
+HC	broad	Nielsen_2020	within_study	high	S55G	specific	glmm_marginal		2	47268.0	35979	
+HC	broad	Nielsen_2020	within_study	high	HC58	positional	donor_balanced	1.668113765963032	2	47268.0	93816	2.1598508681100834
+HC	broad	Nielsen_2020	within_study	high	HC58	positional	glmm_marginal		2	47268.0	93816	
+HC	broad	Nielsen_2020	within_study	high	Y58F	specific	donor_balanced	2.9932776109517474	2	47268.0	49028	5.371084851734288
+HC	broad	Nielsen_2020	within_study	high	Y58F	specific	glmm_marginal		2	47268.0	49028	
+HC	broad	Nielsen_2020	within_study	high	HC51-55	pair_positional	donor_balanced	0.0054139063505776	2	47268.0	94239	0.0365190096124623
+HC	broad	Nielsen_2020	within_study	high	HC51-55	pair_positional	glmm_marginal		2	47268.0	94239	
+HC	broad	Nielsen_2020	within_study	high	HC51-58	pair_positional	donor_balanced	0.0203416120765444	2	47268.0	93767	0.0520793446058931
+HC	broad	Nielsen_2020	within_study	high	HC51-58	pair_positional	glmm_marginal		2	47268.0	93767	
+HC	broad	Nielsen_2020	within_study	high	HC55-58	pair_positional	donor_balanced	0.1087733534877922	2	47268.0	93568	0.1376870771232728
+HC	broad	Nielsen_2020	within_study	high	HC55-58	pair_positional	glmm_marginal		2	47268.0	93568	
+LC	germline	all_studies	all	low	LC28	positional	donor_balanced		11	2.0	66	
+LC	germline	all_studies	all	low	LC28	positional	glmm_marginal	3.488808571162649	11	2.0	66	4.2647126876268056
+LC	germline	all_studies	all	low	V28I	specific	donor_balanced		11	2.0	66	
+LC	germline	all_studies	all	low	V28I	specific	glmm_marginal	5.764962655506759	11	2.0	66	9.579880263089006
+LC	germline	all_studies	all	low	LC32	positional	donor_balanced		11	2.0	66	
+LC	germline	all_studies	all	low	LC32	positional	glmm_marginal	1.6497732384083532	11	2.0	66	2.001509797128803
+LC	germline	all_studies	all	low	Y32F	specific	donor_balanced		11	2.0	66	
+LC	germline	all_studies	all	low	Y32F	specific	glmm_marginal	1.0286758159191185	11	2.0	66	1.7060460763588798
+LC	germline	all_studies	all	low	LC28-32	pair_positional	donor_balanced		11	2.0	66	
+LC	germline	all_studies	all	low	LC28-32	pair_positional	glmm_marginal	1.6352123393322957	11	2.0	66	2.0186299197783955
+LC	germline	all_studies	all	mid	LC28	positional	donor_balanced	2.226584955199737	10	29.0	285	2.7214438314385303
+LC	germline	all_studies	all	mid	LC28	positional	glmm_marginal	1.9840832146183585	10	29.0	285	2.425734597196315
+LC	germline	all_studies	all	mid	V28I	specific	donor_balanced	2.433315535424675	10	29.0	285	4.043392248545393
+LC	germline	all_studies	all	mid	V28I	specific	glmm_marginal	2.346018145876539	10	29.0	285	3.898972868889789
+LC	germline	all_studies	all	mid	LC32	positional	donor_balanced	1.7657123226784073	10	29.0	270	2.143272211019061
+LC	germline	all_studies	all	mid	LC32	positional	glmm_marginal	1.887480031489844	10	29.0	270	2.291669277637711
+LC	germline	all_studies	all	mid	Y32F	specific	donor_balanced	2.117267805167259	10	29.0	270	3.509264654021163
+LC	germline	all_studies	all	mid	Y32F	specific	glmm_marginal	2.485330424128358	10	29.0	270	4.120101043082277
+LC	germline	all_studies	all	mid	LC28-32	pair_positional	donor_balanced	0.311829400343676	10	29.0	270	0.3772122580897653
+LC	germline	all_studies	all	mid	LC28-32	pair_positional	glmm_marginal	0.9235652998218982	10	29.0	270	1.31122714072151
+LC	germline	all_studies	all	high	LC28	positional	donor_balanced	2.058134818956142	10	19518.0	171402	2.508270293608178
+LC	germline	all_studies	all	high	LC28	positional	glmm_marginal	2.0994611952279683	10	19518.0	171402	2.56035370426836
+LC	germline	all_studies	all	high	V28I	specific	donor_balanced	3.034044210250153	10	19518.0	171402	5.029584711097266
+LC	germline	all_studies	all	high	V28I	specific	glmm_marginal	3.1865516319502007	10	19518.0	171402	5.285521236115374
+LC	germline	all_studies	all	high	LC32	positional	donor_balanced	1.4664229409867084	10	19518.0	171402	1.7705228293924486
+LC	germline	all_studies	all	high	LC32	positional	glmm_marginal	1.4990215705983665	10	19518.0	171402	1.811362216467131
+LC	germline	all_studies	all	high	Y32F	specific	donor_balanced	1.360569370874901	10	19518.0	171402	2.246827643958192
+LC	germline	all_studies	all	high	Y32F	specific	glmm_marginal	1.4627191387593594	10	19518.0	171402	2.4179277111787925
+LC	germline	all_studies	all	high	LC28-32	pair_positional	donor_balanced	0.3935238449026484	10	19518.0	171402	0.489151894994327
+LC	germline	all_studies	all	high	LC28-32	pair_positional	glmm_marginal	1.0359632534580103	10	19518.0	171402	1.414164628605169
+LC	germline	Kim_2020	within_study	low	LC28	positional	donor_balanced		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	LC28	positional	glmm_marginal		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	V28I	specific	donor_balanced		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	V28I	specific	glmm_marginal		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	LC32	positional	donor_balanced		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	LC32	positional	glmm_marginal		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	Y32F	specific	donor_balanced		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	Y32F	specific	glmm_marginal		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	LC28-32	pair_positional	donor_balanced		3	1.0	15352	
+LC	germline	Kim_2020	within_study	low	LC28-32	pair_positional	glmm_marginal		3	1.0	15352	
+LC	germline	Kim_2020	within_study	mid	LC28	positional	donor_balanced	1.9941719484467404	3	19911.0	60492	2.4279676485794885
+LC	germline	Kim_2020	within_study	mid	LC28	positional	glmm_marginal		3	19911.0	60492	
+LC	germline	Kim_2020	within_study	mid	V28I	specific	donor_balanced	3.029101779416619	3	19911.0	60492	5.017617157399768
+LC	germline	Kim_2020	within_study	mid	V28I	specific	glmm_marginal		3	19911.0	60492	
+LC	germline	Kim_2020	within_study	mid	LC32	positional	donor_balanced	1.4134826634477524	3	19911.0	60492	1.703902167654949
+LC	germline	Kim_2020	within_study	mid	LC32	positional	glmm_marginal		3	19911.0	60492	
+LC	germline	Kim_2020	within_study	mid	Y32F	specific	donor_balanced	1.4168880615462085	3	19911.0	60492	2.337480532740258
+LC	germline	Kim_2020	within_study	mid	Y32F	specific	glmm_marginal		3	19911.0	60492	
+LC	germline	Kim_2020	within_study	mid	LC28-32	pair_positional	donor_balanced	0.1779319439537239	3	19911.0	60492	0.2214659460883891
+LC	germline	Kim_2020	within_study	mid	LC28-32	pair_positional	glmm_marginal		3	19911.0	60492	
+LC	germline	Kim_2020	within_study	high	LC28	positional	donor_balanced	1.9812815181775432	3	25705.0	82166	2.414512051294205
+LC	germline	Kim_2020	within_study	high	LC28	positional	glmm_marginal		3	25705.0	82166	
+LC	germline	Kim_2020	within_study	high	V28I	specific	donor_balanced	2.909660619463736	3	25705.0	82166	4.823143901954856
+LC	germline	Kim_2020	within_study	high	V28I	specific	glmm_marginal		3	25705.0	82166	
+LC	germline	Kim_2020	within_study	high	LC32	positional	donor_balanced	1.414955258788482	3	25705.0	82166	1.7083116098149154
+LC	germline	Kim_2020	within_study	high	LC32	positional	glmm_marginal		3	25705.0	82166	
+LC	germline	Kim_2020	within_study	high	Y32F	specific	donor_balanced	1.3049646498652532	3	25705.0	82166	2.1548698383753617
+LC	germline	Kim_2020	within_study	high	Y32F	specific	glmm_marginal		3	25705.0	82166	
+LC	germline	Kim_2020	within_study	high	LC28-32	pair_positional	donor_balanced	0.179884907164793	3	25705.0	82166	0.2167634123423892
+LC	germline	Kim_2020	within_study	high	LC28-32	pair_positional	glmm_marginal		3	25705.0	82166	
+LC	germline	Mor_2021	within_study	low	LC28	positional	donor_balanced		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	LC28	positional	glmm_marginal		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	V28I	specific	donor_balanced		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	V28I	specific	glmm_marginal		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	LC32	positional	donor_balanced		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	LC32	positional	glmm_marginal		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	Y32F	specific	donor_balanced		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	Y32F	specific	glmm_marginal		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	LC28-32	pair_positional	donor_balanced		5	13.0	59	
+LC	germline	Mor_2021	within_study	low	LC28-32	pair_positional	glmm_marginal		5	13.0	59	
+LC	germline	Mor_2021	within_study	mid	LC28	positional	donor_balanced	2.138655233904221	5	21.0	111	2.6114603832279983
+LC	germline	Mor_2021	within_study	mid	LC28	positional	glmm_marginal		5	21.0	111	
+LC	germline	Mor_2021	within_study	mid	V28I	specific	donor_balanced	1.5130225801337118	5	21.0	111	2.5121462787907043
+LC	germline	Mor_2021	within_study	mid	V28I	specific	glmm_marginal		5	21.0	111	
+LC	germline	Mor_2021	within_study	mid	LC32	positional	donor_balanced	2.08812506625315	5	21.0	111	2.5288700845027665
+LC	germline	Mor_2021	within_study	mid	LC32	positional	glmm_marginal		5	21.0	111	
+LC	germline	Mor_2021	within_study	mid	Y32F	specific	donor_balanced	2.140894184022749	5	21.0	111	3.5428752677687143
+LC	germline	Mor_2021	within_study	mid	Y32F	specific	glmm_marginal		5	21.0	111	
+LC	germline	Mor_2021	within_study	mid	LC28-32	pair_positional	donor_balanced	0.2650686440607914	5	21.0	111	0.2975661236049325
+LC	germline	Mor_2021	within_study	mid	LC28-32	pair_positional	glmm_marginal		5	21.0	111	
+LC	germline	Mor_2021	within_study	high	LC28	positional	donor_balanced	2.286532994033867	5	34.0	174	2.796548837868331
+LC	germline	Mor_2021	within_study	high	LC28	positional	glmm_marginal		5	34.0	174	
+LC	germline	Mor_2021	within_study	high	V28I	specific	donor_balanced	3.0642888329350395	5	34.0	174	5.094667600759855
+LC	germline	Mor_2021	within_study	high	V28I	specific	glmm_marginal		5	34.0	174	
+LC	germline	Mor_2021	within_study	high	LC32	positional	donor_balanced	1.5359530582411245	5	34.0	159	1.8674127808342336
+LC	germline	Mor_2021	within_study	high	LC32	positional	glmm_marginal		5	34.0	159	
+LC	germline	Mor_2021	within_study	high	Y32F	specific	donor_balanced	2.1001684490861003	5	34.0	159	3.484873560522348
+LC	germline	Mor_2021	within_study	high	Y32F	specific	glmm_marginal		5	34.0	159	
+LC	germline	Mor_2021	within_study	high	LC28-32	pair_positional	donor_balanced	0.0992688673280944	5	34.0	159	0.1382065309125498
+LC	germline	Mor_2021	within_study	high	LC28-32	pair_positional	glmm_marginal		5	34.0	159	
+LC	family	all_studies	all	low	LC28	positional	donor_balanced		13	1.0	17	
+LC	family	all_studies	all	low	LC28	positional	glmm_marginal	1.4263145137898796	13	1.0	17	1.752788566082463
+LC	family	all_studies	all	low	V28I	specific	donor_balanced		13	1.0	17	
+LC	family	all_studies	all	low	V28I	specific	glmm_marginal	1.9030444762485204	13	1.0	17	3.1442211812989798
+LC	family	all_studies	all	low	LC32	positional	donor_balanced		13	1.0	17	
+LC	family	all_studies	all	low	LC32	positional	glmm_marginal	1.5044049063400056	13	1.0	17	1.837975877198375
+LC	family	all_studies	all	low	Y32F	specific	donor_balanced		7	1.0	8	
+LC	family	all_studies	all	low	Y32F	specific	glmm_marginal		7	1.0	8	
+LC	family	all_studies	all	low	LC28-32	pair_positional	donor_balanced		13	1.0	17	
+LC	family	all_studies	all	low	LC28-32	pair_positional	glmm_marginal	1.2588893855206715	13	1.0	17	1.6552666623688854
+LC	family	all_studies	all	mid	LC28	positional	donor_balanced	2.0117179011540225	12	56.5	644	2.4722362217397227
+LC	family	all_studies	all	mid	LC28	positional	glmm_marginal	1.91051375345496	12	56.5	644	2.3482581112912366
+LC	family	all_studies	all	mid	V28I	specific	donor_balanced	3.854161195802405	12	56.5	644	6.387506928480897
+LC	family	all_studies	all	mid	V28I	specific	glmm_marginal	3.52935855660218	12	56.5	644	5.850204978688728
+LC	family	all_studies	all	mid	LC32	positional	donor_balanced	2.300589694124867	12	56.5	640	2.808851947618472
+LC	family	all_studies	all	mid	LC32	positional	glmm_marginal	2.2319945512722827	12	56.5	640	2.725747263090106
+LC	family	all_studies	all	mid	Y32F	specific	donor_balanced	2.1196125351463286	12	56.5	358	3.507890972706162
+LC	family	all_studies	all	mid	Y32F	specific	glmm_marginal	1.9782489417696552	12	56.5	358	3.2747448370332517
+LC	family	all_studies	all	mid	LC28-32	pair_positional	donor_balanced	0.4699886168546162	12	56.5	640	0.5373441640881877
+LC	family	all_studies	all	mid	LC28-32	pair_positional	glmm_marginal	1.2758893443312205	12	56.5	640	1.674582134433941
+LC	family	all_studies	all	high	LC28	positional	donor_balanced	2.2199911707511424	13	33857.0	370404	2.7161399135729187
+LC	family	all_studies	all	high	LC28	positional	glmm_marginal	2.251111471756495	13	33857.0	370404	2.753467124487198
+LC	family	all_studies	all	high	V28I	specific	donor_balanced	3.8776127265386218	13	33857.0	370404	6.416876441296636
+LC	family	all_studies	all	high	V28I	specific	glmm_marginal	4.033409713353165	13	33857.0	370404	6.675843776231239
+LC	family	all_studies	all	high	LC32	positional	donor_balanced	1.6403850650027436	13	33857.0	367770	1.9914977608920856
+LC	family	all_studies	all	high	LC32	positional	glmm_marginal	1.7258076975094947	13	33857.0	367770	2.093682207594607
+LC	family	all_studies	all	high	Y32F	specific	donor_balanced	1.4555920740982673	13	33857.0	265967	2.4043371040626877
+LC	family	all_studies	all	high	Y32F	specific	glmm_marginal	1.5198108113830466	13	33857.0	265967	2.511318263363583
+LC	family	all_studies	all	high	LC28-32	pair_positional	donor_balanced	0.4642122744907936	13	33857.0	367770	0.5633371556813761
+LC	family	all_studies	all	high	LC28-32	pair_positional	glmm_marginal	1.2132550620506473	13	33857.0	367770	1.5971095920664933
+LC	family	Galson_2020	within_study	low	LC28	positional	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	low	LC28	positional	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	low	V28I	specific	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	low	V28I	specific	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	low	LC32	positional	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	low	LC32	positional	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	low	LC28-32	pair_positional	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	low	LC28-32	pair_positional	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	LC28	positional	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	LC28	positional	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	V28I	specific	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	V28I	specific	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	LC32	positional	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	LC32	positional	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	LC28-32	pair_positional	donor_balanced		2	1.0	2	
+LC	family	Galson_2020	within_study	mid	LC28-32	pair_positional	glmm_marginal		2	1.0	2	
+LC	family	Galson_2020	within_study	high	LC28	positional	donor_balanced		2	2.0	4	
+LC	family	Galson_2020	within_study	high	LC28	positional	glmm_marginal		2	2.0	4	
+LC	family	Galson_2020	within_study	high	V28I	specific	donor_balanced		2	2.0	4	
+LC	family	Galson_2020	within_study	high	V28I	specific	glmm_marginal		2	2.0	4	
+LC	family	Galson_2020	within_study	high	LC32	positional	donor_balanced		2	2.0	4	
+LC	family	Galson_2020	within_study	high	LC32	positional	glmm_marginal		2	2.0	4	
+LC	family	Galson_2020	within_study	high	LC28-32	pair_positional	donor_balanced		2	2.0	4	
+LC	family	Galson_2020	within_study	high	LC28-32	pair_positional	glmm_marginal		2	2.0	4	
+LC	family	Kim_2020	within_study	low	LC28	positional	donor_balanced		4	1.0	5	
+LC	family	Kim_2020	within_study	low	LC28	positional	glmm_marginal		4	1.0	5	
+LC	family	Kim_2020	within_study	low	V28I	specific	donor_balanced		4	1.0	5	
+LC	family	Kim_2020	within_study	low	V28I	specific	glmm_marginal		4	1.0	5	
+LC	family	Kim_2020	within_study	low	LC32	positional	donor_balanced		4	1.0	5	
+LC	family	Kim_2020	within_study	low	LC32	positional	glmm_marginal		4	1.0	5	
+LC	family	Kim_2020	within_study	low	Y32F	specific	donor_balanced		2	1.0	2	
+LC	family	Kim_2020	within_study	low	Y32F	specific	glmm_marginal		2	1.0	2	
+LC	family	Kim_2020	within_study	low	LC28-32	pair_positional	donor_balanced		4	1.0	5	
+LC	family	Kim_2020	within_study	low	LC28-32	pair_positional	glmm_marginal		4	1.0	5	
+LC	family	Kim_2020	within_study	mid	LC28	positional	donor_balanced	2.2017541510967	3	40499.0	116524	2.6877251641551654
+LC	family	Kim_2020	within_study	mid	LC28	positional	glmm_marginal		3	40499.0	116524	
+LC	family	Kim_2020	within_study	mid	V28I	specific	donor_balanced	4.061425805234246	3	40499.0	116524	6.713218362600771
+LC	family	Kim_2020	within_study	mid	V28I	specific	glmm_marginal		3	40499.0	116524	
+LC	family	Kim_2020	within_study	mid	LC32	positional	donor_balanced	1.6877823762719502	3	40499.0	115547	2.041933073532848
+LC	family	Kim_2020	within_study	mid	LC32	positional	glmm_marginal		3	40499.0	115547	
+LC	family	Kim_2020	within_study	mid	Y32F	specific	donor_balanced	1.4388733040012285	3	40499.0	84178	2.3722189913808887
+LC	family	Kim_2020	within_study	mid	Y32F	specific	glmm_marginal		3	40499.0	84178	
+LC	family	Kim_2020	within_study	mid	LC28-32	pair_positional	donor_balanced	0.2416735831735303	3	40499.0	115547	0.2795364302435527
+LC	family	Kim_2020	within_study	mid	LC28-32	pair_positional	glmm_marginal		3	40499.0	115547	
+LC	family	Kim_2020	within_study	high	LC28	positional	donor_balanced	2.097066046322645	4	55362.5	227509	2.5601636831038617
+LC	family	Kim_2020	within_study	high	LC28	positional	glmm_marginal		4	55362.5	227509	
+LC	family	Kim_2020	within_study	high	V28I	specific	donor_balanced	3.613836408111125	4	55362.5	227509	5.971826833443943
+LC	family	Kim_2020	within_study	high	V28I	specific	glmm_marginal		4	55362.5	227509	
+LC	family	Kim_2020	within_study	high	LC32	positional	donor_balanced	1.6249801312228005	4	55362.5	225998	1.965837481424775
+LC	family	Kim_2020	within_study	high	LC32	positional	glmm_marginal		4	55362.5	225998	
+LC	family	Kim_2020	within_study	high	Y32F	specific	donor_balanced	1.2994440142698276	4	55362.5	161575	2.141562275844876
+LC	family	Kim_2020	within_study	high	Y32F	specific	glmm_marginal		4	55362.5	161575	
+LC	family	Kim_2020	within_study	high	LC28-32	pair_positional	donor_balanced	0.2527166853550576	4	55362.5	225998	0.3003296066129276
+LC	family	Kim_2020	within_study	high	LC28-32	pair_positional	glmm_marginal		4	55362.5	225998	
+LC	family	Mor_2021	within_study	low	LC28	positional	donor_balanced	2.49990387673412	5	34.0	168	3.0713835633868705
+LC	family	Mor_2021	within_study	low	LC28	positional	glmm_marginal		5	34.0	168	
+LC	family	Mor_2021	within_study	low	V28I	specific	donor_balanced	5.321327339880689	5	34.0	168	8.816066849618661
+LC	family	Mor_2021	within_study	low	V28I	specific	glmm_marginal		5	34.0	168	
+LC	family	Mor_2021	within_study	low	LC32	positional	donor_balanced	2.5467866612119003	5	34.0	166	3.1088533225132173
+LC	family	Mor_2021	within_study	low	LC32	positional	glmm_marginal		5	34.0	166	
+LC	family	Mor_2021	within_study	low	Y32F	specific	donor_balanced	1.1494800768693592	5	34.0	94	1.900662638814156
+LC	family	Mor_2021	within_study	low	Y32F	specific	glmm_marginal		5	34.0	94	
+LC	family	Mor_2021	within_study	low	LC28-32	pair_positional	donor_balanced	0.4664199473899855	5	34.0	166	0.4971913499391855
+LC	family	Mor_2021	within_study	low	LC28-32	pair_positional	glmm_marginal		5	34.0	166	
+LC	family	Mor_2021	within_study	mid	LC28	positional	donor_balanced	1.676885298142699	5	63.0	307	2.05931837120336
+LC	family	Mor_2021	within_study	mid	LC28	positional	glmm_marginal		5	63.0	307	
+LC	family	Mor_2021	within_study	mid	V28I	specific	donor_balanced	2.48666130554992	5	63.0	307	4.119896474097171
+LC	family	Mor_2021	within_study	mid	V28I	specific	glmm_marginal		5	63.0	307	
+LC	family	Mor_2021	within_study	mid	LC32	positional	donor_balanced	2.21297900585584	5	63.0	305	2.6983869680210493
+LC	family	Mor_2021	within_study	mid	LC32	positional	glmm_marginal		5	63.0	305	
+LC	family	Mor_2021	within_study	mid	Y32F	specific	donor_balanced	2.695432539362143	5	63.0	163	4.457055746867801
+LC	family	Mor_2021	within_study	mid	Y32F	specific	glmm_marginal		5	63.0	163	
+LC	family	Mor_2021	within_study	mid	LC28-32	pair_positional	donor_balanced	0.0855304942288293	5	63.0	305	0.1199621727314184
+LC	family	Mor_2021	within_study	mid	LC28-32	pair_positional	glmm_marginal		5	63.0	305	
+LC	family	Mor_2021	within_study	high	LC28	positional	donor_balanced	2.1156238003933834	5	96.0	492	2.602462054400015
+LC	family	Mor_2021	within_study	high	LC28	positional	glmm_marginal		5	96.0	492	
+LC	family	Mor_2021	within_study	high	V28I	specific	donor_balanced	3.891174949518166	5	96.0	492	6.454713687589496
+LC	family	Mor_2021	within_study	high	V28I	specific	glmm_marginal		5	96.0	492	
+LC	family	Mor_2021	within_study	high	LC32	positional	donor_balanced	1.5195923393335269	5	96.0	473	1.8609419081355236
+LC	family	Mor_2021	within_study	high	LC32	positional	glmm_marginal		5	96.0	473	
+LC	family	Mor_2021	within_study	high	Y32F	specific	donor_balanced	1.5531576827257332	5	96.0	259	2.577418118015852
+LC	family	Mor_2021	within_study	high	Y32F	specific	glmm_marginal		5	96.0	259	
+LC	family	Mor_2021	within_study	high	LC28-32	pair_positional	donor_balanced	0.0390327955322436	5	96.0	473	0.0684283210616975
+LC	family	Mor_2021	within_study	high	LC28-32	pair_positional	glmm_marginal		5	96.0	473	
+LC	broad	all_studies	all	low	LC28	positional	donor_balanced		18	2.0	36	
+LC	broad	all_studies	all	low	LC28	positional	glmm_marginal	0.511398701159048	18	2.0	36	0.6066246850481911
+LC	broad	all_studies	all	low	V28I	specific	donor_balanced		12	2.0	16	
+LC	broad	all_studies	all	low	V28I	specific	glmm_marginal	2.312678204829423	12	2.0	16	3.805324116048004
+LC	broad	all_studies	all	low	LC32	positional	donor_balanced		19	2.0	38	
+LC	broad	all_studies	all	low	LC32	positional	glmm_marginal	1.3609863222895224	19	2.0	38	1.5994870914808073
+LC	broad	all_studies	all	low	Y32F	specific	donor_balanced		15	2.0	20	
+LC	broad	all_studies	all	low	Y32F	specific	glmm_marginal	7.273189614117947e-06	15	2.0	20	1.885221271056147e-05
+LC	broad	all_studies	all	low	LC28-32	pair_positional	donor_balanced		18	2.0	36	
+LC	broad	all_studies	all	low	LC28-32	pair_positional	glmm_marginal	0.502116048468371	18	2.0	36	0.8482962534756476
+LC	broad	all_studies	all	mid	LC28	positional	donor_balanced	1.6429289076992943	18	15.5	1180	1.966555893257007
+LC	broad	all_studies	all	mid	LC28	positional	glmm_marginal	1.4179846731374788	18	15.5	1180	1.6897515516922248
+LC	broad	all_studies	all	mid	V28I	specific	donor_balanced	3.4123613758066145	18	15.5	591	5.572800990480887
+LC	broad	all_studies	all	mid	V28I	specific	glmm_marginal	2.8293696111085147	18	15.5	591	4.628719802051173
+LC	broad	all_studies	all	mid	LC32	positional	donor_balanced	1.8841800644489668	18	15.5	1186	2.2445650570010387
+LC	broad	all_studies	all	mid	LC32	positional	glmm_marginal	1.804041346120984	18	15.5	1186	2.143864865116374
+LC	broad	all_studies	all	mid	Y32F	specific	donor_balanced	2.421976822034557	18	15.5	719	3.927072111792579
+LC	broad	all_studies	all	mid	Y32F	specific	glmm_marginal	2.378483819381685	18	15.5	719	3.862009113628656
+LC	broad	all_studies	all	mid	LC28-32	pair_positional	donor_balanced	0.2888552489802087	18	15.5	1177	0.3362926418119943
+LC	broad	all_studies	all	mid	LC28-32	pair_positional	glmm_marginal	0.8520312698491666	18	15.5	1177	1.2051702980180392
+LC	broad	all_studies	all	high	LC28	positional	donor_balanced	1.463600879908474	18	46317.5	1720963	1.750220911917358
+LC	broad	all_studies	all	high	LC28	positional	glmm_marginal	1.419585013969075	18	46317.5	1720963	1.6955404302403234
+LC	broad	all_studies	all	high	V28I	specific	donor_balanced	3.020795506008091	18	46317.5	779134	4.959832193357316
+LC	broad	all_studies	all	high	V28I	specific	glmm_marginal	3.259876796810411	18	46317.5	779134	5.344971986344948
+LC	broad	all_studies	all	high	LC32	positional	donor_balanced	1.5995058719275757	18	46317.5	1722854	1.903582886447178
+LC	broad	all_studies	all	high	LC32	positional	glmm_marginal	1.583246062667985	18	46317.5	1722854	1.8831340948381377
+LC	broad	all_studies	all	high	Y32F	specific	donor_balanced	1.4252962672698306	18	46317.5	1194063	2.3052343283733343
+LC	broad	all_studies	all	high	Y32F	specific	glmm_marginal	1.5071639772445182	18	46317.5	1194063	2.4348768559863485
+LC	broad	all_studies	all	high	LC28-32	pair_positional	donor_balanced	0.3301379575759761	18	46317.5	1716076	0.4370335230905556
+LC	broad	all_studies	all	high	LC28-32	pair_positional	glmm_marginal	0.754343677061265	18	46317.5	1716076	1.0969647223527268
+LC	broad	Bernardes_2020	within_study	low	LC28	positional	donor_balanced		2	1.0	3	
+LC	broad	Bernardes_2020	within_study	low	LC28	positional	glmm_marginal		2	1.0	3	
+LC	broad	Bernardes_2020	within_study	low	LC32	positional	donor_balanced		3	1.0	4	
+LC	broad	Bernardes_2020	within_study	low	LC32	positional	glmm_marginal		3	1.0	4	
+LC	broad	Bernardes_2020	within_study	low	Y32F	specific	donor_balanced		2	1.0	2	
+LC	broad	Bernardes_2020	within_study	low	Y32F	specific	glmm_marginal		2	1.0	2	
+LC	broad	Bernardes_2020	within_study	low	LC28-32	pair_positional	donor_balanced		2	1.0	3	
+LC	broad	Bernardes_2020	within_study	low	LC28-32	pair_positional	glmm_marginal		2	1.0	3	
+LC	broad	Bernardes_2020	within_study	mid	LC28	positional	donor_balanced		2	2.0	4	
+LC	broad	Bernardes_2020	within_study	mid	LC28	positional	glmm_marginal		2	2.0	4	
+LC	broad	Bernardes_2020	within_study	mid	LC32	positional	donor_balanced		2	2.0	4	
+LC	broad	Bernardes_2020	within_study	mid	LC32	positional	glmm_marginal		2	2.0	4	
+LC	broad	Bernardes_2020	within_study	mid	Y32F	specific	donor_balanced		2	2.0	3	
+LC	broad	Bernardes_2020	within_study	mid	Y32F	specific	glmm_marginal		2	2.0	3	
+LC	broad	Bernardes_2020	within_study	mid	LC28-32	pair_positional	donor_balanced		2	2.0	4	
+LC	broad	Bernardes_2020	within_study	mid	LC28-32	pair_positional	glmm_marginal		2	2.0	4	
+LC	broad	Bernardes_2020	within_study	high	LC28	positional	donor_balanced		3	2.0	6	
+LC	broad	Bernardes_2020	within_study	high	LC28	positional	glmm_marginal		3	2.0	6	
+LC	broad	Bernardes_2020	within_study	high	V28I	specific	donor_balanced		3	2.0	4	
+LC	broad	Bernardes_2020	within_study	high	V28I	specific	glmm_marginal		3	2.0	4	
+LC	broad	Bernardes_2020	within_study	high	LC32	positional	donor_balanced		3	2.0	7	
+LC	broad	Bernardes_2020	within_study	high	LC32	positional	glmm_marginal		3	2.0	7	
+LC	broad	Bernardes_2020	within_study	high	Y32F	specific	donor_balanced		2	2.0	2	
+LC	broad	Bernardes_2020	within_study	high	Y32F	specific	glmm_marginal		2	2.0	2	
+LC	broad	Bernardes_2020	within_study	high	LC28-32	pair_positional	donor_balanced		3	2.0	6	
+LC	broad	Bernardes_2020	within_study	high	LC28-32	pair_positional	glmm_marginal		3	2.0	6	
+LC	broad	Galson_2020	within_study	low	LC28	positional	donor_balanced		4	1.0	5	
+LC	broad	Galson_2020	within_study	low	LC28	positional	glmm_marginal		4	1.0	5	
+LC	broad	Galson_2020	within_study	low	V28I	specific	donor_balanced		2	1.0	2	
+LC	broad	Galson_2020	within_study	low	V28I	specific	glmm_marginal		2	1.0	2	
+LC	broad	Galson_2020	within_study	low	LC32	positional	donor_balanced		4	1.0	5	
+LC	broad	Galson_2020	within_study	low	LC32	positional	glmm_marginal		4	1.0	5	
+LC	broad	Galson_2020	within_study	low	Y32F	specific	donor_balanced		3	1.0	4	
+LC	broad	Galson_2020	within_study	low	Y32F	specific	glmm_marginal		3	1.0	4	
+LC	broad	Galson_2020	within_study	low	LC28-32	pair_positional	donor_balanced		4	1.0	5	
+LC	broad	Galson_2020	within_study	low	LC28-32	pair_positional	glmm_marginal		4	1.0	5	
+LC	broad	Galson_2020	within_study	mid	LC28	positional	donor_balanced		4	2.0	9	
+LC	broad	Galson_2020	within_study	mid	LC28	positional	glmm_marginal		4	2.0	9	
+LC	broad	Galson_2020	within_study	mid	V28I	specific	donor_balanced		2	2.0	2	
+LC	broad	Galson_2020	within_study	mid	V28I	specific	glmm_marginal		2	2.0	2	
+LC	broad	Galson_2020	within_study	mid	LC32	positional	donor_balanced		4	2.0	9	
+LC	broad	Galson_2020	within_study	mid	LC32	positional	glmm_marginal		4	2.0	9	
+LC	broad	Galson_2020	within_study	mid	Y32F	specific	donor_balanced		3	2.0	4	
+LC	broad	Galson_2020	within_study	mid	Y32F	specific	glmm_marginal		3	2.0	4	
+LC	broad	Galson_2020	within_study	mid	LC28-32	pair_positional	donor_balanced		4	2.0	9	
+LC	broad	Galson_2020	within_study	mid	LC28-32	pair_positional	glmm_marginal		4	2.0	9	
+LC	broad	Galson_2020	within_study	high	LC28	positional	donor_balanced		4	5.5	22	
+LC	broad	Galson_2020	within_study	high	LC28	positional	glmm_marginal		4	5.5	22	
+LC	broad	Galson_2020	within_study	high	V28I	specific	donor_balanced		4	5.5	12	
+LC	broad	Galson_2020	within_study	high	V28I	specific	glmm_marginal		4	5.5	12	
+LC	broad	Galson_2020	within_study	high	LC32	positional	donor_balanced		4	5.5	22	
+LC	broad	Galson_2020	within_study	high	LC32	positional	glmm_marginal		4	5.5	22	
+LC	broad	Galson_2020	within_study	high	Y32F	specific	donor_balanced		4	5.5	18	
+LC	broad	Galson_2020	within_study	high	Y32F	specific	glmm_marginal		4	5.5	18	
+LC	broad	Galson_2020	within_study	high	LC28-32	pair_positional	donor_balanced		4	5.5	22	
+LC	broad	Galson_2020	within_study	high	LC28-32	pair_positional	glmm_marginal		4	5.5	22	
+LC	broad	Kim_2020	within_study	low	LC28	positional	donor_balanced		6	5.5	32	
+LC	broad	Kim_2020	within_study	low	LC28	positional	glmm_marginal		6	5.5	32	
+LC	broad	Kim_2020	within_study	low	V28I	specific	donor_balanced		6	5.5	19	
+LC	broad	Kim_2020	within_study	low	V28I	specific	glmm_marginal		6	5.5	19	
+LC	broad	Kim_2020	within_study	low	LC32	positional	donor_balanced		6	5.5	32	
+LC	broad	Kim_2020	within_study	low	LC32	positional	glmm_marginal		6	5.5	32	
+LC	broad	Kim_2020	within_study	low	Y32F	specific	donor_balanced		6	5.5	20	
+LC	broad	Kim_2020	within_study	low	Y32F	specific	glmm_marginal		6	5.5	20	
+LC	broad	Kim_2020	within_study	low	LC28-32	pair_positional	donor_balanced		6	5.5	32	
+LC	broad	Kim_2020	within_study	low	LC28-32	pair_positional	glmm_marginal		6	5.5	32	
+LC	broad	Kim_2020	within_study	mid	LC28	positional	donor_balanced	1.2508442907682038	5	18.0	197732	1.4934876132865813
+LC	broad	Kim_2020	within_study	mid	LC28	positional	glmm_marginal		5	18.0	197732	
+LC	broad	Kim_2020	within_study	mid	V28I	specific	donor_balanced	1.7505248524593018	5	18.0	89165	2.8875843995067583
+LC	broad	Kim_2020	within_study	mid	V28I	specific	glmm_marginal		5	18.0	89165	
+LC	broad	Kim_2020	within_study	mid	LC32	positional	donor_balanced	1.4262482714794242	5	18.0	199547	1.6932529229042288
+LC	broad	Kim_2020	within_study	mid	LC32	positional	glmm_marginal		5	18.0	199547	
+LC	broad	Kim_2020	within_study	mid	Y32F	specific	donor_balanced	1.398445333393768	5	18.0	138746	2.2586001656417007
+LC	broad	Kim_2020	within_study	mid	Y32F	specific	glmm_marginal		5	18.0	138746	
+LC	broad	Kim_2020	within_study	mid	LC28-32	pair_positional	donor_balanced	0.0520468240441103	5	18.0	197269	0.0762446826334833
+LC	broad	Kim_2020	within_study	mid	LC28-32	pair_positional	glmm_marginal		5	18.0	197269	
+LC	broad	Kim_2020	within_study	high	LC28	positional	donor_balanced	1.410252571050684	6	245184.0	1382438	1.6848364057550111
+LC	broad	Kim_2020	within_study	high	LC28	positional	glmm_marginal		6	245184.0	1382438	
+LC	broad	Kim_2020	within_study	high	V28I	specific	donor_balanced	2.993302193174027	6	245184.0	626101	4.908387453201734
+LC	broad	Kim_2020	within_study	high	V28I	specific	glmm_marginal		6	245184.0	626101	
+LC	broad	Kim_2020	within_study	high	LC32	positional	donor_balanced	1.4958670852456883	6	245184.0	1382798	1.776861447973508
+LC	broad	Kim_2020	within_study	high	LC32	positional	glmm_marginal		6	245184.0	1382798	
+LC	broad	Kim_2020	within_study	high	Y32F	specific	donor_balanced	1.3534485867183814	6	245184.0	950554	2.18549843954215
+LC	broad	Kim_2020	within_study	high	Y32F	specific	glmm_marginal		6	245184.0	950554	
+LC	broad	Kim_2020	within_study	high	LC28-32	pair_positional	donor_balanced	0.1820101944162161	6	245184.0	1378317	0.2362420850812706
+LC	broad	Kim_2020	within_study	high	LC28-32	pair_positional	glmm_marginal		6	245184.0	1378317	
+LC	broad	Mor_2021	within_study	low	LC28	positional	donor_balanced	1.778559342144867	5	129.0	579	2.1247389173087945
+LC	broad	Mor_2021	within_study	low	LC28	positional	glmm_marginal		5	129.0	579	
+LC	broad	Mor_2021	within_study	low	V28I	specific	donor_balanced	4.233032918953926	5	129.0	266	6.891489976179806
+LC	broad	Mor_2021	within_study	low	V28I	specific	glmm_marginal		5	129.0	266	
+LC	broad	Mor_2021	within_study	low	LC32	positional	donor_balanced	1.855413761344868	5	129.0	582	2.205791014906469
+LC	broad	Mor_2021	within_study	low	LC32	positional	glmm_marginal		5	129.0	582	
+LC	broad	Mor_2021	within_study	low	Y32F	specific	donor_balanced	2.211718740710888	5	129.0	340	3.578869509730327
+LC	broad	Mor_2021	within_study	low	Y32F	specific	glmm_marginal		5	129.0	340	
+LC	broad	Mor_2021	within_study	low	LC28-32	pair_positional	donor_balanced	0.2635360787419261	5	129.0	577	0.3004911960160838
+LC	broad	Mor_2021	within_study	low	LC28-32	pair_positional	glmm_marginal		5	129.0	577	
+LC	broad	Mor_2021	within_study	mid	LC28	positional	donor_balanced	1.3163759440303964	5	180.0	939	1.5818391730599135
+LC	broad	Mor_2021	within_study	mid	LC28	positional	glmm_marginal		5	180.0	939	
+LC	broad	Mor_2021	within_study	mid	V28I	specific	donor_balanced	2.144219798712994	5	180.0	458	3.531790869343405
+LC	broad	Mor_2021	within_study	mid	V28I	specific	glmm_marginal		5	180.0	458	
+LC	broad	Mor_2021	within_study	mid	LC32	positional	donor_balanced	1.837507405533596	5	180.0	946	2.1989921442235887
+LC	broad	Mor_2021	within_study	mid	LC32	positional	glmm_marginal		5	180.0	946	
+LC	broad	Mor_2021	within_study	mid	Y32F	specific	donor_balanced	2.159200918116241	5	180.0	575	3.511567626072409
+LC	broad	Mor_2021	within_study	mid	Y32F	specific	glmm_marginal		5	180.0	575	
+LC	broad	Mor_2021	within_study	mid	LC28-32	pair_positional	donor_balanced	0.0715891260941979	5	180.0	937	0.0996970743477552
+LC	broad	Mor_2021	within_study	mid	LC28-32	pair_positional	glmm_marginal		5	180.0	937	
+LC	broad	Mor_2021	within_study	high	LC28	positional	donor_balanced	1.723004152661267	5	374.0	1720	2.0640339752363883
+LC	broad	Mor_2021	within_study	high	LC28	positional	glmm_marginal		5	374.0	1720	
+LC	broad	Mor_2021	within_study	high	V28I	specific	donor_balanced	3.758483953704732	5	374.0	813	6.164531813392149
+LC	broad	Mor_2021	within_study	high	V28I	specific	glmm_marginal		5	374.0	813	
+LC	broad	Mor_2021	within_study	high	LC32	positional	donor_balanced	1.7451470446537931	5	374.0	1712	2.082740313897922
+LC	broad	Mor_2021	within_study	high	LC32	positional	glmm_marginal		5	374.0	1712	
+LC	broad	Mor_2021	within_study	high	Y32F	specific	donor_balanced	1.3337646956279214	5	374.0	1054	2.165049208497191
+LC	broad	Mor_2021	within_study	high	Y32F	specific	glmm_marginal		5	374.0	1054	
+LC	broad	Mor_2021	within_study	high	LC28-32	pair_positional	donor_balanced	0.1806433224808615	5	374.0	1699	0.2124771722532628
+LC	broad	Mor_2021	within_study	high	LC28-32	pair_positional	glmm_marginal		5	374.0	1699	

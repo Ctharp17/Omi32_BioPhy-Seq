@@ -1,0 +1,7 @@
+model_order,statement,n,n_point,n_FDR5,pct_FDR5
+2,"better BA.1 affinity, worse expression",8191,1857,1126,0.1374679526309364
+2,"better BA.1 affinity, worse specificity (higher PSR)",8191,925,137,0.01672567452081553
+2,"better specificity (lower PSR), worse expression",8191,1554,907,0.11073129044072763
+3,"better BA.1 affinity, worse expression",8191,1021,587,0.07166402148699792
+3,"better BA.1 affinity, worse specificity (higher PSR)",8191,1581,0,0.0
+3,"better specificity (lower PSR), worse expression",8191,953,262,0.031986326455866194

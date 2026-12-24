@@ -1,0 +1,12 @@
+chain	pair	class_imgt	class_kabat
+HC	HC36-56 (IMGT)	CDR-CDR	CDR-CDR
+HC	HC36-63 (IMGT)	CDR-CDR	CDR-CDR
+HC	HC36-66 (IMGT)	mixed	CDR-CDR
+HC	HC36-96 (IMGT)	mixed	mixed
+HC	HC56-63 (IMGT)	CDR-CDR	CDR-CDR
+HC	HC56-66 (IMGT)	mixed	CDR-CDR
+HC	HC56-96 (IMGT)	mixed	mixed
+HC	HC63-66 (IMGT)	mixed	CDR-CDR
+HC	HC63-96 (IMGT)	mixed	mixed
+HC	HC66-96 (IMGT)	FR-FR	mixed
+LC	LC29-38 (IMGT)	CDR-CDR	CDR-CDR

@@ -1,0 +1,165 @@
+entry	method	res	species	token	verdict	note	title
+10EZ	ELECTRON_MICROSCOPY	3.76	mus musculus	Germline	accept		SK3D-Germline in complex with GluN1-GluN2B, full refinement
+10FE	ELECTRON_MICROSCOPY	4.55	homo sapiens	Germline	accept		OX1-Germline in complex with GluN1-GluN2B, full refinement
+10FL	ELECTRON_MICROSCOPY	3.81	mus musculus	Germline	accept		SK5G-Germline
+10FN	ELECTRON_MICROSCOPY	4.52	mus musculus	Germline	accept		SK5A-Germline in complex with GluN1-GluN2B, full refinement
+10FO	ELECTRON_MICROSCOPY	4.46	mus musculus	Germline	accept		SK5B-Germline in complex with GluN1-GluN2B, full refinement
+11OO	ELECTRON_MICROSCOPY	3.4	homo sapiens	germline	accept	Omi-32 germline (anchor; reference row)	SARS-CoV-2 Omicron BA.4 RBD in complex with Omi32 germline Fab and LC-Kappa VHH
+11OQ	ELECTRON_MICROSCOPY	3.2	homo sapiens	germline	accept	Omi-32 germline (anchor)	SARS-CoV-2 Omicron BA.1 RBD in complex with Omi32 germline Fab and LC-Kappa VHH
+11OU	ELECTRON_MICROSCOPY	3.2	homo sapiens	germline	accept	Omi-32 germline (anchor)	Omi32 germline Fab in complex with LC-Kappa VHH
+1A4J	XRAY	2.1	mus musculus	GERMLINE	accept		DIELS ALDER CATALYTIC ANTIBODY GERMLINE PRECURSOR
+1AJ7	XRAY	2.1	homo sapiens	GERMLINE	accept		IMMUNOGLOBULIN 48G7 GERMLINE FAB ANTIBODY COMPLEXED WITH HAPTEN 5-(PARA-NITROPHENYL PHOSPHONATE)-PENTANOIC ACID. AFFINITY MATURATION OF AN ESTEROLYTIC ANTIBODY
+1D5I	XRAY	2.0	homo sapiens	GERMLINE	accept		UNLIGANDED GERMLINE PRECURSOR OF AN OXY-COPE CATALYTIC ANTIBODY
+1EGJ	XRAY	2.8	mus musculus	PRECURSOR	false_positive	"antigen name contains ""precursor"" (cytokine receptor), mature antibody"	DOMAIN 4 OF THE BETA COMMON CHAIN IN COMPLEX WITH AN ANTIBODY
+1FL5	XRAY	2.1	homo sapiens	GERMLINE	accept		THE UNLIGANDED GERMLINE PRECURSOR TO THE SULFIDE OXIDASE CATALYTIC ANTIBODY 28B4.
+1FL6	XRAY	2.8	homo sapiens	GERMLINE	accept		THE HAPTEN COMPLEXED GERMLINE PRECURSOR TO SULFIDE OXIDASE CATALYTIC ANTIBODY 28B4
+1N7M	XRAY	1.8	mus musculus, homo sapiens	Germline	accept		Germline 7G12 with N-methylmesoporphyrin
+1NGX	XRAY	1.8	mus musculus, homo sapiens	Germline	accept		Chimeric Germline Fab 7g12 with jeffamine fragment bound
+1NGZ	XRAY	1.6	mus musculus, homo sapiens	Germline	accept		Chimeric Germline Fab 7g12-apo
+1XFP	XRAY	1.5	camelus dromedarius	germline	false_positive	cAb-Lys3 CDR2 germline-reversion MUTANT of a mature VHH (single-loop reversion, not a germline antibody)	Crystal structure of the CDR2 germline reversion mutant of cAb-Lys3 in complex with hen egg white lysozyme
+2A6D	XRAY	2.9	mus musculus	germline	accept		Crystal structure analysis of the anti-arsonate germline antibody 36-65 in complex with a phage display derived dodecapeptide RLLIADPPSPRE
+2A6I	XRAY	2.5	mus musculus	germline	accept		Crystal structure analysis of the anti-arsonate germline antibody 36-65 in complex with a phage display derived dodecapeptide KLASIPTHTSPL
+2A6J	XRAY	2.7	mus musculus	germline	accept		Crystal structure analysis of the anti-arsonate germline antibody 36-65
+2A6K	XRAY	3.0	mus musculus	germline	accept		Crystal Structure Analysis of the germline antibody 36-65 Fab in complex with the dodecapeptide SLGDNLTNHNLR
+2H9G	XRAY	2.32	homo sapiens	precursor	false_positive	phage-derived Fab BdF1; no germline claim (matched antigen field)	Crystal structure of phage derived Fab BdF1 with human Death Receptor 5 (DR5)
+2IBZ	XRAY	2.3	mus musculus	precursor	false_positive	cytochrome bc1 complex; not an antibody germline	Yeast Cytochrome BC1 Complex with Stigmatellin
+2RCS	XRAY	2.1	homo sapiens	GERMLINE	accept		IMMUNOGLOBULIN 48G7 GERMLINE FAB-AFFINITY MATURATION OF AN ESTEROLYTIC ANTIBODY
+2XZQ	XRAY	2.4	mus musculus	GERMLINE	accept		CRYSTAL STRUCTURE ANALYSIS OF THE ANTI-(4-HYDROXY-3-NITROPHENYL)- ACETYL MURINE GERMLINE MONOCLONAL ANTIBODY BBE6.12H3 FAB FRAGMENT IN COMPLEX WITH A PHAGE DISPLAY DERIVED DODECAPEPTIDE YQLRPNAETLRF
+2Y06	XRAY	2.5	mus musculus	GERMLINE	accept		CRYSTAL STRUCTURE ANALYSIS OF THE ANTI-(4-HYDROXY-3-NITROPHENYL) - ACETYL MURINE GERMLINE ANTIBODY BBE6.12H3 FAB FRAGMENT IN COMPLEX WITH A PHAGE DISPLAY DERIVED DODECAPEPTIDE GDPRPSYISHLL
+2Y07	XRAY	2.4	mus musculus	GERMLINE	accept		CRYSTAL STRUCTURE ANALYSIS OF THE ANTI-(4-HYDROXY-3-NITROPHENYL) - ACETYL MURINE GERMLINE MONOCLONAL ANTIBODY BBE6.12H3 FAB FRAGMENT IN COMPLEX WITH A PHAGE DISPLAY DERIVED DODECAPEPTIDE PPYPAWHAPGNI
+2Y36	XRAY	2.7	mus musculus	germline	accept		Crystal structure analysis of the anti-(4-hydroxy-3-nitrophenyl)- acetyl murine germline antibody BBE6.12H3 Fab fragment in complex with a phage display derived dodecapeptide DLWTTAIPTIPS
+30BC	XRAY	2.04	homo sapiens	Germline	accept		Structure of the Hepatitis C Virus E2 Core from Genotype 6a in Complex with Germline Reverted Variants of the Broadly Neutralizing Antibody AR3A
+30BG	XRAY	3.31	homo sapiens	Germline	accept		Structure of the Hepatitis C Virus E2 Core from Genotype 6a in Complex with 1-69 Germline-Reverted Variants of the Broadly Neutralizing Antibody U1
+30BH	XRAY	2.75	homo sapiens	Germline	accept		Structure of the Hepatitis C Virus E2 Core from Genotype 6a in Complex with Germline-Reverted Variants of the Broadly Neutralizing Antibody U1
+30CP	XRAY	1.93	homo sapiens	Germline	accept		Structure of the Hepatitis C Virus E2 Core from Genotype 6a in Complex with Germline Reverted Variants of the Broadly Neutralizing Antibody AR3C
+3EYQ	XRAY	2.4	homo sapiens	germline	accept		Crystal structure of MJ5 Fab, a germline antibody variant of anti-human cytomegalovirus antibody 8f9
+3F12	XRAY	2.95	homo sapiens	Germline	false_positive	"paper title ""Germline V-genes sculpt...""; structure is mature 8F9 Fab"	Germline V-genes sculpt the binding site of a family of antibodies neutralizing human cytomegalovirus
+4A6Y	XRAY	2.9	mus musculus	GERMLINE	accept		CRYSTAL STRUCTURE OF FAB FRAGMENT OF ANTI-(4-HYDROXY-3-NITROPHENYL) -ACETYL MURINE GERMLINE ANTIBODY BBE6.12H3
+4BH7	XRAY	2.89	mus musculus	GERMLINE	accept		CRYSTAL STRUCTURE OF GERMLINE ANTIBODY 36-65 IN COMPLEX WITH PEPTIDE PPYPAWHAPGNI
+4BH8	XRAY	2.4	mus musculus	GERMLINE	accept		CRYSTAL STRUCTURE OF GERMLINE ANTIBODY 36-65 IN COMPLEX WITH PEPTIDE GDPRPSYISHLL
+4EVN	XRAY	2.851	homo sapiens	germline	false_positive	CR6261 somatic heavy + germline-reverted light only (partial)	Crystal Structure of Fab CR6261 (somatic heavy chain with germline-reverted light chain)
+4FQQ	XRAY	2.42	homo sapiens	Germline	accept		Crystal Structure of Germline Antibody PGT121-GL Fab
+4HK0	XRAY	2.497	homo sapiens	UCA	accept		UCA Fab (unbound) from CH65-CH67 Lineage
+4JDT	XRAY	3.26	homo sapiens	germ-line	accept		Crystal structure of chimeric germ-line precursor of NIH45-46 Fab in complex with gp120 of 93TH057 HIV-1
+4JDV	XRAY	1.65	homo sapiens	germ-line	accept		Crystal structure of germ-line precursor of NIH45-46 Fab
+4JPI	XRAY	2.1	homo sapiens	germline	accept		Crystal structure of a putative VRC01 germline precursor Fab
+4JPK	XRAY	2.4	homo sapiens	germline	accept		Crystal structure of the germline-targeting HIV-1 gp120 engineered outer domain eOD-GT6 in complex with a putative VRC01 germline precursor Fab
+4KMT	XRAY	2.1	homo sapiens	germline	accept		Crystal structure of human germline antibody 5-51/O12
+4NPY	XRAY	1.796	homo sapiens	germline	accept		Crystal structure of germline Fab PGT121, a putative precursor of the broadly reactive and potent HIV-1 neutralizing antibody
+4ODH	XRAY	2.894	homo sapiens	UCA	accept		Crystal structure of human Fab CAP256-VRC26.UCA, a potent V1V2-directed HIV-1 neutralizing antibody
+4ODX	XRAY	3.1	homo sapiens	germline	accept		4E10 germline encoded precursor no.7 in complex with epitope scaffold T117
+4QF1	XRAY	2.4	homo sapiens	unmutated	accept		Crystal structure of unliganded CH59UA, the inferred unmutated ancestor of the RV144 anti-HIV antibody lineage producing CH59
+4QHK	XRAY	3.487	homo sapiens	UCA	accept		UCA (unbound) from CH103 Lineage
+4RIR	XRAY	2.5	homo sapiens	Unmutated	accept		Structural Analysis of the Unmutated Ancestor of the HIV-1 Envelope V2 Region Antibody CH58 Isolated From an RV144 HIV-1 Vaccine Efficacy Trial Vaccinee and Associated with Decreased Transmission Risk
+4RIS	XRAY	2.3	homo sapiens	Unmutated	accept		Structural Analysis of the Unmutated Ancestor of the HIV-1 Envelope V2 Region Antibody CH58 Isolated From an RV144 HIV-1 Vaccine Efficacy Trial Vaccinee and Associated with Decreased Transmission Risk
+4RWY	XRAY	2.128	homo sapiens	germline	false_positive	"""VH1-46 germline-derived"" = mature bnAb 8ANC131"	Crystal structure of VH1-46 germline-derived CD4-binding site-directed antibody 8ANC131 in complex with HIV-1 clade B YU2 gp120
+4RX4	XRAY	3.45	homo sapiens	germline	false_positive	"""germline-derived"" = mature 8ANC134"	Crystal structure of VH1-46 germline-derived CD4-binding site-directed antibody 8ANC134 in complex with HIV-1 clade A Q842.d12 gp120
+4YFL	XRAY	3.387	homo sapiens	germline	false_positive	"""germline-derived"" = mature 1B2530"	Crystal structure of VH1-46 germline-derived CD4-binding site-directed antibody 1B2530 in complex with HIV-1 clade A/E 93TH057 gp120
+5BK5	XRAY	3.0	homo sapiens	germline	accept		Crystal structure of the anti-circumsporozoite protein 663 germline antibody
+5CEX	XRAY	2.105	homo sapiens	precursor	accept		Crystal Structure of Fab 32H+109L, a putative precursor of the PGT121 family of potent HIV-1 antibodies
+5CEY	XRAY	2.387	homo sapiens	precursor	accept		Crystal Structure of Fab 9H+3L, a putative precursor of the PGT121 family of potent HIV-1 antibodies
+5CEZ	XRAY	3.031	homo sapiens	precursor	accept		Crystal Structure of the BG505 SOSIP gp140 HIV-1 Env trimer in Complex with an early putative precursor of the PGT121 family at 3.0 Angstrom
+5F7E	XRAY	1.9	homo sapiens	germ-line	accept		Crystal structure of germ-line precursor of 3BNC60 Fab
+5F96	XRAY	2.2407	homo sapiens	germline	false_positive	"""germline-derived"" = mature CH235.12"	Crystal structure of broadly neutralizing VH1-46 germline-derived CD4-binding site-directed antibody CH235.12 in complex with HIV-1 clade A/E 93TH057 gp120
+5F9O	XRAY	1.86	homo sapiens	germline	false_positive	"""germline-derived"" = mature CH235.09"	Crystal structure of broadly neutralizing VH1-46 germline-derived CD4-binding site-directed antibody CH235.09 in complex with HIV-1 clade A/E 93TH057 gp120
+5F9W	XRAY	2.8911	homo sapiens	germline	false_positive	"""germline-derived"" = mature CH235"	Crystal structure of broadly neutralizing VH1-46 germline-derived CD4-binding site-directed antibody CH235 in complex with HIV-1 clade A/E 93TH057 gp120
+5FEC	XRAY	3.17	homo sapiens	germline	accept		Crystal structure of 3BNC60 Fab germline precursor in complex with 426c.TM4deltaV1-3 gp120
+5I15	XRAY	2.6	homo sapiens	GERMLINE	accept	synthetic germline V-pair (fixed CDR-H3)	CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV1-69/IGKV1-39
+5I16	XRAY	1.9	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV1-69/IGKV3-11
+5I17	XRAY	3.3	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV1-69/IGKV3-20
+5I18	XRAY	1.92	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV1-69/IGKV4-1
+5I19	XRAY	2.8	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-23/IGKV1-39
+5I1A	XRAY	2.0	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-23/IGKV3-11
+5I1C	XRAY	2.25	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-23/IGKV3-20
+5I1D	XRAY	2.0	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-23/IGKV4-1
+5I1E	XRAY	2.7	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-53/IGKV1-39
+5I1G	XRAY	2.3	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-53/IGKV3-11
+5I1H	XRAY	2.222	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-53/IGKV3-20
+5I1I	XRAY	2.5	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV3-53/IGKV4-1
+5I1J	XRAY	2.5	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV5-51/IGKV3-11
+5I1K	XRAY	1.65	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV5-51/IGKV3-20
+5I1L	XRAY	1.95	homo sapiens	GERMLINE	accept		CRYSTAL STRUCTURE OF HUMAN GERMLINE ANTIBODY IGHV5-51/IGKV4-1
+5IBT	XRAY	2.4	homo sapiens	UCA	accept		UCA Fab (unbound) from 6515 Lineage
+5IES	XRAY	2.16	homo sapiens	naive	uncertain	VRC01c-HuGL2 naive-donor (sequence decides)	Crystal structure of VRC01c-HuGL2 Fab from an HIV-1 naive donor in complex with with a germline-targeting gp120 engineered outer domain eOD-GT8 at 2.16 A
+5IF0	XRAY	2.44	homo sapiens	naive	uncertain	same	Crystal structure of VRC01c-HuGL2 Fab from an HIV-1 naive donor in complex with with a germline-targeting gp120 engineered outer domain eOD-GT8 at 2.44 A
+5IFA	XRAY	1.821	homo sapiens	naive	uncertain	same	Crystal structure of unbound VRC01c-HuGL2 Fab from an HIV-1 naive donor at 1.82 A
+5IGX	XRAY	3.39	homo sapiens	germline	accept		Crystal structure of NIH45-46 Fab germline precursor in complex with 426c.TM1deltaV1-3 gp120
+5TF1	XRAY	1.858	homo sapiens	germline	accept		Structure of chimeric 02-CC Fab, a VRC01-like germline antibody
+5TFS	XRAY	2.319	homo sapiens	germline	accept		Structure of chimeric 02-K Fab, a VRC01-like germline antibody
+5TGB	XRAY	2.741	homo sapiens	germline	accept		Structure of chimeric 02-CB Fab, a VRC01-like germline antibody
+5W0D	XRAY	1.899	homo sapiens	Inferred precursor	accept		Inferred precursor (UCA) of the human antibody lineage K03.12 in complex with influenza hemagglutinin H1 Solomon Islands/03/2006
+5W6C	XRAY	1.634	homo sapiens	UCA	accept		UCA Fab (unbound) from 6649 Lineage
+5WKZ	XRAY	1.85	homo sapiens	germline	accept		VH1-69 germline antibody predicted from CR6261
+5WL2	XRAY	2.0	homo sapiens	germline	accept	germline VH1-69 with mature CR9114 CDR-H3 (germline V, mature H3)	VH1-69 germline antibody with CDR H3 sequence of CR9114
+6AZM	XRAY	1.6	homo sapiens	germline	accept		Crystal structure of the 580 germline antibody bound to circumsporozoite protein NANP 5-mer
+6BZV	XRAY	2.654	mus musculus	 GL	accept		Structure of the Hepatitis C virus envelope glycoprotein E2 antigenic region 412-423 bound to the GL precursor of the broadly neutralizing antibody 19B3
+6BZW	XRAY	2.2	mus musculus	 GL	accept		Structure of the Hepatitis C virus envelope glycoprotein E2 antigenic region 412-423 bound to the GL precursor of the broadly neutralizing antibody AP33
+6CA9	XRAY	2.702	homo sapiens	least mutated	accept		Crystal structure of Fab PCT64_LMCA (SAR), the least mutated common ancestor of the HIV-1 broadly neutralizing antibody lineage PCT64
+6D2P	XRAY	2.6	homo sapiens	naive	uncertain	naive-donor IOMA-class Fab (sequence decides)	Crystal structure of IOMA-class CLK31 Fab from an HIV-1 naive donor in complex with a germline-targeting gp120 engineered outer domain eOD-GT8 at 2.6 A
+6DFH	ELECTRON_MICROSCOPY	3.85	homo sapiens	germline	accept		BG505 MD64 N332-GT2 SOSIP trimer in complex with germline-reverted BG18 fragment antigen binding
+6MFT	XRAY	2.315	homo sapiens	glVRC01	accept		Crystal structure of glycosylated 426c HIV-1 gp120 core G459C in complex with glVRC01 A60C heavy chain
+6MYY	ELECTRON_MICROSCOPY	3.8	homo sapiens	Germline	accept		Germline VRC01 antibody recognition of a modified clade C HIV-1 envelope trimer, 3 Fabs bound, sharpened map
+6MZJ	ELECTRON_MICROSCOPY	4.8	homo sapiens	Germline	accept		Germline VRC01 antibody recognition of a modified clade C HIV-1 envelope trimer, 2 Fabs bound, sharpened map
+6NF5	ELECTRON_MICROSCOPY	3.71	homo sapiens	precursor	uncertain	BG18-like precursor HMP1 (vaccine/lineage precursor; sequence decides)	BG505 MD64 N332-GT5 SOSIP trimer in complex with BG18-like precursor HMP1 fragmentantigen binding and base-binding RM20A3 fragment antigen binding
+6NFC	ELECTRON_MICROSCOPY	3.43	macaca mulatta	precursor	uncertain	BG18-like precursor HMP42 (macaque; sequence decides)	BG505 MD64 N332-GT5 SOSIP trimer in complex with BG18-like precursor HMP42 fragmentantigen binding and base-binding RM20A3 fragment antigen binding
+6O41	XRAY	2.465	homo sapiens	germline	accept		Crystal structure of the unbound PGZL1 germline Fab fragment (PGZL1_gVmDmJ)
+6O42	XRAY	2.6	homo sapiens	germline	accept		Crystal structure of the germline PGZL1 (PGZL1_gVmDmJ) Fab in complex with MPER peptide epitope.
+6OL7	XRAY	2.419	mus musculus	glVRC01	accept		Crystal structure of glVRC01 scFv in complex with anti-idiotype iv8 scFv
+6P3B	XRAY	2.02	macaca mulatta	unmutated	accept		Crystal structure of the anti-HIV antibody DH501 unmutated common ancestor (UCA)
+6PHG	XRAY	2.0	homo sapiens	germline	accept		Predicted germline variant of human transmission blocking antibody 2544
+6Q0E	XRAY	2.15	homo sapiens	Inferred precursor	accept		Inferred precursor (UCA) of the human antibody lineage 652 in complex with influenza hemagglutinin head domain of A/Beijing/262/95(H1N1)
+6Q1E	XRAY	2.5	homo sapiens	Inferred precursor	accept		Inferred precursor (UCA) of the human antibody lineage 652
+6UOE	XRAY	1.8	homo sapiens	germline	accept		3-25 Fab germline-reversion variant bound to an HCMV gB-derived peptide
+6UTA	XRAY	3.1	homo sapiens	iGL	accept		Crystal structure of Z004 iGL Fab in complex with ZIKV EDIII
+6V4Q	XRAY	1.39	homo sapiens	naive	uncertain	MR78-like naive-donor Fab (sequence decides)	Crystal structure of a MR78-like antibody naive-1 Fab
+6XOC	XRAY	2.45	homo sapiens	glVRC01	accept		Crystal structure of glVRC01 Fab in complex with anti-idiotypic iv4 Fab
+7JLK	XRAY	1.99	homo sapiens	glVRC01	accept		Crystal structure of glVRC01 Fab in complex with anti-idiotype iv1 scFv
+7JLN	XRAY	2.57	mus musculus	glVRC01	accept		Crystal structure of glVRC01 Fab in complex with anti-idiotype iv9 Fab
+7KFV	XRAY	2.102	homo sapiens	germline	false_positive	"""germline-biased"" response; mature C1A-B12"	Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-B12 Fab)
+7KFW	XRAY	2.792	homo sapiens	germline	false_positive	mature C1A-B3	Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-B3 Fab)
+7KFX	XRAY	2.226	homo sapiens	germline	false_positive	mature C1A-C2	Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-C2 Fab)
+7KFY	XRAY	2.157	homo sapiens	germline	false_positive	mature C1A-F10	Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-F10 Fab)
+7MWW	XRAY	2.71	mus musculus	precursor	false_positive	"antigen ""Core protein precursor"""	Structure of hepatitis C virus envelope full-length glycoprotein 2 (eE2) from J6 genotype
+7MWX	XRAY	3.32	mus musculus	precursor	false_positive	"antigen ""Core protein precursor"""	Structure of the core ectodomain of the hepatitis C virus envelope glycoprotein 2 with tamarin CD81
+7OW1	XRAY	1.4	homo sapiens	precursor	false_positive	"antigen ""Amyloid-beta precursor protein"""	Crystal Structure of TAP01 in complex with amyloid beta peptide
+7OXN	XRAY	2.5	homo sapiens	precursor	false_positive	"antigen ""Amyloid-beta precursor protein"""	Crystal Structure of TAP01 in complex with cyclised amyloid beta peptide
+7RAJ	XRAY	3.0	homo sapiens	iGL	accept		Structure of PfCSP peptide 21 with antibody iGL-CIS43.D3
+7SSC	XRAY	1.8	homo sapiens	ancestor	accept	lineage ancestor I8 (intermediate, not UCA)	TRL345 lineage ancestor I8 Fab bound to an HCMV gB-derived peptide
+7T73	ELECTRON_MICROSCOPY	4.0	homo sapiens	LMCA	accept		HIV-1 Envelope ApexGT2.2MUT in complex with PCT64.LMCA Fab
+7T76	ELECTRON_MICROSCOPY	4.43	homo sapiens	iGL	accept		HIV-1 Envelope ApexGT3 in complex with PG9.iGL Fab
+7TI6	XRAY	2.64	homo sapiens	least mutated	accept		Crystal structure of the wild-type least mutated common ancestor (LMCA) of the HIV-targeting PCT64 antibody lineage
+7TQG	XRAY	2.07	homo sapiens	inferred germline	accept		Crystal Structure of IOMA Fab inferred germline
+7UGM	XRAY	1.4	homo sapiens	iGL	accept		Crystal Structure of BG24-iGL CDR3mat Fab
+7UGN	ELECTRON_MICROSCOPY	3.4	homo sapiens	inferred germline	accept		Cryo-EM structure of BG24 inferred germline Fabs with germline CDR3s and 10-1074 Fabs in complex with HIV-1 Env immunogen BG505-SOSIPv4.1-GT1 - Class 1
+7UGO	ELECTRON_MICROSCOPY	4.1	homo sapiens	inferred germline	accept	BG24 iGL with mature CDR3	Cryo-EM structure of BG24 inferred germline Fabs with mature CDR3s and 10-1074 Fabs in complex with HIV-1 Env immunogen BG505-SOSIPv4.1-GT1
+7UGP	ELECTRON_MICROSCOPY	4.2	homo sapiens	inferred germline	accept	BG24 mature heavy with iGL light	Cryo-EM structure of BG24 Fabs with an inferred germline light chain and 10-1074 Fabs in complex with HIV-1 Env immunogen BG505-SOSIPv4.1-GT1 containing the N276 gp120 glycan- Class 1
+7UGQ	ELECTRON_MICROSCOPY	3.4	homo sapiens	inferred germline	accept	BG24 mature with iGL CDRL1 only	Cryo-EM structure of BG24 Fabs with an inferred germline CDRL1 and 10-1074 Fabs in complex with HIV-1 Env 6405-SOSIP.664
+8BS8	XRAY	1.59	bos taurus	naive	false_positive	"bovine ""naive"" ultralong antibody, not germline/UCA"	Bovine naive ultralong antibody AbD08 collected at 100K
+8CIF	XRAY	2.2	bos taurus	naive	false_positive	bovine naive ultralong	Bovine naive ultralong antibody AbD08 collected at 293K
+8E1P	XRAY	3.82	homo sapiens	gl-	accept		Crystal structure of BG505 SOSIP.v4.1-GT1.2 trimer in complex with gl-PGV20 and PGT124 Fabs
+8EK6	XRAY	1.954	homo sapiens	UCA	accept		UCA Y35N (unbound) Fab from CH65-CH67 lineage
+8F9M	ELECTRON_MICROSCOPY	4.1	macaca mulatta	germline	false_positive	polyclonal Fab from immunized mice (germline-targeting immunogen)	HIV Env germline targeting BG505_MD64_N332-GT5 SOSIP in complex with V3-glycan polyclonal Fab isolated from immunized wild type mice, and NHP monoclonal Fab RM20A3
+8GC1	XRAY	3.19	homo sapiens	unmutated	accept		Crystal structure of the unmutated common ancestor (UCA) of the PC39-1 anti-HIV broadly neutralizing antibody lineage
+8KHR	ELECTRON_MICROSCOPY	3.25	homo sapiens	gL-	accept		Cryo-EM structure of EBV gH/gL-gp42 in complex with fab 2C1
+8P2T	XRAY	1.45	bos taurus	naive	false_positive	bovine naive ultralong	Bovine naive ultralong antibody AbD08* collected at 100K
+8P6H	XRAY	1.46	bos taurus	naive	false_positive	bovine naive ultralong	Bovine naive ultralong antibody AbBLV5B8* collected at 100K
+8SAW	ELECTRON_MICROSCOPY	3.3	homo sapiens	UCA	accept	DH270.UCA with G57R mutation	CryoEM structure of DH270.UCA.G57R-CH848.10.17DT
+8SAX	ELECTRON_MICROSCOPY	4.0	homo sapiens	UCA	accept		CryoEM structure of DH270.UCA-CH848.10.17DT
+8TZW	XRAY	2.66	homo sapiens	inferred germline	accept		Crystal structure of 10E8-GT4 scaffold in complex with a human 10E8 inferred germline (10E8-iGL1)
+8U03	XRAY	2.72	homo sapiens	precursor	accept	10E8 NGS-derived precursor (natural precursor, not inferred UCA)	Crystal structure of non-glycosylated 10E8-GT10.1 scaffold in complex with a human 10E8 NGS precursor (10E8-NGS-03)
+8U08	XRAY	1.98	homo sapiens	inferred germline	accept		Crystal structure of 10E8-GT11 scaffold in complex with a human 10E8 inferred germline (10E8-iGL1)
+8VEF	ELECTRON_MICROSCOPY	3.04	homo sapiens	UCA	accept		Cryo-EM structure of antibody T5-1E08 UCA (unmutated common ancestor) in complex with stabilized H1N1 Influenza Hemagglutinin Trimer (A/Kiev/1/57)
+9AZR	XRAY	2.3	homo sapiens	UCA	accept		Lineage 860 UCA Fab bound to A/Massachusetts/1/1990 hemagglutinin head
+9CF6	XRAY	2.7	homo sapiens	Germline	false_positive	germline-targeting immunogen eODgt8 with vaccine-elicited mature Fab	Germline-targeting HIV-1 gp120 engineered outer domain eODgt8 in complex with Fab eOD-CL02.1
+9CF7	XRAY	3.55	homo sapiens	Germline	false_positive	same (eOD-PL01.1)	Germline-targeting HIV-1 gp120 engineered outer domain eODgt8 in complex with Fab eOD-PL01.1
+9CFA	XRAY	3.06	homo sapiens	Germline	false_positive	same (eOD-CL04.1)	Germline-targeting HIV-1 gp120 engineered outer domain eODgt8 in complex with Fab eOD-CL04.1
+9DHW	ELECTRON_MICROSCOPY	3.35	homo sapiens	iGL	accept	CH01 iGL + 35O22	Q23.MD39 in Complex with Fabs from antibodies CH01 iGL and 35O22
+9O4P	ELECTRON_MICROSCOPY	2.55	homo sapiens	-GL	accept		Cryo-EM structure of AF9C-GL Fab in complex with influenza virus neuraminidase from A/California/07/2009 (H1N1)
+9O4Q	ELECTRON_MICROSCOPY	2.76	homo sapiens	-GL	accept		Cryo-EM structure of Z1A11-GL Fab in complex with influenza virus neuraminidase from A/California/07/2009 (H1N1)
+9OAO	XRAY	2.58	homo sapiens	germline	false_positive	germline-targeting immunogen with trial-elicited mature Fab	Crystal structure of antibody Fab G001-0087 from IAVI G001 human trial in complex with a germline-targeting gp120 engineered outer domain eOD-GT8-mingly
+9OAP	XRAY	2.8	homo sapiens	germline	false_positive	same	Crystal structure of antibody Fab G001-58 from IAVI G001 human trial in complex with a germline-targeting gp120 engineered outer domain eOD-GT8-mingly
+9OAQ	XRAY	2.54	homo sapiens	germline	false_positive	same	Crystal structure of antibody Fab G001-59 from IAVI G001 human trial in complex with a germline-targeting gp120 engineered outer domain eOD-GT8-mingly-N276
+9OAR	XRAY	1.94	homo sapiens	germline	false_positive	same	Crystal structure of antibody Fab G001-179 from IAVI G001 human trial in complex with a germline-targeting gp120 engineered outer domain eOD-GT8-mingly
+9OAS	XRAY	2.79	homo sapiens	germline	false_positive	same	Crystal structure of antibody Fab G001-14 from IAVI G001 human trial in complex with a germline-targeting gp120 engineered outer domain eOD-GT8-mingly-N276
+9YIH	ELECTRON_MICROSCOPY	4.2	macaca mulatta	UCA	accept		V634-136 UCA Fab in complex with HIV-1 Env del4-3fill SOSIP
+9YY0	XRAY	1.34	homo sapiens	germline	accept		IGHV4-34 germline-reverted antibody pre166

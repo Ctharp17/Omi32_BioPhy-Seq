@@ -1,0 +1,7 @@
+antibodies 6280
+role germline: antibodies 39, pair rows 118
+role mature_lineage: antibodies 22, pair rows 117
+role background: antibodies 281, pair rows 1110
+entries 1044, to fetch 12
+background by CDR-H2 length: {7: 55, 8: 199, 9: 10, 10: 17}
+germline by species: {'human': 24, 'mouse': 14, 'macaque': 1}, intermediates 3, lineage mature members 22

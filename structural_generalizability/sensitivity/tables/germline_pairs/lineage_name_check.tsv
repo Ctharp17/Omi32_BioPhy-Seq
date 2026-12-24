@@ -1,0 +1,89 @@
+lineage	ab	entries	n_unbound	n_bound	germline	vh_gene	vl_gene	cdrH3_len	title
+CAP256	G00610	4OCW	1	0	False	IGHV3-30	IGLV1-51	38	Crystal structure of human Fab CAP256-VRC26.06, a potent V1V2-directed HIV-1 neutralizing 
+CAP256	G01463	8FIS	0	3	False	IGHV3-3		17	Structure of Bispecific CAP256V2LS-J3 Fab in complex with BG505 DS-SOSIP.664
+CAP256	G02145	4ORG	1	0	False	IGHV3-30	IGLV1-51	37	Crystal structure of human Fab CAP256-VRC26.04, a potent V1V2-directed HIV-1 neutralizing 
+CAP256	G02190	4OD3	1	0	False	IGHV3-30	IGLV1-51	37	Crystal structure of human Fab CAP256-VRC26.07, a potent V1V2-directed HIV-1 neutralizing 
+CAP256	G02195	5ESV	1	0	False	IGHV3-20	IGKV3-20	26	Crystal Structure of Broadly Neutralizing Antibody CH03, Isolated from Donor CH0219, in Co
+CAP256	G02209	7LY9	2	1	False	IGHV3-43	IGLV3-21	23	Cryo-EM structure of 2909 Fab in complex with 3BNC117 Fab and CAP256.wk34.c80 SOSIP.RnS2 N
+CAP256	G02525	4OCR	1	0	False	IGHV3-30-3	IGLV1-51	37	Crystal structure of human Fab CAP256-VRC26.01, a potent V1V2-directed HIV-1 neutralizing 
+CAP256	G02661	4OCS	1	0	False	IGHV3-30	IGLV1-51	37	Crystal structure of human Fab CAP256-VRC26.10, a potent V1V2-directed HIV-1 neutralizing 
+CAP256	G02724	6VZI	0	16	False	IGHV1-18	IGLV2-14	16	Crystal Structure of HIV-1 CAP256 RnS-3mut-2G-SOSIP.664 Prefusion Env Trimer in Complex wi
+CAP256	G03367	7LY9	0	15	False	IGHV1-2	IGKV1-33	12	Cryo-EM structure of 2909 Fab in complex with 3BNC117 Fab and CAP256.wk34.c80 SOSIP.RnS2 N
+CAP256	G03716	8TNI	0	2	False	IGHV3-64		17	Cryo-EM structure of HIV-1 Env BG505 DS-SOSIP in complex with broadly neutralizing bi-spec
+CAP256	G03942	6VZI	0	16	False	IGHV4-4	IGLV3-21	26	Crystal Structure of HIV-1 CAP256 RnS-3mut-2G-SOSIP.664 Prefusion Env Trimer in Complex wi
+CAP256	G04097	9BTH	0	1	False	IGHV4S16	IGKV2-104	23	Rhesus Fab 42056-a.01 in complex with CAP256SU.wk34 RnS SOSIP Env
+CAP256	G05149	4ODH	1	0	True	IGHV3-30	IGLV1-51	37	Crystal structure of human Fab CAP256-VRC26.UCA, a potent V1V2-directed HIV-1 neutralizing
+CAP256	G05201	8FIS,8TNI	0	2	False	IGHV3-30	IGLV1-51	38	Structure of Bispecific CAP256V2LS-J3 Fab in complex with BG505 DS-SOSIP.664
+CAP256	G05202	5DT1,6VTT	1	1	False	IGHV3-30	IGLV1-51	38	Crystal structure of human Fab CAP256-VRC26.25, a potent V1V2-directed HIV-1 broadly neutr
+CAP256	G06236	4OD1	1	0	False	IGHV3-30	IGLV1-51	37	Crystal structure of human Fab CAP256-VRC26.03, a potent V1V2-directed HIV-1 neutralizing 
+CH103	G03966	4QHK	1	0	True	IGHV4-59	IGLV3-1	15	UCA (unbound) from CH103 Lineage
+CH103	G04072	4QHL,6VPY	2	0	False	IGHV4-61	IGLV3-1	15	I3.2 (unbound) from CH103 Lineage
+CH103	G04073	4QHM	1	0	False	IGHV4-61	IGLV3-1	15	I3.1 (unbound) from CH103 Lineage
+CH103	G04105	4JAM,4JAN,9D7H,9D7I,9D7O,9D7P	1	5	False	IGHV4-61	IGLV3-1	15	Crystal structure of broadly neutralizing anti-hiv-1 antibody ch103
+CH103	G04106	4QHN	1	0	False	IGHV4-61	IGLV3-1	15	I2 (unbound) from CH103 Lineage
+CH65-CH67	G02299	4WUK	1	1	False	IGHV1-2	IGLV3-21	19	Crystal structure of apo CH65 Fab
+CH65-CH67	G05417	6DLA	1	0	False	IGHV1-2	IGLV3-21	19	Crystal structures of an influenza A hemagglutinin antibody Fab CH65:7969d2
+CH65-CH67	G05418	6DLB	1	0	False	IGHV1-2	IGLV3-21	19	Crystal Structure of an influenza A hemagglutinin antibody Fab CH65:1203d4 chimera
+CH65-CH67	G05423	4HK3,8EKH	2	0	False	IGHV1-2	IGLV3-21	19	I2 Fab (unbound) from CH65-CH67 Lineage
+CH65-CH67	G05477	4HK0,8EK6	2	1	True	IGHV1-2	IGLV3-21	19	UCA Fab (unbound) from CH65-CH67 Lineage
+CH65-CH67	G05818	4HKB,4HKX,9AZT,9AZV	1	3	False	IGHV1-2	IGLV3-21	19	CH67 Fab (unbound) from the CH65-67 Lineage
+CH65-CH67	G05819	6DL8	1	0	False	IGHV1-2	IGLV3-21	19	Crystal Structure of an influenza A hemagglutinin antibody Fab variant CH67:1203d4 chimera
+DH270	G00586	8DOW	1	2	False	IGHV3-74	IGKV2-65	18	Cryo-EM structure of HIV-1 Env(CH848 10.17 DS.SOSIP_DT) in complex with DH1030.1 Fab
+DH270	G02226	8SB3	0	1	False	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.2-CH848.10.17
+DH270	G02280	8SAU	0	1	False	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.4-CH848.10.17
+DH270	G02679	7L6M,7LUA	2	0	False	IGHV1-2	IGKV2-72	13	Cryo-EM structure of DH898.1 Fab-dimer from local refinement of the Fab-dimer bound near t
+DH270	G05305	5TPL,6CBJ,8SAY	2	1	False	IGHV1-2	IGLV2-14	20	Crystal Structure of DH270.3 (unliganded) from the DH270 Broadly Neutralizing N332-glycan 
+DH270	G05314	8SB1	0	1	False	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.I3-CH848.10.17
+DH270	G05317	5U0U,8SB4	1	1	False	IGHV1-2	IGLV2-23	20	Crystal Structure of DH270.1 (unliganded, single-chain Fv) from the DH270 Broadly Neutrali
+DH270	G05322	8SB5	0	1	False	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.I1.6-CH848.10.17
+DH270	G05323	8SB2	0	1	False	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.I2-CH848.10.17
+DH270	G05365	5TRP	1	0	False	IGHV1-2	IGKV2-58	17	Crystal Structure of the Unliganded DH270 Cooperating Lineage Member DH272
+DH270	G05393	8DTO,8DY6	0	2	False	IGHV1-2	IGLV2-23	20	Vaccine elicited Antibody MU89 bound to CH848.D949.10.17_N133D_N138T.DS.SOSIP.664 HIV-1 En
+DH270	G05422	8SB0	0	1	False	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.I4.6-CH848.10.17
+DH270	G05424	6UM7	0	1	False	IGHV1-2	IGLV2-23	20	Cryo-EM structure of vaccine-elicited HIV-1 neutralizing antibody DH270.mu1 in complex wit
+DH270	G05425	8SAZ	0	1	False	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.I5.6-CH848.10.17
+DH270	G05463	9AUI	0	1	True	IGHV1-2	IGLV2-23	20	Cryo-EM structure of CH848.d949.10.17.GS-DH270.UCA4
+DH270	G05464	5U15,6UM5,8SAX,9AUH	1	3	True	IGHV1-2	IGLV2-23	20	Crystal Structure of DH270.UCA3 (unliganded) from the DH270 Broadly Neutralizing N332-glyc
+DH270	G05473	5U0R	1	0	True	IGHV1-2	IGLV2-23	20	Crystal Structure of DH270.UCA1 (unliganded) from the DH270 Broadly Neutralizing N332-glyc
+DH270	G05482	8SAW,9AUG	0	2	True	IGHV1-2	IGLV2-23	20	CryoEM structure of DH270.UCA.G57R-CH848.10.17DT
+DH270	G05791	5TPP,8SAS	1	1	False	IGHV1-2	IGLV2-23	20	Crystal Structure of DH270.5 (unliganded) from the DH270 Broadly Neutralizing N332-glycan 
+DH270	G05842	5TQA,6CBP,6UM6,8SAQ,8SAR,8VGV	1	5	False	IGHV1-2	IGLV2-23	20	Crystal Structure of DH270.6 (unliganded) from the DH270 Broadly Neutralizing N332-Glycan 
+DH270	G05896	8SAL,8SAN,8SAT,8SAV,8VGW	1	16	False	IGHV1-18	IGKV3-20	14	CryoEM structure of VRC01-CH848.0358.80
+PGT121	G00183	9Q09	0	1	False	IGHV3-48	IGLV5-62	15	Cryo-EM structure of PGT121 Fab and Rhesus macaque Ab76 Fab in complex with HIV-1 Env trim
+PGT121	G01242	6MPG	0	1	False	IGHV3-23	IGKV4-1	11	Cryo-EM structure at 3.2 A resolution of HIV-1 fusion peptide-directed antibody, A12V163-b
+PGT121	G02245	6OSY	0	2	False	IGHV4S16	IGKV1-33	15	Cryo-EM structure of vaccine-elicited antibody 0PV-a.01 in complex with HIV-1 Env BG505 DS
+PGT121	G02272	6VLR	1	1	False	IGHV5-51	IGKV2-65	16	BG505 SOSIP.v5.2 in complex with rhesus macaque Fab RM20E1 and PGT122 Fab
+PGT121	G02546	6B0N	1	1	False	IGHV1-2	IGLV2-14	13	Crystal structure of the cleavage-independent prefusion HIV Env glycoprotein trimer of the
+PGT121	G02582	7UOJ	0	2	False	IGHV1-2	IGLV2-11	13	The CryoEM structure of N49-P9.6-FR3 and PGT121 Fabs in complex with BG505 SOSIP.664
+PGT121	G02708	5I8H	1	9	False	IGHV1-2	IGKV1-9	15	Crystal Structure of HIV-1 BG505 SOSIP.664 Prefusion Env Trimer in Complex with V3 Loop-ta
+PGT121	G02721	4TVP,5CEZ,5FYJ,5FYK,5FYL,5T3S,5U7M,5U7O,5UM8,5UTF,5UTY,5WDU,6CE0,6DE7,6IEQ,6MCO,6MDT,7KMD,8D4R	1	33	False	IGHV1-18	IGLV2-14	16	Crystal Structure of the HIV-1 BG505 SOSIP.664 Env Trimer Ectodomain, Comprising Atomic-Le
+PGT121	G02724	8TGO	0	16	False	IGHV1-18	IGLV2-14	16	Crystal structure of the BG505 triple tandem trimer gp140 HIV-1 Env in complex with PGT124
+PGT121	G02848	4JY6	1	0	False	IGHV4-4	IGLV3-21	26	Crystal structure of human Fab PGT123, a broadly reactive and potent HIV-1 neutralizing an
+PGT121	G02909	9Q3S	0	1	False	IGHV4-169	IGLV7-76	14	Cryo-EM structure of PGT121 Fab and Rhesus macaque Ab4 Fab in complex with HIV-1 Env trime
+PGT121	G02983	8D50	0	1	False	IGHV1-18	IGLV2-14	16	Crystal Structure of Mosaic HIV-1 Envelope (MosM3.1) in Complex with antibodies PGT124 and
+PGT121	G02996	4FQ1,4FQC,4JY4,7UOJ,9NBY,9Q09,9Q3S,9Q3X,9Y9V,9YQO	3	7	False	IGHV4-4	IGLV3-21	26	Crystal Structure of PGT121 Fab
+PGT121	G03126	4JY5,4NCO,4TVP,5D9Q,5FYJ,5FYK,5FYL,5I8H,5U7M,5U7O,5UTF,5UTY,5WDU,6B0N,6CDE,6CDI,6CUE,6CUF,6DE7,6MPG,6MPH,6N1V,6N1W,6NF2,6OSY,6OT1,6VLR,7LX2,7LX3,7LXM,7LXN,9BER,9BF6,9OGT,9OGU	1	36	False	IGHV4-59	IGLV3-21	26	Crystal structure of human Fab PGT122, a broadly reactive and potent HIV-1 neutralizing an
+PGT121	G03367	9OGT,9OGU	0	15	False	IGHV1-2	IGKV1-33	12	HIV-1 Env BG505 SOSIP.664-His in complex with PGT122 and 3BNC117 Fabs
+PGT121	G03368	6CDI	0	4	False	IGHV1-15	IGKV1-117	11	Cryo-EM structure at 3.6 A resolution of vaccine-elicited antibody vFP16.02 in complex wit
+PGT121	G03854	9Q3X	0	1	False	IGHV4-106	IGKV1-39	7	The CryoEM structure of Rhesus macaque 1G3 and PGT121 Fabs in complex with BG505 SOSIP.664
+PGT121	G03886	6N1V	0	2	False	IGHV4-106	IGLV1-85	14	Cryo-EM structure at 4.0 A resolution of vaccine-elicited antibody A12V163-a.01 in complex
+PGT121	G03892	5CEX	1	0	True	IGHV4-59	IGLV3-21	26	Crystal Structure of Fab 32H+109L, a putative precursor of the PGT121 family of potent HIV
+PGT121	G03901	9Y9V	0	1	False	IGHV4-106	IGKV1-33	7	THE CRYOEM STRUCTURE OF RHESUS MACAQUE 1A8 AND PGT121 FABS IN COMPLEX WITH BG505 SOSIP.664
+PGT121	G03942	5CEZ	0	16	False	IGHV4-4	IGLV3-21	26	Crystal Structure of the BG505 SOSIP gp140 HIV-1 Env trimer in Complex with an early putat
+PGT121	G03963	4NPY	1	0	True	IGHV4-59	IGLV3-21	26	Crystal structure of germline Fab PGT121, a putative precursor of the broadly reactive and
+PGT121	G03964	4FQQ	1	0	True	IGHV4-59	IGLV3-21	26	Crystal Structure of Germline Antibody PGT121-GL Fab
+PGT121	G04002	5CEY	1	0	True	IGHV4-4	IGLV3-21	26	Crystal Structure of Fab 9H+3L, a putative precursor of the PGT121 family of potent HIV-1 
+PGT121	G04085	4R26,4R2G,5T3S,5UM8,6CE0,6IEQ,6MCO,6MDT,7KMD,8D4R,8D50,8D53,8E1P,8TGO	1	13	False	IGHV4-4	IGLV3-21	26	Crystal structure of human Fab PGT124, a broadly neutralizing and potent HIV-1 neutralizin
+PGT121	G04104	6OT1	0	2	False	IGHV4-4	IGKV2-72	14	Cryo-EM structure of vaccine-elicited antibody 0PV-b.01 in complex with HIV-1 Env BG505 DS
+PGT121	G04234	6CDE	0	2	False	IGHV1-15	IGKV1-117	11	Cryo-EM structure at 3.8 A resolution of vaccine-elicited antibody vFP20.01 in complex wit
+PGT121	G04315	6CUE	0	2	False	IGHV1-15	IGKV1-117	11	Cryo-EM structure at 4.0 A resolution of vaccine-elicited antibody vFP7.04 in complex with
+PGT121	G04468	6CUF	0	2	False	IGHV1-15	IGKV1-117	11	Cryo-EM structure at 4.2 A resolution of vaccine-elicited antibody vFP1.01 in complex with
+PGT121	G04518	6N1W	0	2	False	IGHV4S13	IGKV1-16	19	Cryo-EM structure at 4.2 A resolution of vaccine-elicited antibody DFPH-a.15 in complex wi
+PGT121	G05236	6MPH	0	2	False	IGHV4-65	IGKV2-64	10	Cryo-EM structure at 3.8 A resolution of HIV-1 fusion peptide-directed antibody, DF1W-a.01
+PGT121	G05240	6NF2	0	2	False	IGHV4S16	IGKV2-90	17	Cryo-EM structure of vaccine-elicited antibody 0PV-c.01 in complex with HIV-1 Env BG505 DS
+PGT121	G05311	9NBY	0	6	False	IGHV1-2	IGLV2-23	21	AMC008 v4.2 SOSIP Env trimer in complex with PGT121, VRC01 and 3BC315 Fabs
+PGT121	G05470	8E1P	0	1	True	IGHV1-2	IGLV2-14	15	Crystal structure of BG505 SOSIP.v4.1-GT1.2 trimer in complex with gl-PGV20 and PGT124 Fab
+PGT121	G05845	6CDE,6CDI,6CUE,6CUF,6MPG,6MPH,6N1V,6N1W,6NF2,6OSY,6OT1	1	15	False	IGHV1-2	IGKV3-20	16	Cryo-EM structure at 3.8 A resolution of vaccine-elicited antibody vFP20.01 in complex wit
+PGT121	G05896	9NBY,9YQO	1	16	False	IGHV1-18	IGKV3-20	14	AMC008 v4.2 SOSIP Env trimer in complex with PGT121, VRC01 and 3BC315 Fabs
+PGT121	G05898	5FYJ,5FYK	0	2	False	IGHV1-18	IGKV3-20	14	Crystal Structure at 3.4 A Resolution of Fully Glycosylated HIV-1 Clade G X1193.c1 SOSIP.6
+PGT121	G06008	5D9Q,5WDU	1	3	False	IGHV1-18	IGKV3-20	18	Crystal Structure of the BG505 SOSIP gp140 HIV-1 Env trimer in Complex with the Broadly Ne

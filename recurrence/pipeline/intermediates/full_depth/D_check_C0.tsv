@@ -1,0 +1,7 @@
+chain	scope	rows	max_abs_diff	only_one_side
+HC	broad	662	0	0
+HC	family	416	0	0
+HC	germline	116	0	0
+LC	broad	459	0	0
+LC	family	60	0	0
+LC	germline	40	0	0

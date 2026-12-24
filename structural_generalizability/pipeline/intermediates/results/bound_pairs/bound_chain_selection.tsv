@@ -1,0 +1,677 @@
+label	entry	Hchain	Lchain	antigen_chain	route	resolved_chain	n_modeled	domain_types	n_domain_residues	v_gene_modeled	vh_identity	n_aligned_to_vh	status	reason	n_fit_positions	window_missing	flags	fails	numbering_status	hcdr2_contact_4A	hcdr2_min_dist	n_antigen_chains
+1AXS_B	1AXS	B	A	G|N	author_id	B	221	H	120.0	IGHV1-69	1.0	120.0	accepted		76.0				pass			0
+1AXS_H	1AXS	H	L	D|M	author_id	H	221	H	120.0	IGHV1-69	1.0	120.0	accepted		76.0				pass			0
+1DEE_D	1DEE	D	C	G	author_id	D	223	H	121.0	IGHV3-30	1.0	121.0	accepted		76.0				pass	True	2.46	1
+1DEE_F	1DEE	F	E	H	author_id	F	223	H	121.0	IGHV3-30	1.0	121.0	accepted		76.0				pass	True	2.76	1
+1HEZ_B	1HEZ	B	A	F	author_id	B	207	H	121.0	IGHV3-30	1.0	121.0	accepted		76.0				pass			0
+1HEZ_D	1HEZ	D	C	G	author_id	D	213	H	121.0	IGHV3-30	1.0	121.0	accepted		76.0				pass			0
+7N08_A	7N08	A	B	E	author_id	A	234	H	126.0	IGHV3-9	1.0	126.0	accepted		76.0				pass	True	2.78	1
+7N08_C	7N08	C	D	G	author_id	C	232	H	125.0	IGHV3-9	1.0	125.0	accepted		75.0				pass	True	2.76	1
+7N08_H	7N08	H	L	F	author_id	H	233	H	125.0	IGHV3-9	1.0	125.0	accepted		75.0				pass	True	2.76	1
+1GAF_H	1GAF	H	L	A	author_id	H	217	H	114.0	IGHV1-3	1.0	114.0	accepted		76.0				pass			0
+1N0X_H	1N0X	H	L	D|E|G|P|R	author_id	H	222	H	127.0	IGHV1-3	1.0	127.0	accepted		76.0				pass	True	2.83	2
+1N0X_K	1N0X	K	M	I|N|P|R	author_id	K	224	H	127.0	IGHV1-3	1.0	127.0	accepted		76.0				pass	True	2.8	2
+2NY7_H	2NY7	H	L	G|K	author_id	H	230	H	127.0	IGHV1-3	1.0	127.0	accepted		76.0				pass	True	3.05	1
+3RU8_H	3RU8	H	L	A|X	author_id	H	225	H	127.0	IGHV1-3	1.0	127.0	accepted		76.0				pass	True	2.89	1
+1JPS_H	1JPS	H	L	T	author_id	H	213	H	117.0	IGHV3-66	1.0	117.0	accepted		76.0				pass	True	2.63	1
+3IU3_A	3IU3	A	B	G|K	author_id	A	215	H	115.0	IGHV1-3	1.0	115.0	accepted		74.0				pass	True	3.25	2
+3IU3_C	3IU3	C	D	F|J	author_id	C	215	H	115.0	IGHV1-3	1.0	115.0	accepted		74.0				pass	True	3.19	2
+3IU3_H	3IU3	H	L	E|I	author_id	H	215	H	115.0	IGHV1-3	1.0	115.0	accepted		74.0				pass	True	2.73	2
+2B4C_H	2B4C	H	L	F|G|J|O	author_id	H	233	H	129.0	IGHV1-69	1.0	129.0	accepted		74.0				pass	True	3.29	1
+3JWD_H	3JWD	H	L	A	author_id	H	220	H	119.0	IGHV1-69-2	1.0	119.0	accepted		76.0				pass	True	2.84	1
+3JWD_P	3JWD	P	O	B	author_id	P	219	H	119.0	IGHV1-69-2	1.0	119.0	accepted		76.0				pass	True	2.77	1
+4DVR_H	4DVR	H	L	G	author_id	H	219	H	119.0	IGHV1-69-2	1.0	119.0	accepted		76.0				pass	True	2.76	1
+1GC1_H	1GC1	H	L	G	author_id	H	229	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	2.64	1
+1RZJ_H	1RZJ	H	L	G	author_id	H	229	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.7	1
+1RZK_H	1RZK	H	L	G	author_id	H	229	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.38	1
+1YYL_H	1YYL	H	L	G	author_id	H	229	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.54	1
+1YYL_R	1YYL	R	Q	P	author_id	R	229	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.36	1
+1YYM_H	1YYM	H	L	G	author_id	H	229	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.7	1
+1YYM_R	1YYM	R	Q	P	author_id	R	229	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.41	1
+2I5Y_H	2I5Y	H	L	G	author_id	H	224	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.47	1
+2I5Y_R	2I5Y	R	Q	P	author_id	R	223	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.55	1
+2I60_H	2I60	H	L	G	author_id	H	221	H	127.0	IGHV1-69	1.0	127.0	accepted		75.0				pass	True	3.74	1
+2I60_R	2I60	R	Q	P	author_id	R	222	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.51	1
+2NXY_D	2NXY	D	C	A|T	author_id	D	227	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.55	1
+2NXZ_D	2NXZ	D	C	A|E|U	author_id	D	222	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.6	2
+2NY0_D	2NY0	D	C	A	author_id	D	222	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.55	1
+2NY1_D	2NY1	D	C	A|E	author_id	D	223	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.51	2
+2NY2_D	2NY2	D	C	A|E|R	author_id	D	221	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.38	2
+2NY3_D	2NY3	D	C	A|E	author_id	D	223	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.64	2
+2NY4_D	2NY4	D	C	A|E	author_id	D	222	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.57	2
+2NY5_H	2NY5	H	L	A|G	author_id	H	221	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.74	2
+2NY6_D	2NY6	D	C	A|E	author_id	D	222	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.45	2
+4JM2_D	4JM2	D	C	E|J	author_id	D	220	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.66	1
+6OPO_H	6OPO	H	L	A	author_id	H	127	H	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	True	3.75	1
+6OPO_I	6OPO	I	E	D	author_id	I	127	H	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	True	3.75	1
+6OPO_O	6OPO	O	K	J	author_id	O	127	H	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	True	3.75	1
+9CF5_H	9CF5	H	G	E	author_id	H	128	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.47	1
+9CF5_J	9CF5	J	I	C	author_id	J	128	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.39	1
+9CF5_L	9CF5	L	K	A|X	author_id	L	128	H	128.0	IGHV1-69	1.0	128.0	accepted		76.0				pass	True	3.3	2
+2DD8_H	2DD8	H	L	S	author_id	H	220	H	117.0	IGHV1-69	1.0	117.0	accepted		75.0				pass	True	3.01	1
+1AJ7_H	1AJ7	H	L	A	author_id	H	217	H	114.0	IGHV1-3	1.0	114.0	accepted		76.0				pass			0
+4HJJ_H2	4HJJ	H2	L2	A	fallback_sequence	H	341	H,H					excluded	not exactly one H domain (domains: ['H', 'H'])								0
+5OTJ_B	5OTJ	B	A	D	author_id	B	222	H	121.0	IGHV1-3	1.0	121.0	accepted		76.0				pass	True	3.25	1
+5OTJ_H	5OTJ	H	L	C	author_id	H	222	H	121.0	IGHV1-3	1.0	121.0	accepted		76.0				pass	True	2.96	1
+8OJT_H	8OJT	H	L	A|C|D|I|M|N|O	author_id	H	224	H	120.0	IGHV1-3	1.0	120.0	accepted		75.0				pass			0
+8OJU_H	8OJU	H	L	B|D|E|G|I|K	author_id	H	222	H	120.0	IGHV1-3	1.0	120.0	accepted		75.0				pass			0
+8OJV_H	8OJV	H	L	B|E|F|I|M|O	author_id	H	223	H	120.0	IGHV1-3	1.0	120.0	accepted		75.0				pass			0
+8Q6K_H	8Q6K	H	L	B|M|P	author_id	H	224	H	120.0	IGHV1-3	1.0	120.0	accepted		75.0				pass			0
+1Y0L_B	1Y0L	B	A	G	author_id	B	226	H	123.0	IGHV3-48	1.0	123.0	accepted		76.0				pass			0
+1Y0L_D	1Y0L	D	C	K	author_id	D	226	H	123.0	IGHV3-48	1.0	123.0	accepted		76.0				pass			0
+1Y0L_F	1Y0L	F	E	M	author_id	F	226	H	123.0	IGHV3-48	1.0	123.0	accepted		76.0				pass			0
+1Y0L_H	1Y0L	H	L	J	author_id	H	226	H	123.0	IGHV3-48	1.0	123.0	accepted		76.0				pass			0
+4I2X_B	4I2X	B	A	E	author_id	B	229	H	119.0	IGHV1-3	1.0	119.0	accepted		76.0				pass	True	2.97	1
+4I2X_D	4I2X	D	C	F	author_id	D	219	H	119.0	IGHV1-3	1.0	119.0	accepted		76.0				pass	True	2.91	1
+3EOA_B	3EOA	B	A	J	author_id	B	215	H	121.0	IGHV3-23	1.0	121.0	accepted		76.0				pass	True	2.63	1
+3EOA_H	3EOA	H	L	I	author_id	H	215	H	121.0	IGHV3-23	1.0	121.0	accepted		76.0				pass	True	2.72	1
+3EYF_B	3EYF	B	A	E	author_id	B	218	H	125.0	IGHV3-30	1.0	125.0	accepted		76.0				pass	True	2.61	1
+3EYF_D	3EYF	D	C	F	author_id	D	211	H	125.0	IGHV3-30	1.0	125.0	accepted		76.0				pass	True	2.96	1
+3G6D_H	3G6D	H	L	A	author_id	H	223	H	122.0	IGHV3-30	1.0	122.0	accepted		76.0				pass	True	3.91	1
+3GJF_H	3GJF	H	L	A|C	author_id	H	220	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	3.12	2
+3GJF_M	3GJF	M	K	D|F	author_id	M	220	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	3.32	2
+3HI6_H	3HI6	H	L	A|C|G	author_id	H	213	H	120.0	IGHV3-23	1.0	120.0	accepted		76.0				pass	True	2.26	1
+3HI6_X	3HI6	X	Y	B|D|I	author_id	X	217	H	120.0	IGHV3-23	1.0	120.0	accepted		76.0				pass	True	3.35	1
+3HMX_H	3HMX	H	L	A	author_id	H	217	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	False	4.02	1
+3LQA_H	3LQA	H	L	C|G	author_id	H	225	H	125.0	IGHV1-24	1.0	125.0	accepted		76.0				pass	True	2.39	2
+4DQO_H	4DQO	H	L	A|B|C	author_id	H	238	H	135.0	IGHV3-30	1.0	135.0	accepted		75.0				pass	True	3.08	3
+5W3P_H	5W3P	H	L	A|B|D|E|F|G|P	author_id	H	214	H	118.0	IGHV1-69	1.0	118.0	accepted		75.0				pass	False	6.39	1
+3MLR_H	3MLR	H	L	P	author_id	H	226	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.68	1
+3MLS_H	3MLS	H	L	P	author_id	H	226	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.81	1
+3MLS_I	3MLS	I	M	Q	author_id	I	226	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.68	1
+3MLS_J	3MLS	J	N	R	author_id	J	226	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.57	1
+3MLS_K	3MLS	K	O	S	author_id	K	224	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.57	1
+3MLT_B	3MLT	B	A	C	author_id	B	219	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	3.05	1
+3MLT_H	3MLT	H	L	P	author_id	H	215	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.48	1
+3MLU_H	3MLU	H	L	P	author_id	H	220	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.59	1
+3MLV_H	3MLV	H	L	P	author_id	H	221	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.51	1
+3MLV_N	3MLV	N	M	Q	author_id	N	221	H	124.0	IGHV5-51	1.0	124.0	accepted		76.0				pass	True	2.7	1
+3NFP_A	3NFP	A	B	K	author_id	A	213	H	116.0	IGHV1-46	1.0	116.0	accepted		76.0				pass	True	2.91	1
+3NFP_H	3NFP	H	L	I	author_id	H	214	H	116.0	IGHV1-46	1.0	116.0	accepted		76.0				pass	True	3.26	1
+6W4M_H	6W4M	H	L	G	author_id	H	224	H	129.0	IGHV1-69	1.0	129.0	accepted		75.0				pass	True	3.73	1
+3TNN_H	3TNN	H	L	G|J	author_id	H	211	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass			0
+4H8W_H	4H8W	H	L	G	author_id	H	212	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	2.81	1
+5W4L_F	5W4L	F	I	A	author_id	F	212	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	2.67	1
+5W4L_H	5W4L	H	L	G	author_id	H	212	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	2.58	1
+3W9E_A	3W9E	A	B	C	author_id	A	215	H	122.0	IGHV1-69	1.0	122.0	accepted		76.0				pass	True	3.34	1
+4BUH_A1	4BUH	A1	A2	G|H	fallback_sequence	A	236	H,L	125.0	IGHV5-51	1.0	125.0	accepted		75.0				pass			0
+4DN4_H	4DN4	H	L	M	author_id	H	214	H	118.0	IGHV1-69	1.0	118.0	accepted		75.0				pass	True	3.24	1
+5XEZ_C	5XEZ	C	D	A	author_id	C	231	H	128.0	IGHV3-30	1.0	128.0	accepted		76.0				pass	True	3.44	1
+5XEZ_H	5XEZ	H	L	B	author_id	H	231	H	128.0	IGHV3-30	1.0	128.0	accepted		76.0				pass	True	3.33	1
+5XF1_C	5XF1	C	D	A|E	author_id	C	231	H	128.0	IGHV3-30	1.0	128.0	accepted		76.0				pass	True	3.17	2
+5XF1_H	5XF1	H	L	B	author_id	H	231	H	128.0	IGHV3-30	1.0	128.0	accepted		76.0				pass	True	2.74	1
+4FQH_H	4FQH	H	L	D|F|I|K	author_id	H	222	H	120.0	IGHV1-69	1.0	120.0	accepted		75.0				pass			0
+4FQI_H	4FQI	H	L	A|B|O|P|T	author_id	H	215	H	121.0	IGHV1-69	1.0	121.0	accepted		76.0				pass	True	3.21	2
+8UZP_A	8UZP	A	B	E	author_id	A	214	H	121.0	IGHV1-69	1.0	121.0	accepted		76.0				pass	True	2.76	1
+8UZP_H	8UZP	H	L	M	author_id	H	214	H	121.0	IGHV1-69	1.0	121.0	accepted		76.0				pass	True	2.56	1
+9DWE_H	9DWE	H	L	AA|C	author_id	H	120	H	120.0	IGHV1-69	1.0	120.0	accepted		76.0				pass	True	3.16	1
+9DWE_I	9DWE	I	M	B	author_id	I	120	H	120.0	IGHV1-69	1.0	120.0	accepted		76.0				pass	True	3.15	1
+9DWE_J	9DWE	J	N	A	author_id	J	120	H	120.0	IGHV1-69	1.0	120.0	accepted		76.0				pass	True	3.15	1
+9J5L_C	9J5L	C	B	A|F	author_id	C	118	H	118.0	IGHV1-69	1.0	118.0	accepted		75.0				pass			0
+4GXU_M	4GXU	M	N	A|E	author_id	M	227	H	125.0	IGHV3-30	1.0	125.0	accepted		75.0				pass	True	2.31	2
+4GXU_O	4GXU	O	P	A|C	author_id	O	124	H	124.0	IGHV3-30	1.0	124.0	accepted		75.0				pass	True	2.48	2
+4GXU_Q	4GXU	Q	R	C|E	author_id	Q	227	H	125.0	IGHV3-30	1.0	125.0	accepted		75.0				pass	True	2.88	2
+4GXU_S	4GXU	S	T	G|I	author_id	S	124	H	124.0	IGHV3-30	1.0	124.0	accepted		75.0				pass	True	2.75	2
+4GXU_U	4GXU	U	V	I|K	author_id	U	124	H	124.0	IGHV3-30	1.0	124.0	accepted		75.0				pass	True	2.3	2
+4GXU_W	4GXU	W	X	K	author_id	W	124	H	124.0	IGHV3-30	1.0	124.0	accepted		75.0				pass	True	2.47	1
+4HHA_B	4HHA	B	A	D|E|F|P	author_id	B	226	H	125.0	IGHV3-30	1.0	125.0	accepted		76.0				pass	True	3.6	1
+4HIH_B	4HIH	B	A	E	author_id	B	203	H	120.0	IGHV3-30	1.0	120.0	accepted		76.0				pass			0
+4HIH_D	4HIH	D	C	F	author_id	D	203	H	120.0	IGHV3-30	1.0	120.0	accepted		76.0				pass			0
+4HII_B	4HII	B	A	E	author_id	B	203	H	120.0	IGHV3-30	1.0	120.0	accepted		76.0				pass	True	3.57	1
+4HII_D	4HII	D	C	F	author_id	D	203	H	120.0	IGHV3-30	1.0	120.0	accepted		76.0				pass	True	3.67	1
+4HIJ_B	4HIJ	B	A	E|G|H	author_id	B	203	H	119.0	IGHV3-30	1.0	119.0	accepted		75.0				pass	True	3.47	1
+4HIJ_D	4HIJ	D	C	F|I|J	author_id	D	202	H	119.0	IGHV3-30	1.0	119.0	accepted		75.0				pass	True	3.76	1
+9AZR_H	9AZR	H	L	E	author_id	H	227	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.93	1
+4HPO_H	4HPO	H	L	A|P	author_id	H	217	H	126.0	IGHV5-51	1.0	126.0	accepted		76.0				pass	True	2.79	2
+4IMK_B	4IMK	B	C	F	author_id	B	230	H	129.0	IGHV1-2	1.0	129.0	accepted		76.0				pass			0
+4JDV_H	4JDV	H	L	I	author_id	H	215	H	124.0	IGHV1-2	1.0	124.0	accepted		75.0				pass			0
+5IGX_H	5IGX	H	L	D|G	author_id	H	192	H	125.0	IGHV1-2	1.0	125.0	accepted		76.0				pass	True	2.72	1
+4JFX_H	4JFX	H	L	P	author_id	H	219	H	120.0	IGHV3-66	1.0	120.0	accepted		76.0				pass	True	2.86	1
+6S3D_A	6S3D	A	B	N	author_id	A	212	H	125.0	IGHV1-69	1.0	125.0	accepted		75.0				pass	True	3.75	1
+6S3D_C	6S3D	C	D	M	author_id	C	215	H	125.0	IGHV1-69	1.0	125.0	accepted		75.0				pass	True	3.77	1
+6S3D_E	6S3D	E	F	O	author_id	E	215	H	125.0	IGHV1-69	1.0	125.0	accepted		75.0				pass	True	3.76	1
+6S3D_H	6S3D	H	L	P	author_id	H	212	H	125.0	IGHV1-69	1.0	125.0	accepted		75.0				pass	True	3.9	1
+8KG5_D	8KG5	D	E	B|C	author_id	D	124	H	124.0	IGHV1-69	1.0	124.0	accepted		76.0				pass	True	3.76	2
+4JZN_I	4JZN	I	P	E|K	author_id	I	215	H	119.0	IGHV1-69	1.0	119.0	accepted		76.0				pass	True	3.5	1
+5ERW_A	5ERW	A	B	C	author_id	A	212	H	119.0	IGHV1-69	1.0	119.0	accepted		76.0				pass	True	3.5	1
+7LBE_H	7LBE	H	G	A	author_id	H	129	H	129.0	IGHV3-21	1.0	129.0	accepted		76.0				pass	False	5.86	1
+7LBF_H	7LBF	H	G	A	author_id	H	129	H	129.0	IGHV3-21	1.0	129.0	accepted		76.0				pass	False	5.92	1
+7LBG_H	7LBG	H	G	A	author_id	H	129	H	129.0	IGHV3-21	1.0	129.0	accepted		76.0				pass	False	6.05	1
+7T4R_J	7T4R	J	I	B	author_id	J	127	H	127.0	IGHV3-21	1.0	127.0	accepted		76.0				pass	False	4.59	1
+7T4R_S	7T4R	S	R	K	author_id	S	127	H	127.0	IGHV3-21	1.0	127.0	accepted		76.0				pass	False	4.49	1
+4M8Q_A	4M8Q	A	B	S	author_id	A	125	H	125.0	IGHV1-69	1.0	125.0	accepted		76.0				pass	True	3.21	1
+4M8Q_H	4M8Q	H	L	C	author_id	H	125	H	125.0	IGHV1-69	1.0	125.0	accepted		76.0				pass	True	3.07	1
+2OQJ_B	2OQJ	B	A	C	author_id	B	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.07	1
+2OQJ_E	2OQJ	E	D	F	author_id	E	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.4	1
+2OQJ_H	2OQJ	H	G	I	author_id	H	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.24	1
+2OQJ_K	2OQJ	K	J	L	author_id	K	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.44	1
+3OAU_H	3OAU	H	L	A|B	author_id	H	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	False	4.07	1
+3OAY_H	3OAY	H	L	B|D	author_id	H	217	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass			0
+3OAY_M	3OAY	M	K	C	author_id	M	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass			0
+3OAZ_H	3OAZ	H	L	A|AF|D|E|F|N	author_id	H	223	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass			0
+3OAZ_M	3OAZ	M	K	A|P|Q|T	author_id	M	214	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass			0
+3OB0_H	3OB0	H	L	A	author_id	H	220	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.9	1
+3OB0_M	3OB0	M	K	B	author_id	M	219	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.89	1
+4RBP_H	4RBP	H	L	A|N	author_id	H	220	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.81	1
+4RBP_M	4RBP	M	K	B|E|J	author_id	M	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	False	4.0	1
+6CXG_H	6CXG	H	L	A|B	author_id	H	219	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.46	2
+6CXG_M	6CXG	M	K	C|D	author_id	M	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.41	2
+6MNF_M	6MNF	M	K	A	author_id	M	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.98	1
+6MSY_H	6MSY	H	L	A|B|C|F	author_id	H	213	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.93	1
+6MU3_H	6MU3	H	L	A	author_id	H	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	False	4.07	1
+6MU3_M	6MU3	M	K	B	author_id	M	216	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.63	1
+6MUB_H	6MUB	H	L	A	author_id	H	225	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.2	1
+6MUB_M	6MUB	M	K	B	author_id	M	219	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.56	1
+6N2X_H	6N2X	H	L	A	author_id	H	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.42	1
+6N2X_M	6N2X	M	K	B	author_id	M	224	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.6	1
+6N35_H	6N35	H	L	A	author_id	H	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	False	4.09	1
+6N35_M	6N35	M	K	D	author_id	M	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass			0
+7L02_H	7L02	H	L	E|T	author_id	H	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.63	2
+7L02_M	7L02	M	K	A|E|F	author_id	M	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.69	3
+7L06_D	7L06	D	F	P|W	author_id	D	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.6	2
+7L06_G	7L06	G	E	B|W|X	author_id	G	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	3.11	3
+7L06_H	7L06	H	L	J|U	author_id	H	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.37	2
+7L06_M	7L06	M	K	A|J|N	author_id	M	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.79	3
+7L09_H	7L09	H	L	E|T	author_id	H	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.63	2
+7L09_M	7L09	M	K	A|E|F	author_id	M	218	H	123.0	IGHV3-21	1.0	123.0	accepted		76.0				pass	True	2.69	3
+4NRX_A	4NRX	A	B	C	author_id	A	229	H	130.0	IGHV5-51	1.0	130.0	accepted		76.0				pass	True	2.54	1
+4NRX_H	4NRX	H	L	P	author_id	H	231	H	130.0	IGHV5-51	1.0	130.0	accepted		76.0				pass	True	2.64	1
+6DCQ_H	6DCQ	H	L	A|B|F|r|s	author_id	H	132	H	132.0	IGHV3-30	1.0	132.0	accepted		75.0				pass	True	2.58	5
+6DCQ_M	6DCQ	M	N	D|E|F|f|g	author_id	M	135	H	134.0	IGHV3-30	1.0	134.0	accepted		75.0				pass	True	2.7	5
+4O58_H	4O58	H	L	A|S|T|V|W|X|Y	author_id	H	223	H	131.0	IGHV1-69	1.0	131.0	accepted		76.0				pass	True	3.07	1
+4PY8_I	4PY8	I	J	A|B|F|G	author_id	I	219	H	122.0	IGHV3-30	1.0	122.0	accepted		76.0				pass	True	3.52	2
+4RIS_H	4RIS	H	L	P	author_id	H	228	H	126.0	IGHV5-51	1.0	126.0	accepted		76.0				pass	True	2.69	1
+9D1W_H	9D1W	H	L	A|B|C|D|J|O	author_id	H	139	H	139.0	IGHV1-2	1.0	139.0	accepted		75.0				pass	True	2.65	6
+4TVP_D	4TVP	D	E	A|AG|B|G	author_id	D	242	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.53	3
+5CEZ_D	5CEZ	D	E	B|Y	author_id	D	240	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	False	8.2	1
+5FYJ_D	5FYJ	D	E	B|F|G|J	author_id	D	242	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.67	4
+5FYK_D	5FYK	D	E	AB|B|C|G	author_id	D	242	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.59	3
+5FYL_D	5FYL	D	E	B|C|G|Z	author_id	D	242	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.66	3
+5U7M_D	5U7M	D	E	A|B|G|V	author_id	D	242	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.35	3
+5U7O_D	5U7O	D	E	A|B|G|W	author_id	D	242	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.39	3
+5UTY_D	5UTY	D	E	A|B|G|V	author_id	D	242	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.21	3
+5V7J_D	5V7J	D	E	B|C|G	author_id	D	240	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.32	3
+5W6D_D	5W6D	D	E	B|C|G	author_id	D	223	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	3.03	3
+7KMD_A	7KMD	A	E	B|G|P|T	author_id	A	240	H	131.0	IGHV1-18	1.0	131.0	accepted		76.0				pass	True	2.83	4
+9CU5_D	9CU5	D	E	A|BG|U	author_id	D	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	2.72	2
+9CU5_F	9CU5	F	G	AI|C|N	author_id	F	128	H	128.0	IGHV1-18	1.0	128.0	accepted		75.0				pass	True	2.55	2
+9CU5_J	9CU5	J	K	AT|B|Q	author_id	J	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	3.02	2
+9CU6_D	9CU6	D	E	BG|C|W	author_id	D	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	2.46	2
+9CU6_F	9CU6	F	G	A|N|Q	author_id	F	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	2.48	3
+9CU6_J	9CU6	J	K	B|R|V	author_id	J	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	2.16	3
+9DHW_E	9DHW	E	F	A|B|J|T	author_id	E	130	H	130.0	IGHV1-18	1.0	130.0	accepted		75.0				pass	True	3.4	4
+9DHW_H	9DHW	H	L	C|D|b|f	author_id	H	130	H	130.0	IGHV1-18	1.0	130.0	accepted		75.0				pass	True	3.17	4
+9DIM_E	9DIM	E	F	A|B|H|R	author_id	E	130	H	130.0	IGHV1-18	1.0	130.0	accepted		75.0				pass	True	3.26	4
+9DIM_M	9DIM	M	N	C|D|S|b	author_id	M	130	H	130.0	IGHV1-18	1.0	130.0	accepted		75.0				pass	True	2.87	4
+9NBT_G	9NBT	G	I	J|K|f	author_id	G	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	2.75	3
+9NBT_H	9NBT	H	L	A|B|S	author_id	H	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	2.66	3
+9NBT_O	9NBT	O	P	Q|R|s	author_id	O	129	H	129.0	IGHV1-18	1.0	129.0	accepted		75.0				pass	True	2.78	3
+9Z9L_E	9Z9L	E	F	A|B|M|V	author_id	E	130	H	130.0	IGHV1-18	1.0	130.0	accepted		75.0				pass	True	3.02	4
+9Z9L_H	9Z9L	H	L	C|D|W|X	author_id	H	130	H	130.0	IGHV1-18	1.0	130.0	accepted		75.0				pass	True	3.06	4
+5LCV_H	5LCV	H	L	A|B|C	author_id	H	226	H	133.0	IGHV3-74	1.0	133.0	accepted		76.0				pass	False	4.12	3
+8CXI_H	8CXI	H	L	A|G	author_id	H	132	H	132.0	IGHV3-74	1.0	132.0	accepted		76.0				pass	False	9.02	2
+8CXI_h	8CXI	h	l	A|B|C|I	author_id	h	131	H	131.0	IGHV3-74	1.0	131.0	accepted		76.0				pass	True	2.84	4
+5UGY_H	5UGY	H	L	A	author_id	H	221	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	3.2	1
+5UGY_I	5UGY	I	M	C	author_id	I	221	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	3.18	1
+5UGY_J	5UGY	J	N	E	author_id	J	221	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	3.12	1
+8FK5_H	8FK5	H	L	C|I|V|d|e	author_id	H	134	H	134.0	IGHV3-30	1.0	134.0	accepted		75.0				pass	True	3.05	5
+4YHI_A	4YHI	A	B	C	author_id	A	222	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass			0
+4YHI_H	4YHI	H	L	D	author_id	H	222	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass			0
+4YHK_H	4YHK	H	L	A	author_id	H	222	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass			0
+4YHM_H	4YHM	H	L	A	author_id	H	222	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass			0
+4YHO_H	4YHO	H	L	A	author_id	H	222	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass			0
+4YHP_C	4YHP	C	D	Q	author_id	C	219	H	121.0	IGHV3-7	1.0	121.0	accepted		76.0				pass	False	6.76	1
+4YHP_H	4YHP	H	L	P	author_id	H	218	H	121.0	IGHV3-7	1.0	121.0	accepted		76.0				pass	False	6.74	1
+4YHY_B	4YHY	B	C	A	author_id	B	218	H	121.0	IGHV3-7	1.0	121.0	accepted		76.0				pass			0
+4YHY_H	4YHY	H	L	D	author_id	H	218	H	121.0	IGHV3-7	1.0	121.0	accepted		76.0				pass			0
+4ZYK_A	4ZYK	A	B	I	author_id	A	217	H	122.0	IGHV3-30	1.0	122.0	accepted		75.0				pass			0
+7MPG_D	7MPG	D	E	B|C	author_id	D	216	H	122.0	IGHV3-30	1.0	122.0	accepted		75.0				pass	True	2.43	2
+7MPG_F	7MPG	F	G	A|B	author_id	F	216	H	122.0	IGHV3-30	1.0	122.0	accepted		75.0				pass	True	2.49	2
+7MPG_H	7MPG	H	I	A|C	author_id	H	216	H	122.0	IGHV3-30	1.0	122.0	accepted		75.0				pass	True	2.39	2
+5BK5_D	5BK5	D	C	U	author_id	D	213	H	121.0	IGHV3-23	1.0	121.0	accepted		76.0				pass			0
+5BK5_H	5BK5	H	G	P	author_id	H	211	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass			0
+4G6J_H	4G6J	H	L	A	author_id	H	218	H	118.0	IGHV3-30-5	1.0	118.0	accepted		76.0				pass	True	2.48	1
+5BVP_H	5BVP	H	L	I	author_id	H	219	H	117.0	IGHV3-30-5	1.0	117.0	accepted		75.0				pass	True	2.39	1
+5C6W_H1	5C6W	H1	H2	AB|AE|AF|AG|AH|AI|AJ|AL|AO|AP|AQ|AR|AV|AW	fallback_sequence	H	237	H,L	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass			0
+5C6W_J1	5C6W	J1	J2	BR|BS|BT|BY|BZ|CD|CF	fallback_sequence	J	238	H,L	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass			0
+5CBA_A	5CBA	A	B	E|G|J	author_id	A	127	H	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	True	3.02	1
+5CBA_C	5CBA	C	D	F|I	author_id	C	127	H	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	True	3.33	1
+5CBE_A	5CBE	A	B	E|G	author_id	A	125	H	125.0	IGHV1-69	1.0	125.0	accepted		76.0				pass	True	3.25	1
+5CBE_C	5CBE	C	D	F	author_id	C	127	H	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	True	3.24	1
+5CD5_C	5CD5	C	D	A|K	author_id	C	220	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	3.01	1
+5B8C_B	5B8C	B	A	C	author_id	B	120	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	3.21	1
+5B8C_E	5B8C	E	D	F	author_id	E	119	H	119.0	IGHV1-2	1.0	119.0	accepted		76.0				pass	True	3.37	1
+5B8C_H	5B8C	H	G	I	author_id	H	120	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	3.17	1
+5B8C_K	5B8C	K	J	L	author_id	K	120	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	3.1	1
+5GGS_A	5GGS	A	B	Z	author_id	A	219	H	119.0	IGHV1-2	1.0	119.0	accepted		75.0				pass	True	3.45	1
+5GGS_C	5GGS	C	D	Y	author_id	C	220	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	3.4	1
+5JXE_D	5JXE	D	C	B	author_id	D	197	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	3.15	1
+5JXE_G	5JXE	G	F	A	author_id	G	218	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	2.82	1
+8SJK_B	8SJK	B	A	C	author_id	B	423	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass			0
+5FEC_A	5FEC	A	B	D	author_id	A	214	H	118.0	IGHV1-2	1.0	118.0	accepted		75.0				pass	True	2.91	1
+5FEC_H	5FEC	H	L	I	author_id	H	215	H	119.0	IGHV1-2	1.0	119.0	accepted		76.0				pass	True	2.83	1
+5I16_H	5I16	H	L	F	author_id	H	212	H	118.0	IGHV1-69	1.0	118.0	accepted		75.0				pass			0
+5I1L_H	5I1L	H	L	C	author_id	H	225	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass			0
+5IFJ_A	5IFJ	A	B	C|M|S|U	author_id	A	216	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.44	1
+5IFJ_D	5IFJ	D	E	F|V	author_id	D	217	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.32	1
+5IFJ_G	5IFJ	G	H	I|P|W	author_id	G	215	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.45	1
+5IFJ_J	5IFJ	J	K	L|X	author_id	J	219	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.41	1
+5IG7_A	5IG7	A	B	C|Q	author_id	A	216	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.52	1
+5IG7_D	5IG7	D	E	F|M|R|S	author_id	D	217	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.51	1
+5IG7_G	5IG7	G	H	I|N	author_id	G	216	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.35	1
+5IG7_J	5IG7	J	K	L|O|P|T|U|W	author_id	J	219	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.24	1
+6CBJ_H	6CBJ	H	L	A	author_id	H	224	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	False	10.25	1
+8SAY_C	8SAY	C	D	A|E|J|P	author_id	C	126	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.43	4
+8SAY_H	8SAY	H	I	F|Q|R|T	author_id	H	126	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.41	4
+8SAY_M	8SAY	M	N	K|U|V|X	author_id	M	126	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.4	4
+6CBP_A1	6CBP	A1	A2	B|C|D|E|P	fallback_sequence	A	235	H,L	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.58	5
+5O14_C	5O14	C	D	B|I	author_id	C	223	H	122.0	IGHV5-51	1.0	122.0	accepted		76.0				pass	True	2.72	1
+5O14_H	5O14	H	L	A|E|J	author_id	H	221	H	122.0	IGHV5-51	1.0	122.0	accepted		76.0				pass	True	2.76	1
+5VL3_A	5VL3	A	B	J|R	author_id	A	214	H	116.0	IGHV1-3	1.0	116.0	accepted		76.0				pass	True	2.19	2
+5VL3_C	5VL3	C	D	M|S	author_id	C	212	H	116.0	IGHV1-3	1.0	116.0	accepted		76.0				pass	True	2.21	2
+5VL3_E	5VL3	E	F	O|T	author_id	E	207	H	115.0	IGHV1-3	0.9913	115.0	accepted		75.0				pass	True	2.21	2
+5VL3_H	5VL3	H	L	G|Q	author_id	H	214	H	116.0	IGHV1-3	1.0	116.0	accepted		76.0				pass	True	2.27	2
+5VSI_H	5VSI	H	L	A|B|I	author_id	H	220	H	120.0	IGHV1-46	1.0	120.0	accepted		75.0				pass			0
+5WHK_H	5WHK	H	L	A|B|C	author_id	H	211	H	116.0	IGHV3-23	1.0	116.0	accepted		76.0				pass	True	2.72	2
+5WUX_A	5WUX	A	B	F	author_id	A	210	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	2.4	1
+5WUX_C	5WUX	C	D	G	author_id	C	202	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	2.61	1
+5WUX_H	5WUX	H	L	E	author_id	H	212	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	2.65	1
+5XAJ_H	5XAJ	H	L	D|F	author_id	H	227	H	122.0	IGHV3-30-5	1.0	122.0	accepted		76.0				pass	True	2.79	2
+5XAJ_F	5XAJ	F	D	L	author_id	F	213	H	115.0	IGHV1-69	1.0	115.0	accepted		76.0				pass	True	3.58	1
+5Y2L_I	5Y2L	I	J	A|B|C	author_id	I	224	H	128.0	IGHV3-30	1.0	128.0	accepted		76.0				pass	True	2.63	3
+5Y9J_H	5Y9J	H	L	A	author_id	H	218	H	122.0	IGHV1-69	1.0	122.0	accepted		75.0				pass	True	2.68	1
+6FXN_D	6FXN	D	E	A|C	author_id	D	215	H	123.0	IGHV1-69	1.0	123.0	accepted		76.0				pass	True	2.82	2
+6FXN_F	6FXN	F	G	A|B	author_id	F	220	H	122.0	IGHV1-69	1.0	122.0	accepted		75.0				pass	True	2.75	2
+6FXN_H	6FXN	H	I	B|C	author_id	H	216	H	122.0	IGHV1-69	1.0	122.0	accepted		75.0				pass	True	2.94	2
+6FXN_M	6FXN	M	N	J|L	author_id	M	215	H	122.0	IGHV1-69	1.0	122.0	accepted		75.0				pass	True	2.77	2
+6FXN_O	6FXN	O	P	K|L	author_id	O	215	H	123.0	IGHV1-69	1.0	123.0	accepted		76.0				pass	True	2.72	2
+6FXN_Q	6FXN	Q	R	J|K	author_id	Q	215	H	122.0	IGHV1-69	1.0	122.0	accepted		75.0				pass	True	2.72	2
+6AL5_H	6AL5	H	L	A	author_id	H	221	H	123.0	IGHV1-69	1.0	123.0	accepted		75.0				pass	True	2.83	1
+6ANI_I	6ANI	I	M	B	author_id	I	214	H	120.0	IGHV1-46	1.0	120.0	accepted		76.0				pass			0
+8VS7_H	8VS7	H	L	A|B	author_id	H	223	H	122.0	IGHV3-21	1.0	122.0	accepted		76.0				pass	True	2.74	2
+8VS8_A	8VS8	A	B	C|D	author_id	A	203	H	122.0	IGHV3-21	1.0	122.0	accepted		76.0				pass	True	2.42	2
+8VS8_E	8VS8	E	F	G|H	author_id	E	206	H	122.0	IGHV3-21	1.0	122.0	accepted		76.0				pass	True	2.26	2
+8VS8_I	8VS8	I	J	K|L	author_id	I	121	H	121.0	IGHV3-21	1.0	121.0	accepted		76.0				pass	True	2.55	2
+8VS8_M	8VS8	M	N	O|P	author_id	M	210	H	122.0	IGHV3-21	1.0	122.0	accepted		76.0				pass	True	2.53	2
+8VS8_Q	8VS8	Q	R	S|T	author_id	Q	125	H	122.0	IGHV3-21	1.0	122.0	accepted		76.0				pass	True	2.55	2
+8VS8_U	8VS8	U	V	W|X	author_id	U	178	H	122.0	IGHV3-21	1.0	122.0	accepted		76.0				pass	True	2.25	2
+8VS8_Y	8VS8	Y	Z	a|b	author_id	Y	121	H	121.0	IGHV3-21	1.0	121.0	accepted		76.0				pass	True	2.6	2
+8VS8_c	8VS8	c	d	e|f	author_id	c	98	H	98.0	IGHV3-21	1.0	98.0	accepted		64.0			numbering_disagrees_fullVH_in_fit_or_window	fail			0
+5BK0_B	5BK0	B	A	E|F	author_id	B	222	H	121.0	IGHV3-23	1.0	121.0	accepted		76.0				pass	True	3.36	1
+5BK0_D	5BK0	D	C	G	author_id	D	221	H	120.0	IGHV3-23	1.0	120.0	accepted		75.0				pass			0
+6MLM_E	6MLM	E	I	A|H	author_id	E	122	H	122.0	IGHV1-46	1.0	122.0	accepted		75.0				pass	True	2.73	2
+6MLM_F	6MLM	F	G	A|B	author_id	F	122	H	122.0	IGHV1-46	1.0	122.0	accepted		75.0				pass	True	2.73	2
+6MLM_K	6MLM	K	L	B|H	author_id	K	122	H	122.0	IGHV1-46	1.0	122.0	accepted		75.0				pass	True	2.73	2
+6DCW_H	6DCW	H	L	T	author_id	H	223	H	122.0	IGHV5-51	1.0	122.0	accepted		76.0				pass	True	2.6	1
+6GK7_H	6GK7	H	L	A	author_id	H	223	H	122.0	IGHV5-51	1.0	122.0	accepted		76.0				pass	True	2.76	1
+5D6C_B	5D6C	B	A	C|I	author_id	B	210	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+5D6C_H	5D6C	H	L	F|J	author_id	H	219	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+6DWA_B	6DWA	B	A	C	author_id	B	211	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+6DWA_H	6DWA	H	L	D	author_id	H	213	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+7QXD_HHH	7QXD	HHH	LLL	A	author_id	HHH	214	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+7QXD_KKK	7QXD	KKK	MMM	F	author_id	KKK	215	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+7QXE_HHH	7QXE	HHH	LLL	A|C|H	author_id	HHH	215	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+7QXE_KKK	7QXE	KKK	MMM	D|K	author_id	KKK	215	H	116.0	IGHV3-74	1.0	116.0	accepted		76.0				pass			0
+6DWI_D	6DWI	D	C	R|W	author_id	D	212	H	116.0	IGHV3-23	1.0	116.0	accepted		76.0				pass			0
+6DWI_H	6DWI	H	G	S|Y	author_id	H	212	H	116.0	IGHV3-23	1.0	116.0	accepted		76.0				pass			0
+6DWI_J	6DWI	J	I	AA	author_id	J	214	H	115.0	IGHV3-23	1.0	115.0	accepted		75.0				pass			0
+6DWI_L	6DWI	L	K	AC	author_id	L	211	H	115.0	IGHV3-23	1.0	115.0	accepted		75.0				pass			0
+6E63_B	6E63	B	C	A|E	author_id	B	214	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	2.61	1
+6E63_H	6E63	H	L	D|P	author_id	H	216	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	2.65	1
+9N8J_F	9N8J	F	G	X	author_id	F	119	H	119.0	IGHV3-23	1.0	119.0	accepted		76.0				pass	True	2.92	1
+6S2I_A	6S2I	A	B	J	author_id	A	125	H	125.0	IGHV1-46	1.0	125.0	accepted		76.0				pass	True	3.8	1
+6S2I_E	6S2I	E	F	J	author_id	E	121	H	121.0	IGHV1-46	1.0	121.0	accepted		76.0				pass	False	11.17	1
+4IRZ_H	4IRZ	H	L	A|B	author_id	H	217	H	123.0	IGHV1-3	1.0	123.0	accepted		76.0				pass	True	3.07	2
+6MEH_H	6MEH	H	L	A|C|E	author_id	H	225	H	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	True	3.0	2
+4MWF_A	4MWF	A	B	D|M	author_id	A	223	H	125.0	IGHV1-69	1.0	125.0	accepted		74.0				pass	True	3.4	1
+4MWF_H	4MWF	H	L	C|E	author_id	H	228	H	125.0	IGHV1-69	1.0	125.0	accepted		74.0				pass	True	3.4	2
+6UYD_A	6UYD	A	B	F	author_id	A	222	H	125.0	IGHV1-69	1.0	125.0	accepted		74.0				pass	True	3.35	1
+6UYD_H	6UYD	H	L	E|I|J	author_id	H	222	H	125.0	IGHV1-69	1.0	125.0	accepted		74.0				pass	True	3.39	1
+6UYM_A	6UYM	A	B	F|M	author_id	A	223	H	125.0	IGHV1-69	1.0	125.0	accepted		74.0				pass	True	3.48	1
+6UYM_H	6UYM	H	L	E|I|J	author_id	H	221	H	125.0	IGHV1-69	1.0	125.0	accepted		74.0				pass	True	3.34	1
+6MEJ_A	6MEJ	A	B	C|G	author_id	A	215	H	118.0	IGHV1-18	1.0	118.0	accepted		76.0				pass	True	2.88	1
+6MEK_F	6MEK	F	E	C|N	author_id	F	210	H	118.0	IGHV1-18	1.0	118.0	accepted		76.0				pass	True	2.73	2
+6MEK_I	6MEK	I	G	A|R	author_id	I	215	H	118.0	IGHV1-18	1.0	118.0	accepted		76.0				pass	True	2.35	1
+9MSC_A	9MSC	A	B	E|G	author_id	A	220	H	118.0	IGHV1-18	1.0	118.0	accepted		76.0				pass	True	3.06	1
+6MFP_C	6MFP	C	D	A	author_id	C	219	H	123.0	IGHV1-8	1.0	123.0	accepted		76.0				pass	True	3.49	1
+6MFP_H	6MFP	H	L	G	author_id	H	220	H	123.0	IGHV1-8	1.0	123.0	accepted		76.0				pass	True	3.38	1
+6MY4_A	6MY4	A	B	F	author_id	A	223	H	120.0	IGHV3-66	1.0	120.0	accepted		76.0				pass			0
+6O41_H	6O41	H	L	G	author_id	H	223	H	124.0	IGHV1-69	1.0	124.0	accepted		76.0				pass			0
+6O42_B	6O42	B	A	I	author_id	B	221	H	124.0	IGHV1-69	1.0	124.0	accepted		76.0				pass	True	3.59	1
+6O42_H	6O42	H	L	E|G	author_id	H	220	H	124.0	IGHV1-69	1.0	124.0	accepted		76.0				pass	True	3.63	1
+6NFC_H	6NFC	H	L	A|S	author_id	H	126	H	126.0	IGHV1-2	1.0	126.0	accepted		75.0				pass	False	13.24	2
+6OKP_M	6OKP	M	N	D|G|H|I	author_id	M	131	H	130.0	IGHV4-4	1.0	130.0	accepted		76.0				pass	True	2.9	4
+6OKP_O	6OKP	O	P	E|Y|Z|g|r	author_id	O	131	H	130.0	IGHV4-4	1.0	130.0	accepted		76.0				pass	True	1.38	5
+6OKP_Q	6OKP	Q	R	F|i|j|s	author_id	Q	131	H	130.0	IGHV4-4	1.0	130.0	accepted		76.0				pass	True	1.38	4
+6PE9_C	6PE9	C	D	G	author_id	C	213	H	116.0	IGHV3-21	1.0	116.0	accepted		76.0				pass	True	2.57	1
+6PE9_E	6PE9	E	F	U	author_id	E	210	H	116.0	IGHV3-21	1.0	116.0	accepted		76.0				pass	True	2.83	1
+6PE9_H	6PE9	H	L	V	author_id	H	214	H	116.0	IGHV3-21	1.0	116.0	accepted		76.0				pass	True	2.68	1
+6PE9_K	6PE9	K	M	J	author_id	K	116	H	116.0	IGHV3-21	1.0	116.0	accepted		76.0				pass	True	2.72	1
+6PZW_F	6PZW	F	E	C|D|P	author_id	F	122	H	122.0	IGHV3-30	1.0	122.0	accepted		76.0				pass	True	2.85	3
+6PZW_H	6PZW	H	L	A|B|S	author_id	H	122	H	122.0	IGHV3-30	1.0	122.0	accepted		76.0				pass	True	2.85	3
+6PZW_J	6PZW	J	G	B|C|R	author_id	J	122	H	122.0	IGHV3-30	1.0	122.0	accepted		76.0				pass	True	2.85	3
+6PZW_K	6PZW	K	I	A|D|N	author_id	K	122	H	122.0	IGHV3-30	1.0	122.0	accepted		76.0				pass	True	2.85	3
+6RCO_C	6RCO	C	D	F|H	author_id	C	222	H	119.0	IGHV1-69	1.0	119.0	accepted		75.0				pass			0
+7PHU_D	7PHU	D	E	A	author_id	D	232	H	129.0	IGHV1-18	1.0	129.0	accepted		76.0				pass	True	3.54	1
+8RZ0_B1	8RZ0	B1	B2	A	fallback_sequence	B	247	H,K	129.0	IGHV1-18	1.0	129.0	accepted		76.0				pass	True	3.11	1
+8RZ0_D1	8RZ0	D1	D2	C	fallback_sequence	D	242	H,K	129.0	IGHV1-18	1.0	129.0	accepted		76.0				pass	True	3.62	1
+8RZ0_F1	8RZ0	F1	F2	E|N	fallback_sequence	F	244	H,K	129.0	IGHV1-18	1.0	129.0	accepted		76.0				pass	True	2.9	1
+8RZ0_H1	8RZ0	H1	H2	G	fallback_sequence	H	243	H,K	129.0	IGHV1-18	1.0	129.0	accepted		76.0				pass	True	2.75	1
+6RLO_A	6RLO	A	B	AE|I|M	author_id	A	211	H	117.0	IGHV3-9	1.0	117.0	accepted		73.0				pass	True	2.9	1
+6RLO_C	6RLO	C	D	J|O|P|Q	author_id	C	211	H	117.0	IGHV3-9	1.0	117.0	accepted		73.0				pass	True	2.92	1
+6RLO_E	6RLO	E	F	AB|K	author_id	E	211	H	117.0	IGHV3-9	1.0	117.0	accepted		73.0				pass	True	2.81	1
+6RLO_G	6RLO	G	H	L|S	author_id	G	212	H	117.0	IGHV3-9	1.0	117.0	accepted		73.0				pass	True	2.85	1
+6FAX_H	6FAX	H	L	R	author_id	H	216	H	122.0	IGHV1-46	1.0	122.0	accepted		76.0				pass	False	4.17	1
+8PUL_A	8PUL	A	B	F|G	author_id	A	228	H	122.0	IGHV1-46	1.0	122.0	accepted		76.0				pass			0
+5BJZ_C	5BJZ	C	L	A	author_id	C	228	H	127.0	IGHV3-66	1.0	127.0	accepted		76.0				pass	True	3.23	1
+5BJZ_D	5BJZ	D	H	B|M	author_id	D	231	H	127.0	IGHV3-66	1.0	127.0	accepted		76.0				pass	True	3.44	1
+6UTE_C	6UTE	C	D	K|S	author_id	C	219	H	122.0	IGHV3-23	1.0	122.0	accepted		76.0				pass	True	3.61	1
+6VI1_B	6VI1	B	A	N	author_id	B	232	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	False	5.05	1
+6VI1_E	6VI1	E	D	M	author_id	E	230	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	False	5.1	1
+6VI1_F	6VI1	F	C	O	author_id	F	231	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	False	4.99	1
+6VI1_H	6VI1	H	G	P	author_id	H	231	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	True	3.13	1
+6VI1_J	6VI1	J	I	Q	author_id	J	230	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	False	5.39	1
+6VI1_L	6VI1	L	K	R	author_id	L	232	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	False	5.4	1
+6XMI_B	6XMI	B	A	C	author_id	B	231	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	False	4.44	1
+6XMI_E	6XMI	E	D	F	author_id	E	232	H	130.0	IGHV3-66	1.0	130.0	accepted		76.0				pass	False	4.57	1
+6W41_H	6W41	H	L	C	author_id	H	222	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.4	1
+6XC3_H	6XC3	H	L	C	author_id	H	222	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.75	1
+6XC7_H	6XC7	H	L	A	author_id	H	218	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.68	1
+6YLA_B	6YLA	B	C	A|AA|AH|P|Q|Y	author_id	B	217	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.27	1
+6YLA_H	6YLA	H	L	AD|AE|E|F|K	author_id	H	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.24	1
+6YOR_B	6YOR	B	C	A	author_id	B	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.24	1
+6YOR_H	6YOR	H	L	E	author_id	H	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.24	1
+6YZ7_BBB	6YZ7	BBB	CCC	AAA	author_id	BBB	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.75	1
+6YZ7_HHH	6YZ7	HHH	LLL	EEE	author_id	HHH	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.91	1
+6Z2M_B	6Z2M	B	C	A	author_id	B	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.51	1
+6Z2M_H	6Z2M	H	L	E	author_id	H	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.39	1
+6ZH9_HHH	6ZH9	HHH	LLL	EEE	author_id	HHH	216	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.48	1
+6ZLR_BBB	6ZLR	BBB	CCC	AAA	author_id	BBB	222	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.37	1
+6ZLR_FFF	6ZLR	FFF	GGG	DDD	author_id	FFF	222	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.67	1
+6ZLR_HHH	6ZLR	HHH	LLL	EEE	author_id	HHH	222	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.41	1
+7JN5_H	7JN5	H	L	A|F	author_id	H	221	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.53	2
+7LOP_B	7LOP	B	C	A	author_id	B	218	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.39	1
+7LOP_W	7LOP	W	V	Z	author_id	W	215	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.35	1
+7M6D_A	7M6D	A	B	C	author_id	A	222	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.76	1
+7QEZ_E	7QEZ	E	F	A	author_id	E	214	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.54	1
+7R8L_C	7R8L	C	D	E	author_id	C	222	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.73	1
+8CWJ_A	8CWJ	A	B	D|I|T|X	author_id	A	218	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.52	2
+8CWJ_H	8CWJ	H	L	G|N|O	author_id	H	217	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	2.5	1
+6WG8_A	6WG8	A	B	D	author_id	A	218	H	125.0	IGHV3-23	1.0	125.0	accepted		76.0				pass			0
+6WGL_A	6WGL	A	B	C	author_id	A	222	H	125.0	IGHV3-23	1.0	125.0	accepted		76.0				pass	True	2.77	1
+6WLA_A	6WLA	A	D	L	fallback_sequence	H1	219	H	118.0	IGHV1-2	1.0	118.0	accepted		76.0				pass			0
+6WLA_C	6WLA	C	F	N	fallback_sequence	H2	219	H	118.0	IGHV1-2	1.0	118.0	accepted		76.0				pass			0
+6BKC_H	6BKC	H	L	A|D|E	author_id	H	219	H	125.0	IGHV1-69	1.0	125.0	accepted		74.0				pass	True	3.13	1
+6UYF_H	6UYF	H	L	A|D|E	author_id	H	218	H	124.0	IGHV1-69	1.0	124.0	accepted		74.0				pass	True	3.28	2
+6WPS_C	6WPS	C	D	B|S	author_id	C	123	H	123.0	IGHV1-18	1.0	123.0	accepted		75.0				pass	False	4.07	2
+6WPS_F	6WPS	F	G	E|X	author_id	F	123	H	123.0	IGHV1-18	1.0	123.0	accepted		75.0				pass	False	4.08	2
+6WPS_H	6WPS	H	L	A|N	author_id	H	123	H	123.0	IGHV1-18	1.0	123.0	accepted		75.0				pass	False	4.08	2
+6WS6_A	6WS6	A	B	G	author_id	A	229	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass			0
+7BEP_G	7BEP	G	I	AI|AK|AL|AM|AP|C|K|N	author_id	G	234	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	4.02	2
+7BEP_H	7BEP	H	L	AD|AE|AH|AN|E|J|M	author_id	H	231	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	4.07	2
+7JX3_A	7JX3	A	B	E|R	author_id	A	224	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.44	1
+7L0N_A	7L0N	A	B	G|R	author_id	A	222	H	126.0	IGHV1-18	1.0	126.0	accepted		75.0				pass	False	4.2	2
+7L0N_C	7L0N	C	D	I|P|S	author_id	C	224	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.82	2
+7R6W_A	7R6W	A	B	C|K|N|R|S|T|U	author_id	A	221	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	4.36	2
+7R6X_A	7R6X	A	B	E|G|R	author_id	A	227	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	5.14	1
+7SOC_H	7SOC	H	L	A|B	author_id	H	129	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.95	2
+7TLY_A	7TLY	A	B	C|I	author_id	A	126	H	126.0	IGHV1-18	1.0	126.0	accepted		76.0				pass	False	4.14	2
+7TM0_J	7TM0	J	K	AH|AW|B	author_id	J	126	H	126.0	IGHV1-18	1.0	126.0	accepted		76.0				pass	False	8.16	1
+7TM0_L	7TM0	L	M	AX|C	author_id	L	127	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	7.47	1
+7TM0_N	7TM0	N	O	A|Q	author_id	N	127	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	7.4	1
+7TN0_B	7TN0	B	A	AY|I|O|P|R|T|U	author_id	B	228	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.86	1
+7TN0_C	7TN0	C	D	BE|S|W|Y	author_id	C	224	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.49	1
+7X1M_A	7X1M	A	B	E|M	author_id	A	225	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.58	2
+7XCK_A	7XCK	A	B	C|M	author_id	A	223	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	4.11	2
+7XCO_H	7XCO	H	L	A	author_id	H	223	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	4.13	1
+7XCO_M	7XCO	M	N	AO|B	author_id	M	223	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	4.63	1
+7XCO_O	7XCO	O	P	C|b	author_id	O	223	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	5.06	2
+7XSW_A	7XSW	A	B	C	author_id	A	228	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.63	1
+7XSW_H	7XSW	H	L	D|R	author_id	H	220	H	125.0	IGHV1-18	1.0	125.0	accepted		74.0				pass	True	3.51	2
+7YAD_A	7YAD	A	B	F|M	author_id	A	124	H	124.0	IGHV1-18	1.0	124.0	accepted		76.0				pass	False	4.03	2
+7YAD_C	7YAD	C	D	E|G	author_id	C	126	H	126.0	IGHV1-18	1.0	126.0	accepted		76.0				pass	False	5.22	2
+8DF5_A	8DF5	A	B	G|Q|R	author_id	A	224	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.57	2
+8DF5_C	8DF5	C	D	AF|I|S|U|V	author_id	C	230	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.61	2
+8FXB_H	8FXB	H	L	B|E	author_id	H	124	H	124.0	IGHV1-18	1.0	124.0	accepted		75.0				pass	False	5.29	2
+8FXC_H	8FXC	H	L	B|E	author_id	H	124	H	124.0	IGHV1-18	1.0	124.0	accepted		75.0				pass	True	3.15	2
+8HWS_I	8HWS	I	J	A|B	author_id	I	230	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.65	2
+8S9G_H	8S9G	H	L	B|E|I	author_id	H	124	H	124.0	IGHV1-18	1.0	124.0	accepted		75.0				pass	False	4.92	2
+8VYE_A	8VYE	A	D	AF|K	author_id	A	126	H	126.0	IGHV1-18	1.0	126.0	accepted		76.0				pass	False	7.83	1
+8VYE_I	8VYE	I	J	AY|E	author_id	I	126	H	126.0	IGHV1-18	1.0	126.0	accepted		76.0				pass	False	7.83	1
+8VYE_R	8VYE	R	S	BR|O	author_id	R	126	H	126.0	IGHV1-18	1.0	126.0	accepted		76.0				pass	False	7.83	1
+8VYG_A	8VYG	A	B	C|R	author_id	A	126	H	126.0	IGHV1-18	1.0	126.0	accepted		76.0				pass	False	4.27	1
+8WPW_A	8WPW	A	B	E|R	author_id	A	228	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.26	2
+8WPY_A	8WPY	A	B	E|R	author_id	A	228	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.62	2
+8WYJ_E	8WYJ	E	G	B|M|N	author_id	E	126	H	126.0	IGHV1-18	1.0	126.0	accepted		75.0				pass	True	3.96	3
+8WYJ_I	8WYJ	I	K	A|O|U	author_id	I	126	H	126.0	IGHV1-18	1.0	126.0	accepted		75.0				pass	False	4.85	3
+8WYJ_S	8WYJ	S	T	C|V|W|X	author_id	S	126	H	126.0	IGHV1-18	1.0	126.0	accepted		75.0				pass	False	4.82	4
+8Y6A_C	8Y6A	C	D	B|H|L	author_id	C	225	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	False	5.68	2
+9AU1_M	9AU1	M	N	F|R	author_id	M	230	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.58	1
+9LBS_A	9LBS	A	B	E|F	author_id	A	126	H	126.0	IGHV1-18	1.0	126.0	accepted		75.0				pass	False	4.65	2
+9LFP_G	9LFP	G	H	A|K	author_id	G	230	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.31	1
+9LFP_I	9LFP	I	J	B|L	author_id	I	222	H	127.0	IGHV1-18	1.0	127.0	accepted		76.0				pass	True	3.62	1
+6WYR_I	6WYR	I	M	R	author_id	I	225	H	122.0	IGHV1-8	1.0	122.0	accepted		75.0				pass			0
+6VTU_H	6VTU	H	L	A|B	author_id	H	220	H	124.0	IGHV4-4	1.0	124.0	accepted		76.0				pass	True	3.62	1
+6XUN_A	6XUN	A	B	F	author_id	A	218	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	False	4.86	1
+6XUN_C	6XUN	C	D	G|M	author_id	C	221	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	False	4.49	1
+6XUN_H	6XUN	H	L	E	author_id	H	220	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	False	4.81	1
+7DF1_F	7DF1	F	J	C	author_id	F	123	H	123.0	IGHV1-46	1.0	123.0	accepted		75.0				pass	True	2.93	1
+7DF1_G	7DF1	G	K	D	author_id	G	123	H	123.0	IGHV1-46	1.0	123.0	accepted		75.0				pass	True	2.93	1
+7DHA_C	7DHA	C	B	A	author_id	C	222	H	122.0	IGHV3-23	1.0	122.0	accepted		76.0				pass	True	2.7	1
+7DUO_H	7DUO	H	L	B	author_id	H	210	H	122.0	IGHV3-23	1.0	122.0	accepted		76.0				pass	True	2.66	1
+7JVC_C	7JVC	C	D	B|Q	author_id	C	220	H	119.0	IGHV3-7	1.0	119.0	accepted		76.0				pass	True	3.06	2
+7JVC_F	7JVC	F	G	E|V	author_id	F	220	H	119.0	IGHV3-7	1.0	119.0	accepted		76.0				pass	True	3.06	2
+7JVC_H	7JVC	H	L	A|K	author_id	H	220	H	119.0	IGHV3-7	1.0	119.0	accepted		76.0				pass	True	3.06	2
+7R6W_H	7R6W	H	L	AC|AD|AI|AJ|AK|R|W|X|Z	author_id	H	230	H	128.0	IGHV1-18	1.0	128.0	accepted		76.0				pass	True	2.57	1
+7LG6_H	7LG6	H	L	A|X	author_id	H	123	H	123.0	IGHV1-2	1.0	123.0	accepted		75.0				pass	True	2.92	2
+7LG6_O	7LG6	O	Q	E|l	author_id	O	123	H	123.0	IGHV1-2	1.0	123.0	accepted		75.0				pass	True	2.92	2
+7LG6_P	7LG6	P	R	F|z	author_id	P	123	H	123.0	IGHV1-2	1.0	123.0	accepted		75.0				pass	True	2.92	2
+7LUE_H	7LUE	H	L	A	author_id	H	111	H	111.0	IGHV1-18	1.0	111.0	accepted		74.0	58,59,62,63,64,66	incomplete_loop	numbering_disagrees_fullVH_in_fit_or_window	fail			0
+7LUE_I	7LUE	I	M	B	author_id	I	111	H	111.0	IGHV1-18	1.0	111.0	accepted		74.0	58,59,62,63,64,66	incomplete_loop	numbering_disagrees_fullVH_in_fit_or_window	fail			0
+7LUE_J	7LUE	J	N	C	author_id	J	111	H	111.0	IGHV1-18	1.0	111.0	accepted		74.0	58,59,62,63,64,66	incomplete_loop	numbering_disagrees_fullVH_in_fit_or_window	fail			0
+7N05_H	7N05	H	L	E	author_id	H	221	H	125.0	IGHV3-11	1.0	125.0	accepted		76.0				pass	True	2.86	1
+7R8M_D	7R8M	D	E	AD|B|C	author_id	D	121	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	3.17	2
+7R8M_H	7R8M	H	L	B|G	author_id	H	121	H	119.0	IGHV5-51	1.0	119.0	accepted		76.0				pass	True	3.26	2
+7RE7_H	7RE7	H	L	A|C|M|Q	author_id	H	212	H	117.0	IGHV5-10-1	1.0	117.0	accepted		76.0				pass	True	2.71	2
+7RE7_I	7RE7	I	J	G	author_id	I	218	H	117.0	IGHV5-10-1	1.0	117.0	accepted		76.0				pass			0
+7RPU_A	7RPU	A	B	P	author_id	A	210	H	115.0	IGHV3-21	1.0	115.0	accepted		76.0				pass	True	3.85	1
+7RQR_A	7RQR	A	B	C|D	author_id	A	214	H	119.0	IGHV3-30-5	1.0	119.0	accepted		75.0				pass	True	3.56	1
+7RQR_H	7RQR	H	L	P	author_id	H	219	H	119.0	IGHV3-30-5	1.0	119.0	accepted		75.0				pass	True	3.72	1
+8EH5_H	8EH5	H	L	G	author_id	H	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.57	1
+8EH5_M	8EH5	M	N	G	author_id	M	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.28	1
+8EH5_O	8EH5	O	P	G	author_id	O	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.23	1
+9CK4_A	9CK4	A	B	W	author_id	A	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.71	1
+9CK4_C	9CK4	C	D	W	author_id	C	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	False	6.46	1
+9CK4_E	9CK4	E	F	W	author_id	E	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.36	1
+9D3J_A	9D3J	A	B	C	author_id	A	180	H	120.0	IGHV3-30-5	1.0	120.0	accepted		76.0				pass	True	3.29	1
+9D3J_E	9D3J	E	F	D	author_id	E	212	H	120.0	IGHV3-30-5	1.0	120.0	accepted		76.0				pass	True	3.54	1
+9YGF_H	9YGF	H	L	G	author_id	H	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.91	1
+9YGF_M	9YGF	M	N	G	author_id	M	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.57	1
+9YGF_O	9YGF	O	P	G	author_id	O	119	H	119.0	IGHV3-30-5	1.0	119.0	accepted		76.0				pass	True	3.85	1
+7TYV_D	7TYV	D	E	A|F|I|M|V|a	author_id	D	207	H	119.0	IGHV3-21	1.0	119.0	accepted		74.0				pass	True	3.16	6
+7TYV_G	7TYV	G	K	B|N|O|P|Q|b	author_id	G	207	H	119.0	IGHV3-21	1.0	119.0	accepted		74.0				pass	True	3.02	6
+7TYV_H	7TYV	H	L	C|R|S|T|U|c	author_id	H	207	H	119.0	IGHV3-21	1.0	119.0	accepted		74.0				pass	True	2.68	6
+7UDS_D	7UDS	D	E	B|T|U|V|W|b	author_id	D	213	H	119.0	IGHV3-21	1.0	119.0	accepted		74.0				pass	True	2.88	6
+7UDS_F	7UDS	F	G	A|I|J|K|N|a	author_id	F	213	H	119.0	IGHV3-21	1.0	119.0	accepted		74.0				pass	True	2.87	6
+7UDS_H	7UDS	H	L	C|O|Q|S|c	author_id	H	213	H	119.0	IGHV3-21	1.0	119.0	accepted		74.0				pass	True	2.94	5
+7SJN_D	7SJN	D	E	B	author_id	D	117	H	117.0	IGHV1-46	1.0	117.0	accepted		76.0				pass	True	3.06	1
+7SJN_F	7SJN	F	G	C	author_id	F	117	H	117.0	IGHV1-46	1.0	117.0	accepted		76.0				pass	True	2.45	1
+7SJN_H	7SJN	H	L	A	author_id	H	117	H	117.0	IGHV1-46	1.0	117.0	accepted		76.0				pass	True	2.82	1
+7SJO_E	7SJO	E	F	C	author_id	E	221	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass	True	2.68	1
+7SJO_H	7SJO	H	L	A	author_id	H	221	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass	True	2.48	1
+7SJO_I	7SJO	I	J	B	author_id	I	221	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass	True	2.82	1
+7SJP_H	7SJP	H	L	B|E	author_id	H	221	H	119.0	IGHV1-46	1.0	119.0	accepted		76.0				pass	True	2.66	1
+7SN3_D	7SN3	D	E	A|I	author_id	D	121	H	121.0	IGHV3-30-5	1.0	121.0	accepted		76.0				pass	True	2.72	2
+7SN3_F	7SN3	F	G	B|J	author_id	F	121	H	121.0	IGHV3-30-5	1.0	121.0	accepted		76.0				pass	True	2.71	2
+7SN3_H	7SN3	H	L	C|K	author_id	H	121	H	121.0	IGHV3-30-5	1.0	121.0	accepted		76.0				pass	True	2.07	2
+7WCD_A	7WCD	A	B	C|H	author_id	A	214	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.41	2
+7WCD_E	7WCD	E	F	H|J	author_id	E	214	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.41	2
+7WCD_G	7WCD	G	I	C|J	author_id	G	214	H	126.0	IGHV1-2	1.0	126.0	accepted		76.0				pass	True	2.41	2
+7WS0_E	7WS0	E	D	A	author_id	E	125	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.37	1
+7WS0_G	7WS0	G	F	B	author_id	G	125	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.39	1
+7WS0_I	7WS0	I	H	C	author_id	I	125	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.43	1
+7WS1_E	7WS1	E	D	A|C	author_id	E	125	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.44	2
+7WS1_G	7WS1	G	F	B	author_id	G	125	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.43	1
+7WS1_I	7WS1	I	H	C	author_id	I	125	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.34	1
+7WS2_E	7WS2	E	D	A	author_id	E	123	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.36	1
+7WS7_G	7WS7	G	F	B	author_id	G	125	H	123.0	IGHV3-9	1.0	123.0	accepted		76.0				pass	True	3.48	1
+7WVD_G	7WVD	G	H	C|D	author_id	G	124	H	124.0	IGHV3-30	1.0	124.0	accepted		76.0				pass	True	2.81	2
+7WVD_I	7WVD	I	J	A|E|F	author_id	I	124	H	124.0	IGHV3-30	1.0	124.0	accepted		76.0				pass	True	2.44	3
+7WVG_C	7WVG	C	D	A|B|E	author_id	C	124	H	124.0	IGHV3-30	1.0	124.0	accepted		76.0				pass	True	2.78	3
+8GV5_C	8GV5	C	D	A|B|E	author_id	C	124	H	124.0	IGHV3-30	1.0	124.0	accepted		76.0				pass	True	2.9	2
+8GV6_G	8GV6	G	H	C|D	author_id	G	124	H	124.0	IGHV3-30	1.0	124.0	accepted		76.0				pass	True	2.81	2
+8GV6_I	8GV6	I	J	A|E|F	author_id	I	124	H	124.0	IGHV3-30	1.0	124.0	accepted		76.0				pass	True	2.44	3
+8GV7_C	8GV7	C	D	A|B|E	author_id	C	124	H	124.0	IGHV3-30	1.0	124.0	accepted		76.0				pass	True	2.73	3
+3NGB_B	3NGB	B	C	A|AG|BX|BY	author_id	B	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.75	1
+3NGB_E	3NGB	E	F	AY|BI|D	author_id	E	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.79	1
+3NGB_H	3NGB	H	L	G|U	author_id	H	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.86	1
+3NGB_J	3NGB	J	K	BN|BV|I	author_id	J	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.77	1
+4LSS_H	4LSS	H	L	E|G|U	author_id	H	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.7	1
+4LST_H	4LST	H	L	B|G	author_id	H	222	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.81	1
+5KZC_B	5KZC	B	D	C|J	author_id	B	214	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.88	2
+5KZC_E	5KZC	E	G	F|K	author_id	E	214	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.28	2
+5KZC_H	5KZC	H	L	A|I	author_id	H	214	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.68	2
+6V8X_C	6V8X	C	D	A|Q	author_id	C	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	3.15	2
+6V8X_G	6V8X	G	H	E|c	author_id	G	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	3.15	2
+6V8X_K	6V8X	K	L	I|o	author_id	K	224	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	3.15	2
+6VLW_H	6VLW	H	L	G	author_id	H	216	H	120.0	IGHV1-18	1.0	120.0	accepted		75.0				pass	True	2.57	1
+9NBT_C	9NBT	C	D	A|Q|Y	author_id	C	120	H	120.0	IGHV1-18	1.0	120.0	accepted		76.0				pass	True	2.46	3
+9NBT_E	9NBT	E	F	A|J|l	author_id	E	120	H	120.0	IGHV1-18	1.0	120.0	accepted		76.0				pass	True	2.46	3
+9NBT_M	9NBT	M	N	J|Q|y	author_id	M	120	H	120.0	IGHV1-18	1.0	120.0	accepted		76.0				pass	True	2.46	3
+9NBY_I	9NBY	I	J	AK|C|E	author_id	I	122	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.51	2
+9NBY_M	9NBY	M	N	A|AD|AJ	author_id	M	122	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.59	1
+9NBY_P	9NBY	P	O	E|n|r	author_id	P	122	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.59	3
+9OGL_K	9OGL	K	M	B|C|f	author_id	K	119	H	119.0	IGHV1-18	1.0	119.0	accepted		76.0				pass	True	2.89	3
+9OGL_N	9OGL	N	O	A|R	author_id	N	119	H	119.0	IGHV1-18	1.0	119.0	accepted		76.0				pass	True	3.02	2
+9OGL_P	9OGL	P	Q	B|Z	author_id	P	119	H	119.0	IGHV1-18	1.0	119.0	accepted		76.0				pass	True	2.31	2
+9OGM_K	9OGM	K	M	B|C|e	author_id	K	119	H	119.0	IGHV1-18	1.0	119.0	accepted		76.0				pass	True	3.05	3
+9OGM_N	9OGM	N	O	A|R	author_id	N	119	H	119.0	IGHV1-18	1.0	119.0	accepted		76.0				pass	True	2.53	2
+9OGM_P	9OGM	P	Q	A|B|Y	author_id	P	119	H	119.0	IGHV1-18	1.0	119.0	accepted		76.0				pass	True	2.9	3
+9YQO_C	9YQO	C	D	G|V|u	author_id	C	122	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.53	3
+9YQO_I	9YQO	I	J	AK|O|k	author_id	I	122	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.81	2
+9YQO_M	9YQO	M	N	A|f|z	author_id	M	122	H	121.0	IGHV1-18	1.0	121.0	accepted		76.0				pass	True	2.54	3
+22GI_C	22GI	C	B	E	author_id	C	214	H	120.0	IGHV7-4-1	1.0	120.0	accepted		76.0				pass	True	2.75	1
+22GI_D	22GI	D	A	F	author_id	D	214	H	120.0	IGHV7-4-1	1.0	120.0	accepted		76.0				pass	True	2.73	1
+22GI_H	22GI	H	G	I	author_id	H	214	H	120.0	IGHV7-4-1	1.0	120.0	accepted		76.0				pass	True	2.73	1
+22GI_K	22GI	K	J	L	author_id	K	213	H	120.0	IGHV7-4-1	1.0	120.0	accepted		76.0				pass	True	2.98	1
+7Y8J_H	7Y8J	H	L	A	author_id	H	121	H	119.0	IGHV7-4-1	1.0	119.0	accepted		75.0				pass	True	2.73	1
+7YD3_A	7YD3	A	B	M|N	author_id	A	120	H	120.0	IGHV7-4-1	1.0	120.0	accepted		76.0				pass			0
+7YD3_C	7YD3	C	D	O	author_id	C	119	H	119.0	IGHV7-4-1	1.0	119.0	accepted		76.0				pass			0
+7YD3_H	7YD3	H	L	I	author_id	H	119	H	119.0	IGHV7-4-1	1.0	119.0	accepted		76.0				pass			0
+7YI6_D	7YI6	D	B	A	author_id	D	220	H	119.0	IGHV7-4-1	1.0	119.0	accepted		75.0				pass	True	3.05	1
+7YI6_F	7YI6	F	E	C	author_id	F	214	H	119.0	IGHV7-4-1	1.0	119.0	accepted		75.0				pass	True	2.98	1
+8CBF_H	8CBF	H	L	E	author_id	H	220	H	125.0	IGHV3-9	1.0	125.0	accepted		76.0				pass	True	3.37	1
+8AWM_H	8AWM	H	L	A	author_id	H	216	H	120.0	IGHV3-30-5	1.0	120.0	accepted		76.0				pass	True	2.56	1
+8DP1_E	8DP1	E	F	B|K|L	author_id	E	225	H	125.0	IGHV3-74	1.0	125.0	accepted		76.0				pass	True	2.83	3
+8DP1_N	8DP1	N	O	J|V|X	author_id	N	225	H	125.0	IGHV3-74	1.0	125.0	accepted		76.0				pass	True	2.96	3
+8DP1_R	8DP1	R	M	A|D|W	author_id	R	225	H	125.0	IGHV3-74	1.0	125.0	accepted		76.0				pass	True	2.83	3
+2VXS_H	2VXS	H	L	A|B|F|T	author_id	H	216	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	3.85	2
+2VXS_I	2VXS	I	M	A|B|E|V	author_id	I	221	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	5.02	2
+2VXS_J	2VXS	J	N	C|D|Q|W	author_id	J	211	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	4.05	2
+2VXS_K	2VXS	K	O	C|D|P|X	author_id	K	217	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	4.91	2
+5HHV_H	5HHV	H	L	A	author_id	H	220	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	3.75	1
+5HHX_H	5HHX	H	L	A	author_id	H	215	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	4.03	1
+5HI3_C	5HI3	C	D	A|B	author_id	C	220	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	3.88	2
+5HI3_H	5HI3	H	L	A|B	author_id	H	220	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	3.97	2
+5HI4_C	5HI4	C	D	A|B	author_id	C	220	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	4.16	2
+5HI4_H	5HI4	H	L	A|B	author_id	H	220	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	4.22	2
+5HI5_C	5HI5	C	D	A|B	author_id	C	220	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	4.19	2
+5HI5_H	5HI5	H	L	A|B	author_id	H	220	H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	False	4.19	2
+8DY1_C2	8DY1	C2	C1	A|G|H	fallback_sequence	C	228	L,H	117.0	IGHV3-23	1.0	117.0	accepted		76.0				pass	False	4.03	1
+8DY1_D2	8DY1	D2	D1	B|K|L	fallback_sequence	D	229	L,H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	3.36	1
+8DY5_A2	8DY5	A2	A1	C|F	fallback_sequence	A	244	L,H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	3.55	1
+8DY5_B2	8DY5	B2	B1	D|H	fallback_sequence	B	244	L,H	118.0	IGHV3-23	1.0	118.0	accepted		76.0				pass	True	3.58	1
+8GUZ_A	8GUZ	A	B	G|J|T	author_id	A	219	H	120.0	IGHV3-23	1.0	120.0	accepted		75.0				pass			0
+8GUZ_C	8GUZ	C	D	AD|AE|L|M|N|O|P|Q	author_id	C	220	H	121.0	IGHV3-23	1.0	121.0	accepted		76.0				pass			0
+8H3C_B1	8H3C	B1	B2	F	fallback_sequence	A	224	H,K	116.0	IGHV3-23	1.0	116.0	accepted		76.0				pass	False	17.61	1
+8H3C_D1	8H3C	D1	D2	G	fallback_sequence	B	223	H,K	116.0	IGHV3-23	1.0	116.0	accepted		76.0				pass	False	5.08	1
+8IA6_A1	8IA6	A1	A2	J|K	fallback_sequence	A	222	H,K	115.0	IGHV3-23	1.0	115.0	accepted		76.0				pass			0
+8JEL_A	8JEL	A	B	E	author_id	A	216	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	2.61	1
+8JEL_C	8JEL	C	D	J	author_id	C	216	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	2.68	1
+8JEL_F	8JEL	F	G	H	author_id	F	213	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	2.85	1
+8JEL_I	8JEL	I	K	L	author_id	I	214	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	2.99	1
+8JEN_A	8JEN	A	B	I	author_id	A	217	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	3.44	1
+8JEN_C	8JEN	C	D	J	author_id	C	217	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	3.55	1
+8JEN_E	8JEN	E	F	M	author_id	E	217	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	2.64	1
+8JEN_G	8JEN	G	H	P	author_id	G	217	H	119.0	IGHV3-66	1.0	119.0	accepted		76.0				pass	True	2.41	1
+8R40_A1	8R40	A1	R2	C|J	fallback_sequence	R	240	H,L	126.0	IGHV1-69	1.0	126.0	accepted		75.0				pass	False	42.17	1
+8R40_R1	8R40	R1	A2	G|H	fallback_sequence	A	242	H,L	127.0	IGHV1-69	1.0	127.0	accepted		76.0				pass	False	43.81	1
+9KEP_D	9KEP	D	A	B	author_id	D	125	H	125.0	IGHV1-69	1.0	125.0	accepted		75.0				pass	True	3.08	1
+8SHW_C	8SHW	C	A	B	author_id	C	215	H	118.0	IGHV3-30	1.0	118.0	accepted		76.0				pass	True	3.05	1
+8SHW_H	8SHW	H	L	Q	author_id	H	217	H	118.0	IGHV3-30	1.0	118.0	accepted		76.0				pass	True	3.12	1
+8TFE_A	8TFE	A	B	E|F	author_id	A	220	H	120.0	IGHV1-69	1.0	120.0	accepted		76.0				pass			0
+8THZ_H	8THZ	H	L	A|D	author_id	H	225	H	120.0	IGHV1-69	1.0	120.0	accepted		76.0				pass	True	3.03	2
+8U1P_B	8U1P	B	C	A	author_id	B	121	H	121.0	IGHV1-2	1.0	121.0	accepted		75.0				pass	False	4.21	1
+8VK1_C	8VK1	C	B	A	author_id	C	225	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.5	1
+8VK1_F	8VK1	F	E	D	author_id	F	226	H	123.0	IGHV3-23	1.0	123.0	accepted		76.0				pass	True	3.56	1
+8VTR_A	8VTR	A		B|C	author_id	A	215	H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass			0
+8VTP_A	8VTP	A	G	AA|J	author_id	A	219	H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass			0
+8VUI_A	8VUI	A	G	D|R	author_id	A	217	H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass	True	2.58	1
+8VVM_A	8VVM	A	G	I	author_id	A	219	H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass	True	2.29	1
+8VVO_A	8VVO	A	G	I	author_id	A	219	H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass	True	2.24	1
+9NWU_A2	9NWU	A2	B1	AA|AB	fallback_sequence	C	223	K,H	116.0	IGHV3-21	1.0	116.0	accepted		76.0				pass			0
+9NWU_B2	9NWU	B2	A1	AD|R	fallback_sequence	D	226	K,H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass			0
+9NWU_C2	9NWU	C2	D1	L	fallback_sequence	A	228	K,H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass			0
+9NWU_D2	9NWU	D2	C1	G	fallback_sequence	B	226	K,H	117.0	IGHV3-21	1.0	117.0	accepted		76.0				pass			0
+8Z95_A	8Z95	A	B	C|D	author_id	A	209	H	114.0	IGHV7-4-1	1.0	114.0	accepted		76.0				pass			0
+8DS7_H	8DS7	H	L	M	author_id	H	214	H	117.0	IGHV1-46	1.0	117.0	accepted		76.0				pass	True	3.68	1
+9DQ5_H	9DQ5	H	L	C	author_id	H	213	H	117.0	IGHV1-46	1.0	117.0	accepted		76.0				pass	True	2.86	1
+9DQ5_I	9DQ5	I	M	D	author_id	I	213	H	117.0	IGHV1-46	1.0	117.0	accepted		76.0				pass	True	3.13	1
+9MI3_B	9MI3	B	D	A	author_id	B	128	H	128.0	IGHV1-24	1.0	128.0	accepted		76.0				pass	True	3.48	1
+9MI3_E	9MI3	E	F	C	author_id	E	128	H	128.0	IGHV1-24	1.0	128.0	accepted		76.0				pass	True	3.3	1
+9MI3_H	9MI3	H	L	K	author_id	H	128	H	128.0	IGHV1-24	1.0	128.0	accepted		76.0				pass	True	2.3	1
+9GFG_A	9GFG	A	B	N	author_id	A	217	H	120.0	IGHV1-3	1.0	120.0	accepted		76.0				pass			0
+9GFG_E	9GFG	E	F	Q	author_id	E	200	H	120.0	IGHV1-3	1.0	120.0	accepted		76.0				pass			0
+9GFG_H	9GFG	H	L	I	author_id	H	217	H	120.0	IGHV1-3	1.0	120.0	accepted		76.0				pass			0
+9I3X_H	9I3X	H	L	C|G|I	author_id	H	228	H	124.0	IGHV1-46	1.0	124.0	accepted		76.0				pass			0
+9RIQ_H	9RIQ	H	L	A|B|C	author_id	H	124	H	124.0	IGHV1-46	1.0	124.0	accepted		76.0				pass	True	3.36	3
+9RIR_H	9RIR	H	L	A|B|C	author_id	H	118	H	118.0	IGHV7-4-1	1.0	118.0	accepted		76.0				pass	True	3.01	3
+9I4B_H	9I4B	H	L	D	author_id	H	219	H	124.0	IGHV3-23	1.0	124.0	accepted		76.0				pass			0
+9RIP_H	9RIP	H	L	A|B	author_id	H	124	H	124.0	IGHV3-23	1.0	124.0	accepted		76.0				pass	True	3.08	2
+9I4E_A	9I4E	A	B	J	author_id	A	221	H	120.0	IGHV7-4-1	1.0	120.0	accepted		76.0				pass			0
+9RII_H	9RII	H	L	B|C	author_id	H	120	H	120.0	IGHV7-4-1	1.0	120.0	accepted		76.0				pass	True	3.36	2
+9IA3_B	9IA3	B	A	E|F	author_id	B	228	H	124.0	IGHV1-69	1.0	124.0	accepted		76.0				pass	True	2.78	1
+9MII_H	9MII	H	L	A|AF	author_id	H	119	H	119.0	IGHV1-2	1.0	119.0	accepted		76.0				pass	True	3.22	1
+9MIC_H	9MIC	H	L	C	author_id	H	221	H	120.0	IGHV1-2	1.0	120.0	accepted		76.0				pass	True	2.95	1
+9MIA_H	9MIA	H	L	A	author_id	H	121	H	121.0	IGHV1-2	1.0	121.0	accepted		76.0				pass	True	2.79	1
+9MIA_K	9MIA	K	N	C	author_id	K	121	H	121.0	IGHV1-2	1.0	121.0	accepted		76.0				pass	True	2.79	1
+9MIA_P	9MIA	P	R	E	author_id	P	121	H	121.0	IGHV1-2	1.0	121.0	accepted		76.0				pass	True	2.79	1
+9MID_H	9MID	H	L	C	author_id	H	210	H	121.0	IGHV1-2	1.0	121.0	accepted		76.0				pass	True	2.7	1
+9MIB_H	9MIB	H	L	A|C	author_id	H	123	H	123.0	IGHV1-2	1.0	123.0	accepted		76.0				pass	True	2.47	2
+9MIB_K	9MIB	K	N	C|E	author_id	K	123	H	123.0	IGHV1-2	1.0	123.0	accepted		76.0				pass	True	2.47	2
+9MIB_P	9MIB	P	R	A|E	author_id	P	123	H	123.0	IGHV1-2	1.0	123.0	accepted		76.0				pass	True	2.47	2
+9MIF_H	9MIF	H	L	C	author_id	H	224	H	123.0	IGHV1-2	1.0	123.0	accepted		76.0				pass	True	2.83	1
+9MI0_H	9MI0	H	L	A	author_id	H	122	H	122.0	IGHV1-2	1.0	122.0	accepted		75.0				pass	True	3.15	1
+9MI0_K	9MI0	K	N	C	author_id	K	122	H	122.0	IGHV1-2	1.0	122.0	accepted		75.0				pass	True	3.15	1
+9MI0_P	9MI0	P	R	E	author_id	P	122	H	122.0	IGHV1-2	1.0	122.0	accepted		75.0				pass	True	3.15	1
+9MJ3_H	9MJ3	H	L	C	author_id	H	220	H	122.0	IGHV1-2	1.0	122.0	accepted		75.0				pass	True	2.61	1
+9MMJ_B	9MMJ	B	A	D	author_id	B	207	H	114.0	IGHV3-23	1.0	114.0	accepted		76.0				pass	False	4.0	1
+9MZ6_B	9MZ6	B	A	D	author_id	B	207	H	114.0	IGHV3-23	1.0	114.0	accepted		76.0				pass	False	4.05	1
+9MZ7_B	9MZ7	B	A	D	author_id	B	209	H	114.0	IGHV3-23	1.0	114.0	accepted		76.0				pass	True	3.89	1
+9MZ8_B	9MZ8	B	A	D|G	author_id	B	209	H	114.0	IGHV3-23	1.0	114.0	accepted		76.0				pass	True	3.84	1
+9DSR_A	9DSR	A	B	C	author_id	A	218	H	123.0	IGHV3-30-5	1.0	123.0	accepted		76.0				pass	True	3.0	1
+9DST_C	9DST	C	D	A|B	author_id	C	217	H	123.0	IGHV3-30-5	1.0	123.0	accepted		76.0				pass	True	2.86	1
+9NQZ_E	9NQZ	E	D	A|C	author_id	E	125	H	125.0	IGHV3-21	1.0	125.0	accepted		76.0				pass	True	2.38	2
+9NQZ_G	9NQZ	G	F	B|C	author_id	G	125	H	125.0	IGHV3-21	1.0	125.0	accepted		76.0				pass	True	2.54	2
+9NQZ_H	9NQZ	H	L	A|B	author_id	H	125	H	125.0	IGHV3-21	1.0	125.0	accepted		76.0				pass	True	2.27	2
+9PUO_A	9PUO	A	B	C	author_id	A	214	H	121.0	IGHV1-69	1.0	121.0	accepted		75.0				pass	True	3.3	1
+9PUO_D	9PUO	D	E	F	author_id	D	214	H	119.0	IGHV1-69	1.0	119.0	accepted		76.0				pass	True	3.24	1
+9IHC_H	9IHC	H	L	B	author_id	H	225	H	126.0	IGHV3-21	1.0	126.0	accepted		76.0				pass	True	2.69	1
+9PZI_F	9PZI	F	E	G	author_id	F	221	H	126.0	IGHV3-21	1.0	126.0	accepted		76.0				pass	True	2.84	1
+6BLA_H	6BLA	H	L	A|D|G|J|U	author_id	H	225	H	122.0	IGHV1-18	1.0	122.0	accepted		75.0				pass			0
+9ULL_A	9ULL	A	B	K	author_id	A	216	H	119.0	IGHV3-21	1.0	119.0	accepted		76.0				pass	True	2.54	1
+9ULL_C	9ULL	C	D	J	author_id	C	213	H	119.0	IGHV3-21	1.0	119.0	accepted		76.0				pass	True	2.45	1
+9ULM_A	9ULM	A	B	Y	author_id	A	214	H	119.0	IGHV3-21	1.0	119.0	accepted		76.0				pass	True	2.59	1
+9ULM_C	9ULM	C	D	X	author_id	C	213	H	119.0	IGHV3-21	1.0	119.0	accepted		76.0				pass	True	2.53	1
+9V5N_A1	9V5N	A1	A2	I|J	fallback_sequence	A	225	H,K	114.0	IGHV3-23	1.0	114.0	accepted		75.0				pass			0
+9V5N_B1	9V5N	B1	B2	O|P	fallback_sequence	B	222	H,K	115.0	IGHV3-23	1.0	115.0	accepted		75.0				pass			0
+9V5N_D1	9V5N	D1	D2	T|V	fallback_sequence	C	220	H,K	114.0	IGHV3-23	1.0	114.0	accepted		75.0				pass			0
+8BYU_H	8BYU	H	L	A|I	author_id	H	222	H	121.0	IGHV1-69	1.0	121.0	accepted		76.0				pass	True	3.35	1
+8SDF_B	8SDF	B	C	A	author_id	B	217	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	True	3.07	1
+8SDF_H	8SDF	H	L	Z	author_id	H	227	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	True	2.95	1
+8YUB_A	8YUB	A	B	F	author_id	A	228	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	True	2.91	1
+8YUB_D	8YUB	D	E	C	author_id	D	228	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	True	2.82	1
+9Z1G_G	9Z1G	G	H	AF|AM|AN|N|T	author_id	G	219	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	True	3.11	1
+9Z1G_I	9Z1G	I	J	AG|AH|AO|O	author_id	I	227	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	True	2.93	1
+9Z1G_X	9Z1G	X	Y	AP|Z	author_id	X	219	H	127.0	IGHV1-2	1.0	127.0	accepted		76.0				pass	True	2.99	1
+9Z5H_A	9Z5H	A	B	X	author_id	A	224	H	121.0	IGHV3-23	1.0	121.0	accepted		76.0				pass	True	2.71	1

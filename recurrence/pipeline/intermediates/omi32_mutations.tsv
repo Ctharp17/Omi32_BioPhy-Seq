@@ -1,0 +1,14 @@
+chain	germline_allele	seq_pos	kabat_pos	germline_aa	mutant_aa	mutation	region	in_framework
+HC	IGHV3-33*01	1	1	Q	E	Q1E	framework	yes
+HC	IGHV3-33*01	31	31	S	N	S31N	CDR-H1	yes
+HC	IGHV3-33*01	51	51	I	Y	I51Y	CDR-H2	yes
+HC	IGHV3-33*01	56	55	S	G	S55G	CDR-H2	yes
+HC	IGHV3-33*01	59	58	Y	F	Y58F	CDR-H2	yes
+HC	IGHV3-33*01	88	84	A	V	A84V	framework	yes
+LC	IGKV3-20*01	1	1	E	A	E1A	framework	yes
+LC	IGKV3-20*01	3	3	V	R	V3R	framework	yes
+LC	IGKV3-20*01	4	4	L	M	L4M	framework	yes
+LC	IGKV3-20*01	29	28	V	I	V28I	CDR-L1	yes
+LC	IGKV3-20*01	33	32	Y	F	Y32F	CDR-L1	yes
+LC	IGKV3-20*01	94	NA	S	T	S94T (sequential)	outside V region	no
+LC	IGKV3-20*01	107	NA	E	D	E107D (sequential)	outside V region	no

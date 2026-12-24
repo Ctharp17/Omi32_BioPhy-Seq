@@ -1,0 +1,13 @@
+color #ffffff :1.M
+color #d6a4d6 :31.M
+color #8b008b :51.M
+color #a334a3 :56.M
+color #d19ad1 :59.M
+color #f0dff0 :88.M
+color #dcb2dc :1.N
+color #f8f0f8 :3.N
+color #faf4fa :4.N
+color #faf4fa :29.N
+color #faf4fa :33.N
+color #f8eff8 :94.N
+color #fefdfe :107.N

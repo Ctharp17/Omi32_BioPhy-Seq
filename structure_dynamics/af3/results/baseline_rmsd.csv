@@ -1,0 +1,3 @@
+label,structure_a,structure_b,color,H+L,LCDR1,HCDR2
+Germline: 11OO (bound) vs 11OU (unbound),./11OO.cif,./11OU.cif,red,0.532,2.41,2.581
+Omi32 (mature): 11OL (bound) vs 11OR (unbound),./11OL.cif,./11OR.cif,blue,0.471,0.745,0.918

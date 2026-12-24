@@ -1,0 +1,4 @@
+calldef	chain	scope	pair_class	E_bin	n_pairs	median_log_or
+C0	LC	family	cold-cold	>=100	496	0.14507981503747014
+C0	LC	family	cold-hot	>=100	1024	0.09946947248091995
+C0	LC	family	hot-hot	>=100	496	0.11647594430617356

@@ -1,0 +1,19 @@
+item	status	time	note
+S0	done	2026-11-19_03:12:07	inventory.tsv written; only 6b/6c (approved) need raw re-walk
+F-archive	done	2026-11-19_03:13:44	archive_pre_spec33_20261119 (+MANIFEST.md5)
+F1-F6	done	2026-11-19_03:23:16	F1 overflow bins (1d,1e,1f,M,adjusted); F2 M; F3 1b; F4 Wu/Cao (check 1.9e-16); F5 2g CALLDEF; F6 banners + 2f_distance/2f_mirror CALLDEF; C0 PNG equality for 2f_distance,2f_mirror,2g
+1	done	2026-11-19_03:25:22	S_estimator_comparison CALLDEF (C0 PNG equal); S_depth_rarefaction patched, C0 PNG equal (rarefaction + tertiles); C1 render waits for item 2
+3	done	2026-11-19_03:25:38	C1 LC broad rows (spec31, spec30) = IGKV only: 551,181 clones = IGKV subset of the C1 LC table (IGLV 320,342 excluded); no rerun
+2	done	2026-11-19_03:27:16	33_depth_C1.py; C0 repro PASS (rarefaction_summary + depth_tertiles max diff <=1.8e-15); C1 tables + S_depth_rarefaction CALLDEF renders
+10	done	2026-11-19_03:32:01	exploratory/README.md line added; 3a/3b not rerun
+4	done	2026-11-19_03:34:40	33_tableSX_C1.py check PASS (single-site 1.6e-16; coupling exact); scenarios a/b under C1; c (AHo) not recomputed
+6b-extract	done	2026-11-19_03:39:33	33_silent_broad.py: reproduction PASS exact (family-scope clones/calls equal); HC 301s, LC 291s
+6c-extract	done	2026-11-19_03:42:08	33_multihit_C1.py: reproduction PASS exact (T,R,SP,donors + screen flags, HC and LC); MIN_N=1/2 walks ~5 min per chain each
+5	done	2026-11-19_03:54:35	33_ising_C1.py check PASS (C0 OAS LC germline: 6/6 rows, J diff 3e-17); C1 152 rows
+6	done	2026-11-19_04:04:47	33_coupling_epistasis_C1.py check PASS (80/80 rows, r diff 9e-17); C1 table written
+6b	done	2026-11-19_04:04:47	33_silent_broad_2g.py: germline check exact; broad run B=1000; xcheck AGREE (broad extract == 23k silent flags at 7 codons); note: 2g needed no re-walk (23k calls cover all clones), extract used as independent cross-check
+6c	done	2026-11-19_04:04:47	33_multihit_C1.py analyse: i51y_units_C1, i51y_empirical_baseline_v2_C1, estimates_empirical_positional_C1; replaces partial versions
+7	done	2026-11-19_04:04:47	33_same_start_C1.py check PASS (non-VB estimators exact; VB comparison estimators stochastic, not gating); C1 126 rows
+9	superseded	2026-11-19_04:04:47	by 6c: rebuilt rate tables make the empirical expectation C1 (no _partial file written)
+8-repro	done	2026-11-19_04:06:17	33_silent_RS_C1.py repro PASS (positional 8.7e-11, specific 3.6e-12, 0 unmatched)
+S1	STOP	2026-11-19_04:21:16	HANDBACK_33.md written

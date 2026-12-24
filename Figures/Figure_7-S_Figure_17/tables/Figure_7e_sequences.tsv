@@ -1,0 +1,12 @@
+row	label	window_seq51-59	n_diff_vs_germline	V_region_aa_mutations	antigen
+1	Omi-32 germline (11OU)	IWYDGSNKY	0	0	SARS-CoV-2 spike
+2	9NOA	IWYDGSQKY	1	8	P. falciparum CSP
+3	8AWL	IWYDGSKKY	1	14	RVFV Gn glycoprotein
+4	7SN1	IWYDGTNTY	2	2	SARS-CoV-2 spike
+5	6LUN	IWYDGTNKD	2	5	SCF/c-KIT
+6	5BVJ	IWYDGDNQY	2	6	IL-1β
+7	7RQP	IWFDGSNIY	2	11	P. falciparum CSP
+8	5XAJ	IWYDGSKTY	2	14	Dengue virus E
+9	8FAB	IWYNGSRTY	3	13	antigen unknown (myeloma IgG)
+10	2IG2	IWDDGSDQH	4	19	antigen unknown (myeloma IgG)
+11	Omi-32 (11OR)	YWYDGGNKF	3	6	SARS-CoV-2 spike

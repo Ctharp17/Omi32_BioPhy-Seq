@@ -1,0 +1,10 @@
+lineage_rule	scope	n_I51Y_clones	n_I51Y_lineages	n_merged_lineages	n_I51Y_clones_in_merged_lineages	lineages_among_all_eligible_clones	eligible_clones	subjectA_pair_merged
+any_J_0.80	germline	3	3	0	0	852678	1126762	False
+any_J_0.80	family	60	55	3	8	852678	1126762	
+any_J_0.80	broad	199	176	10	33	852678	1126762	
+same_J_0.80	germline	3	3	0	0	865958	1126762	False
+same_J_0.80	family	60	55	3	8	865958	1126762	
+same_J_0.80	broad	199	180	9	28	865958	1126762	
+same_J_0.85	germline	3	3	0	0	945511	1126762	False
+same_J_0.85	family	60	60	0	0	945511	1126762	
+same_J_0.85	broad	199	198	1	2	945511	1126762	

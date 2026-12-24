@@ -1,0 +1,4 @@
+calldef	chain	scope	pair_class	E_bin	n_pairs	median_log_or
+C2	LC	germline	cold-cold	>=100	496	-0.6490745341743903
+C2	LC	germline	cold-hot	>=100	1024	-0.4738281818829575
+C2	LC	germline	hot-hot	>=100	496	-0.2581000680426908

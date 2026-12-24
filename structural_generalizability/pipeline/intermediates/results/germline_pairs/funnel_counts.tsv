@@ -1,0 +1,13 @@
+species	group	antibodies	with_unbound	with_bound	pair_any_res	pair_bound_le3p5
+human	a	78	42	53	17	14
+human	b	113	44	89	20	18
+human	a|b	146	58	115	27	24
+human	a&b	45	28	27	10	8
+human	a_only	33	14	26	7	6
+human	b_only	68	16	62	10	10
+non-human	a	13	7	13	7	7
+non-human	b	42	16	35	9	8
+non-human	a|b	52	21	45	14	13
+non-human	a&b	3	2	3	2	2
+non-human	a_only	10	5	10	5	5
+non-human	b_only	39	14	32	7	6

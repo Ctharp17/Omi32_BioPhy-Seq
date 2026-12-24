@@ -1,0 +1,2 @@
+chain	scope	pair	focal	mh_log_or	codon_distance	pctile_all_pairs	pctile_distance_matched	n_distance_matched	pctile_distance_and_hotspot_matched
+LC	broad	LC28-32	True	0.1812616498117071	4.0	46.69975186104218	31.980906921241047	419	40.0

@@ -1,0 +1,4 @@
+dataset	n_antibodies_HC	n_antibodies_LC	n_antibodies_total	n_donors	n_genes_family_scope	role
+Wu	7327	5999	13326	188.0	26	R1 recurrence primary (raw donor prevalence; 3-dataset concordance anchor)
+Cao	3009	3016	6025		26	R1/R2 robustness check (curated; no donor concept; underpowered for coupling)
+OAS-switched	37884	8864	46748	92.0	28	R2 selection-coupling primary; R1 S5F-corrected enrichment track

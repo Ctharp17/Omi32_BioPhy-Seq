@@ -1,0 +1,14 @@
+chain	seq_pos	kabat_pos	imgt_pos	germline_aa	omi32_aa	region	imgt_region
+HC	1	1	1	Q	E	framework	framework
+HC	31	31	36	S	N	CDR-H1	CDR1
+HC	51	51	56	I	Y	CDR-H2	CDR2
+HC	56	55	63	S	G	CDR-H2	CDR2
+HC	59	58	66	Y	F	CDR-H2	framework
+HC	88	84	96	A	V	framework	framework
+LC	1	1	1	E	A	framework	framework
+LC	3	3	3	V	R	framework	framework
+LC	4	4	4	L	M	framework	framework
+LC	29	28	29	V	I	CDR-L1	CDR1
+LC	33	32	38	Y	F	CDR-L1	CDR1
+LC	94	93	109	S	T	CDR-L3	CDR3
+LC	107	105	125	E	D	framework	framework

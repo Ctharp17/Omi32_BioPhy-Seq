@@ -1,0 +1,9 @@
+chain	scope	item_type	imgt_pos	dest_aa	quantity	estimator	estimate	ci_low	ci_high	ci_method
+LC	broad	pos	29		replacement	clone_pooled	1.564263247207402	1.4888959501691723	1.675021597402569	donor_bootstrap
+LC	broad	pos	29		replacement	glmm_marginal	1.646986918092747	1.5350574092964633	1.7549596973502453	donor_bootstrap(refit,B=2000)
+LC	broad	pos	38		replacement	clone_pooled	1.6344566185515605	1.5916544024723198	1.686002925803509	donor_bootstrap
+LC	broad	pos	38		replacement	glmm_marginal	1.6860573678739001	1.6096925222023455	1.7762082371085974	donor_bootstrap(refit,B=2000)
+LC	broad	sub	29	I	specific	clone_pooled	3.809478645502795	3.446051407860432	4.262675846560606	donor_bootstrap
+LC	broad	sub	29	I	specific	glmm_marginal	3.8924461765123874	3.3156956682055996	4.358888631405447	donor_bootstrap(refit,B=2000)
+LC	broad	sub	38	F	specific	clone_pooled	1.3048565382099298	1.202021104388936	1.4724756844366993	donor_bootstrap
+LC	broad	sub	38	F	specific	glmm_marginal	1.4001757936850332	1.193955879474944	1.650387764363762	donor_bootstrap(refit,B=2000)

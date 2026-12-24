@@ -1,0 +1,16 @@
+calldef	chain	scope	pair_class	E_bin	n_pairs	median_log_or
+C4	HC	germline	cold-cold	<5	110	-0.20340055682545324
+C4	HC	germline	cold-cold	5-20	100	-0.024072692500852443
+C4	HC	germline	cold-cold	20-50	87	0.08549278483802862
+C4	HC	germline	cold-cold	50-100	72	0.1157188942654224
+C4	HC	germline	cold-cold	>=100	86	0.13956863893458354
+C4	HC	germline	cold-hot	<5	104	-0.2749487878224478
+C4	HC	germline	cold-hot	5-20	113	-0.09427794028085663
+C4	HC	germline	cold-hot	20-50	161	-0.017250233754867797
+C4	HC	germline	cold-hot	50-100	153	0.07768403468561273
+C4	HC	germline	cold-hot	>=100	499	0.11999690186238887
+C4	HC	germline	hot-hot	<5	4	-0.20778126060340096
+C4	HC	germline	hot-hot	5-20	24	-0.03545945504042064
+C4	HC	germline	hot-hot	20-50	27	0.06588001520242996
+C4	HC	germline	hot-hot	50-100	48	0.07146466054224604
+C4	HC	germline	hot-hot	>=100	425	0.11235863262974849

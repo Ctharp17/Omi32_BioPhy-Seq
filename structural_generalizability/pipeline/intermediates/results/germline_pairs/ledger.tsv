@@ -1,0 +1,57 @@
+stage	item	check	outcome	detail
+G1 title hand-check	1EGJ	title_regex	false_positive	"antigen name contains ""precursor"" (cytokine receptor), mature antibody | DOMAIN 4 OF THE BETA COMMON CHAIN IN COMPLEX WITH AN ANTIBODY"
+G1 title hand-check	1XFP	title_regex	false_positive	cAb-Lys3 CDR2 germline-reversion MUTANT of a mature VHH (single-loop reversion, not a germline antibody) | Crystal structure of the CDR2 germline reversion mutant of cAb-Lys3 in complex with hen eg
+G1 title hand-check	2H9G	title_regex	false_positive	phage-derived Fab BdF1; no germline claim (matched antigen field) | Crystal structure of phage derived Fab BdF1 with human Death Receptor 5 (DR5)
+G1 title hand-check	2IBZ	title_regex	false_positive	cytochrome bc1 complex; not an antibody germline | Yeast Cytochrome BC1 Complex with Stigmatellin
+G1 title hand-check	3F12	title_regex	false_positive	"paper title ""Germline V-genes sculpt...""; structure is mature 8F9 Fab | Germline V-genes sculpt the binding site of a family of antibodies neutralizing human cyto"
+G1 title hand-check	4EVN	title_regex	false_positive	CR6261 somatic heavy + germline-reverted light only (partial) | Crystal Structure of Fab CR6261 (somatic heavy chain with germline-reverted light chain)
+G1 title hand-check	4RWY	title_regex	false_positive	"""VH1-46 germline-derived"" = mature bnAb 8ANC131 | Crystal structure of VH1-46 germline-derived CD4-binding site-directed antibody 8ANC131 in"
+G1 title hand-check	4RX4	title_regex	false_positive	"""germline-derived"" = mature 8ANC134 | Crystal structure of VH1-46 germline-derived CD4-binding site-directed antibody 8ANC134 in"
+G1 title hand-check	4YFL	title_regex	false_positive	"""germline-derived"" = mature 1B2530 | Crystal structure of VH1-46 germline-derived CD4-binding site-directed antibody 1B2530 in "
+G1 title hand-check	5F96	title_regex	false_positive	"""germline-derived"" = mature CH235.12 | Crystal structure of broadly neutralizing VH1-46 germline-derived CD4-binding site-directe"
+G1 title hand-check	5F9O	title_regex	false_positive	"""germline-derived"" = mature CH235.09 | Crystal structure of broadly neutralizing VH1-46 germline-derived CD4-binding site-directe"
+G1 title hand-check	5F9W	title_regex	false_positive	"""germline-derived"" = mature CH235 | Crystal structure of broadly neutralizing VH1-46 germline-derived CD4-binding site-directe"
+G1 title hand-check	5IES	title_regex	uncertain	VRC01c-HuGL2 naive-donor (sequence decides) | Crystal structure of VRC01c-HuGL2 Fab from an HIV-1 naive donor in complex with with a ger
+G1 title hand-check	5IF0	title_regex	uncertain	same | Crystal structure of VRC01c-HuGL2 Fab from an HIV-1 naive donor in complex with with a ger
+G1 title hand-check	5IFA	title_regex	uncertain	same | Crystal structure of unbound VRC01c-HuGL2 Fab from an HIV-1 naive donor at 1.82 A
+G1 title hand-check	6D2P	title_regex	uncertain	naive-donor IOMA-class Fab (sequence decides) | Crystal structure of IOMA-class CLK31 Fab from an HIV-1 naive donor in complex with a germ
+G1 title hand-check	6NF5	title_regex	uncertain	BG18-like precursor HMP1 (vaccine/lineage precursor; sequence decides) | BG505 MD64 N332-GT5 SOSIP trimer in complex with BG18-like precursor HMP1 fragmentantigen 
+G1 title hand-check	6NFC	title_regex	uncertain	BG18-like precursor HMP42 (macaque; sequence decides) | BG505 MD64 N332-GT5 SOSIP trimer in complex with BG18-like precursor HMP42 fragmentantigen
+G1 title hand-check	6V4Q	title_regex	uncertain	MR78-like naive-donor Fab (sequence decides) | Crystal structure of a MR78-like antibody naive-1 Fab
+G1 title hand-check	7KFV	title_regex	false_positive	"""germline-biased"" response; mature C1A-B12 | Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-B12 Fab)"
+G1 title hand-check	7KFW	title_regex	false_positive	mature C1A-B3 | Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-B3 Fab)
+G1 title hand-check	7KFX	title_regex	false_positive	mature C1A-C2 | Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-C2 Fab)
+G1 title hand-check	7KFY	title_regex	false_positive	mature C1A-F10 | Structural basis for a germline-biased antibody response to SARS-CoV-2 (RBD:C1A-F10 Fab)
+G1 title hand-check	7MWW	title_regex	false_positive	"antigen ""Core protein precursor"" | Structure of hepatitis C virus envelope full-length glycoprotein 2 (eE2) from J6 genotype"
+G1 title hand-check	7MWX	title_regex	false_positive	"antigen ""Core protein precursor"" | Structure of the core ectodomain of the hepatitis C virus envelope glycoprotein 2 with tam"
+G1 title hand-check	7OW1	title_regex	false_positive	"antigen ""Amyloid-beta precursor protein"" | Crystal Structure of TAP01 in complex with amyloid beta peptide"
+G1 title hand-check	7OXN	title_regex	false_positive	"antigen ""Amyloid-beta precursor protein"" | Crystal Structure of TAP01 in complex with cyclised amyloid beta peptide"
+G1 title hand-check	8BS8	title_regex	false_positive	"bovine ""naive"" ultralong antibody, not germline/UCA | Bovine naive ultralong antibody AbD08 collected at 100K"
+G1 title hand-check	8CIF	title_regex	false_positive	bovine naive ultralong | Bovine naive ultralong antibody AbD08 collected at 293K
+G1 title hand-check	8F9M	title_regex	false_positive	polyclonal Fab from immunized mice (germline-targeting immunogen) | HIV Env germline targeting BG505_MD64_N332-GT5 SOSIP in complex with V3-glycan polyclonal 
+G1 title hand-check	8P2T	title_regex	false_positive	bovine naive ultralong | Bovine naive ultralong antibody AbD08* collected at 100K
+G1 title hand-check	8P6H	title_regex	false_positive	bovine naive ultralong | Bovine naive ultralong antibody AbBLV5B8* collected at 100K
+G1 title hand-check	9CF6	title_regex	false_positive	germline-targeting immunogen eODgt8 with vaccine-elicited mature Fab | Germline-targeting HIV-1 gp120 engineered outer domain eODgt8 in complex with Fab eOD-CL02
+G1 title hand-check	9CF7	title_regex	false_positive	same (eOD-PL01.1) | Germline-targeting HIV-1 gp120 engineered outer domain eODgt8 in complex with Fab eOD-PL01
+G1 title hand-check	9CFA	title_regex	false_positive	same (eOD-CL04.1) | Germline-targeting HIV-1 gp120 engineered outer domain eODgt8 in complex with Fab eOD-CL04
+G1 title hand-check	9OAO	title_regex	false_positive	germline-targeting immunogen with trial-elicited mature Fab | Crystal structure of antibody Fab G001-0087 from IAVI G001 human trial in complex with a g
+G1 title hand-check	9OAP	title_regex	false_positive	same | Crystal structure of antibody Fab G001-58 from IAVI G001 human trial in complex with a ger
+G1 title hand-check	9OAQ	title_regex	false_positive	same | Crystal structure of antibody Fab G001-59 from IAVI G001 human trial in complex with a ger
+G1 title hand-check	9OAR	title_regex	false_positive	same | Crystal structure of antibody Fab G001-179 from IAVI G001 human trial in complex with a ge
+G1 title hand-check	9OAS	title_regex	false_positive	same | Crystal structure of antibody Fab G001-14 from IAVI G001 human trial in complex with a ger
+G1 companion	11OO_K	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	SARS-CoV-2 Omicron BA.4 RBD in complex with Omi32 germline Fab and LC-Kappa VHH
+G1 companion	11OQ_K	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	SARS-CoV-2 Omicron BA.1 RBD in complex with Omi32 germline Fab and LC-Kappa VHH
+G1 companion	11OU_K	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Omi32 germline Fab in complex with LC-Kappa VHH
+G1 companion	5CEZ_D	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Crystal Structure of the BG505 SOSIP gp140 HIV-1 Env trimer in Complex with an early putat
+G1 companion	5CEZ_H	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Crystal Structure of the BG505 SOSIP gp140 HIV-1 Env trimer in Complex with an early putat
+G1 companion	6OL7_A	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Crystal structure of glVRC01 scFv in complex with anti-idiotype iv8 scFv
+G1 companion	7JLK_H	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Crystal structure of glVRC01 Fab in complex with anti-idiotype iv1 scFv
+G1 companion	7JLN_A	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Crystal structure of glVRC01 Fab in complex with anti-idiotype iv9 Fab
+G1 companion	7UGN_M	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Cryo-EM structure of BG24 inferred germline Fabs with germline CDR3s and 10-1074 Fabs in c
+G1 companion	7UGO_M	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Cryo-EM structure of BG24 inferred germline Fabs with mature CDR3s and 10-1074 Fabs in com
+G1 companion	7UGP_G	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Cryo-EM structure of BG24 Fabs with an inferred germline light chain and 10-1074 Fabs in c
+G1 companion	7UGP_M	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Cryo-EM structure of BG24 Fabs with an inferred germline light chain and 10-1074 Fabs in c
+G1 companion	7UGQ_G	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Cryo-EM structure of BG24 Fabs with an inferred germline CDRL1 and 10-1074 Fabs in complex
+G1 companion	7UGQ_M	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Cryo-EM structure of BG24 Fabs with an inferred germline CDRL1 and 10-1074 Fabs in complex
+G1 companion	8E1P_B	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Crystal structure of BG505 SOSIP.v4.1-GT1.2 trimer in complex with gl-PGV20 and PGT124 Fab
+G1 companion	9DHW_E	VH germline id<0.95 in title-flagged multi-antibody entry	not_germline	Q23.MD39 in Complex with Fabs from antibodies CH01 iGL and 35O22

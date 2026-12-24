@@ -1,0 +1,14 @@
+VH	rep_unbound	gene	state	rep_entry	rep_res	rep_class	rep_contact	rep_same_entry	rep_value	rep_min	rep_max	resfirst_value	median_all_entries	n_entries	spike_binder
+QVRVVQSGAEVK...	9ECX_C	IGHV1-24	other	9MI3	3.23	protein/peptide	True	False	4.356	2.605	4.458	4.356	4.356	1	True
+QVQLVQSGAEVK...	9IA4_B	IGHV1-69	other	9IA3	1.11	protein/peptide	True	False	3.613	3.613	3.613	3.613	3.613	1	False
+QVQLVQSGAEVK...	4LRN_H	IGHV1-69	other	4M8Q	2.89	protein/peptide	True	False	3.5389999999999997	3.532	3.546	3.5389999999999997	3.5389999999999997	1	False
+QVQVVQSGAEVR...	3LMJ_H	IGHV1-24	other	3LQA	3.4	protein/peptide	True	False	3.285	3.285	3.285	3.285	3.285	1	False
+EVQLVESGGGLV...	6U8C_D	IGHV3-66	other	5BJZ	1.95	protein/peptide	True	False	2.7699999999999996	2.76	2.78	2.7699999999999996	2.7699999999999996	1	False
+QVQLVESGGGLV...	8GV0_C	IGHV3-23	other	8GUZ	1.79	hapten	False	False	2.5330000000000004	2.491	2.575	2.5330000000000004	2.5330000000000004	1	False
+QVKLVESGGGVV...	7RQP_A	IGHV3-30-5	other	7RQR	2.23	protein/peptide	True	False	2.341	2.299	2.383	2.341	2.341	5	False
+QVQLVQSGAEVK...	5I16_B	IGHV1-69	other	5I16	1.9	hapten	False	True	2.333	2.333	2.333	2.333	2.333	1	False
+EVQLVQSGTEVK...	6W7Y_A	IGHV5-51	other	7LOP	2.246	protein/peptide	True	False	1.984	1.973	1.995	1.984	1.951	15	True
+QVQLQQSGAEVK...	5Y9K_H	IGHV1-69	cluster 1	5Y9J	2.05	protein/peptide	True	False	1.856	1.856	1.856	1.856	1.89775	2	False
+QVQLEQSGAEVK...	6MEF_H	IGHV1-69	other	6UYD	1.897	protein/peptide	True	False	1.6635	1.554	1.773	1.6635	1.358	3	False
+QVQLVQSGAEVK...	5C2B_H1	IGHV1-69	cluster 1	5CBE	2.4	protein/peptide	True	False	1.6035	1.041	2.166	1.104	1.104	3	False
+EVQLVQSGAEVK...	7SJM_H	IGHV1-46	cluster 1	7SJP	2.1	protein/peptide	True	False	1.549	1.549	1.549	1.549	1.487	3	False

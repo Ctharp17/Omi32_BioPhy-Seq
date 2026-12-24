@@ -1,0 +1,73 @@
+analysis	chain	pair_or_sub	condition	estimate	ci_low	ci_high	n_donors	n_seqs	note
+drop_naive	HC	S55G	primary_all_sequences	4.211646783470413	2.5680284064884003	6.414736495959223	82	2633	germline-tier enrichment
+drop_naive	HC	S55G	primary_all_sequences	3.672752466543228	3.2837085534032804	4.059346957268537	89	22666	family-tier enrichment
+drop_naive	HC	Y58F	primary_all_sequences	4.112354282406849	2.945790696909274	5.247750348490006	82	2633	germline-tier enrichment
+drop_naive	HC	Y58F	primary_all_sequences	4.834230693834017	4.328900845120532	5.3362210917495885	91	29973	family-tier enrichment
+drop_naive	LC	V28I	primary_all_sequences	4.898225665627585	3.777508121292099	5.711727471954514	28	4177	germline-tier enrichment
+drop_naive	LC	V28I	primary_all_sequences	4.898225665627585	3.795204660804941	5.749580876873607	28	4177	family-tier enrichment
+drop_naive	LC	Y32F	primary_all_sequences	2.719944077948755	2.1182944645660244	3.1372967302580705	28	4177	germline-tier enrichment
+drop_naive	LC	Y32F	primary_all_sequences	2.9020232077371193	2.3456235257697293	3.2899051959279837	31	6328	family-tier enrichment
+drop_naive	HC	51-55	primary_all_sequences	0.702607406732964	0.662288381816351	0.741638629079173	91	37884	targeting_adjusted_coupling log(obs/exp)
+drop_naive	HC	51-58	primary_all_sequences	0.8225182548409588	0.7799632009738977	0.8654088737957624	91	37884	targeting_adjusted_coupling log(obs/exp)
+drop_naive	HC	55-58	primary_all_sequences	1.6154540025023751	1.5909055323847394	1.6403254392232895	91	37884	targeting_adjusted_coupling log(obs/exp)
+drop_naive	LC	28-32	primary_all_sequences	1.8829649682212064	1.7714213818987743	1.9917985659631456	37	8712	targeting_adjusted_coupling log(obs/exp)
+drop_naive	HC	S55G	drop_naive_n_mut_ge_1	4.211646783470413	2.6079695906976954	6.309270336728292	81	2176	germline-tier enrichment
+drop_naive	HC	S55G	drop_naive_n_mut_ge_1	3.672752466543228	3.263779599345348	4.055673397268844	89	20536	family-tier enrichment
+drop_naive	HC	Y58F	drop_naive_n_mut_ge_1	4.112354282406849	3.040027605773259	5.294899455061928	81	2176	germline-tier enrichment
+drop_naive	HC	Y58F	drop_naive_n_mut_ge_1	4.834230693834018	4.325553907861181	5.335951704356973	91	27306	family-tier enrichment
+drop_naive	LC	V28I	drop_naive_n_mut_ge_1	4.898225665627585	3.7042008342400754	5.742243051542711	27	3122	germline-tier enrichment
+drop_naive	LC	V28I	drop_naive_n_mut_ge_1	4.898225665627585	3.8015989370206538	5.747221616900528	27	3122	family-tier enrichment
+drop_naive	LC	Y32F	drop_naive_n_mut_ge_1	2.719944077948755	2.1444953565479508	3.1713753771246584	27	3122	germline-tier enrichment
+drop_naive	LC	Y32F	drop_naive_n_mut_ge_1	2.902023207737119	2.3545854865363336	3.267194791768373	29	4536	family-tier enrichment
+drop_naive	HC	51-55	drop_naive_n_mut_ge_1	0.701880164589501	0.6621267902089762	0.74072479412273	91	34691	targeting_adjusted_coupling log(obs/exp)
+drop_naive	HC	51-58	drop_naive_n_mut_ge_1	0.8218336202475758	0.7795906429056731	0.8637930815061693	91	34691	targeting_adjusted_coupling log(obs/exp)
+drop_naive	HC	55-58	drop_naive_n_mut_ge_1	1.6151969856778838	1.5902739371601924	1.638253074662063	91	34691	targeting_adjusted_coupling log(obs/exp)
+drop_naive	LC	28-32	drop_naive_n_mut_ge_1	1.8764281735751989	1.7586580869086907	1.9835461815144244	36	6237	targeting_adjusted_coupling log(obs/exp)
+sorted_memory	HC	S55G	sorted_memory_asc_pb	1.2765536022553423	0.0	2.7548411275728246	2	186	germline-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	HC	S55G	sorted_memory_asc_pb	4.205362904213536	3.474708615305271	4.9892856039993045	3	1551	family-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	HC	Y58F	sorted_memory_asc_pb	6.328171199610008	3.582282591053935	9.322739561601477	2	186	germline-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	HC	Y58F	sorted_memory_asc_pb	5.298553692872562	4.61780035642141	6.004669208782716	3	2206	family-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	LC	V28I	sorted_memory_asc_pb	7.036864947941451	5.771232396301394	8.452488027686305	3	684	germline-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	LC	V28I	sorted_memory_asc_pb	7.036864947941451	5.748406957067842	8.406650785851316	3	684	family-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	LC	Y32F	sorted_memory_asc_pb	3.384459844815758	2.627788251726495	4.196964912889335	3	684	germline-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	LC	Y32F	sorted_memory_asc_pb	3.521261476678603	2.8274185070606683	4.246724839971115	3	1029	family-tier enrichment [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	HC	51-55	sorted_memory_asc_pb	0.744006815713947	0.6150131550648424	0.8627291244731613	3	2826	targeting_adjusted_coupling log(obs/exp) [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	HC	51-58	sorted_memory_asc_pb	0.8793273517198694	0.7410299555733787	0.9999795622026248	3	2826	targeting_adjusted_coupling log(obs/exp) [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	HC	55-58	sorted_memory_asc_pb	1.748558601080733	1.672810126924915	1.817395787198225	3	2826	targeting_adjusted_coupling log(obs/exp) [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+sorted_memory	LC	28-32	sorted_memory_asc_pb	2.061456309828318	1.795099204807779	2.2591745066921645	3	1375	targeting_adjusted_coupling log(obs/exp) [2 donors, <=2 studies, DESCRIPTIVE ONLY, clonotype-clustered, NOT replication]
+k_sensitivity	HC	S55G	k100_primary	4.211646783470413	2.54325224859156	6.324584809436443	82	2633	germline-tier enrichment
+k_sensitivity	HC	S55G	k100_primary	3.672752466543228	3.2974448798129092	4.070405189297203	89	22666	family-tier enrichment
+k_sensitivity	HC	Y58F	k100_primary	4.112354282406849	3.0646443313437333	5.187645419428457	82	2633	germline-tier enrichment
+k_sensitivity	HC	Y58F	k100_primary	4.834230693834017	4.311753836657731	5.363010600712618	91	29973	family-tier enrichment
+k_sensitivity	LC	V28I	k100_primary	4.898225665627585	3.674107501205126	5.766349709915312	28	4177	germline-tier enrichment
+k_sensitivity	LC	V28I	k100_primary	4.898225665627585	3.736938565464143	5.755489227094612	28	4177	family-tier enrichment
+k_sensitivity	LC	Y32F	k100_primary	2.719944077948755	2.143575961795357	3.1307319392132	28	4177	germline-tier enrichment
+k_sensitivity	LC	Y32F	k100_primary	2.9020232077371193	2.32945696104532	3.270780717721689	31	6328	family-tier enrichment
+k_sensitivity	HC	51-55	k100_primary	0.702607406732964	0.6637430908098823	0.741961059411633	91	37884	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	51-58	k100_primary	0.8225182548409588	0.7797538181800143	0.8634952941970571	91	37884	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	55-58	k100_primary	1.6154540025023751	1.58953633322013	1.639236471736828	91	37884	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	LC	28-32	k100_primary	1.8829649682212064	1.7736490808935714	1.9870852658943776	37	8712	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	S55G	k50_downward	4.175590730300207	2.287510724246703	6.4352179040505355	81	1431	germline-tier enrichment
+k_sensitivity	HC	S55G	k50_downward	3.668111293081566	3.2589598967272373	4.116938255897985	89	12163	family-tier enrichment
+k_sensitivity	HC	Y58F	k50_downward	4.139873633846651	2.779766917968621	5.626464007681236	81	1431	germline-tier enrichment
+k_sensitivity	HC	Y58F	k50_downward	4.78891728216776	4.237689974015683	5.305379975091626	91	16147	family-tier enrichment
+k_sensitivity	LC	V28I	k50_downward	4.797443522137136	3.794588598500284	5.457816952167368	28	2149	germline-tier enrichment
+k_sensitivity	LC	V28I	k50_downward	4.797443522137136	3.8164212444156145	5.452727826938408	28	2149	family-tier enrichment
+k_sensitivity	LC	Y32F	k50_downward	2.970269029343044	2.320826932527685	3.4105440759447765	28	2149	germline-tier enrichment
+k_sensitivity	LC	Y32F	k50_downward	3.113865181033299	2.403683264046289	3.5399693358520468	31	3263	family-tier enrichment
+k_sensitivity	HC	51-55	k50_downward	0.7022350531035375	0.6512188346903779	0.7535422219973105	91	20384	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	51-58	k50_downward	0.8229258391447866	0.7650347274609085	0.8782199795167472	91	20384	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	55-58	k50_downward	1.6134003356765358	1.5812446846674584	1.6460129085856876	91	20384	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	LC	28-32	k50_downward	1.8016362526569345	1.637850444906468	1.942087761923884	37	4499	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	S55G	k300_upward	4.1576672040522205	2.8480027669867916	5.9383755063859605	83	7294	germline-tier enrichment
+k_sensitivity	HC	S55G	k300_upward	3.861868641999715	3.4620410604175285	4.256027866215178	89	63513	family-tier enrichment
+k_sensitivity	HC	Y58F	k300_upward	4.886211701562795	3.8436184029639646	5.996534281627119	83	7294	germline-tier enrichment
+k_sensitivity	HC	Y58F	k300_upward	5.0536282761748925	4.56371282385312	5.554114982161537	91	84292	family-tier enrichment
+k_sensitivity	LC	V28I	k300_upward	5.362701705504734	4.602924758496039	5.8813898220010055	30	12391	germline-tier enrichment
+k_sensitivity	LC	V28I	k300_upward	5.362701705504734	4.616632416070893	5.872381506495907	30	12391	family-tier enrichment
+k_sensitivity	LC	Y32F	k300_upward	2.616836157692512	2.040488814140395	2.9971779852810347	30	12391	germline-tier enrichment
+k_sensitivity	LC	Y32F	k300_upward	2.764043786149789	2.12101931492626	3.1545105377385996	31	18579	family-tier enrichment
+k_sensitivity	HC	51-55	k300_upward	0.7254389651711707	0.700292064521152	0.7511299317523027	91	106740	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	51-58	k300_upward	0.7965417962310823	0.7687432758806895	0.8249719781712066	91	106740	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	HC	55-58	k300_upward	1.6227801324836422	1.607033289140186	1.639417303889066	91	106740	targeting_adjusted_coupling log(obs/exp)
+k_sensitivity	LC	28-32	k300_upward	1.9207397250994824	1.8504550415566992	1.9860386623490363	37	25399	targeting_adjusted_coupling log(obs/exp)

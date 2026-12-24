@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ManifestData>
+ <Version>1.0</Version>
+ <RunID>08FC3BD1-D5B1-4ED2-A5DF-2EF7580F7E6F</RunID>
+ <WritingSW>OctetBLIDiscovery.exe 13.0.3.26</WritingSW>
+ <MethodFile>260828_ExpMethod.fmf</MethodFile>
+ <SettingsFile></SettingsFile>
+ <DataFile>260828_001.frd</DataFile>
+ <DataFile>260828_002.frd</DataFile>
+</ManifestData>

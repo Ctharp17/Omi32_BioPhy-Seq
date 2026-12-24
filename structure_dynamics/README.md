@@ -1,0 +1,27 @@
+# structure_dynamics
+
+Structural dynamics of the HCDR2 loop from two sources: AlphaFold3 many-seed models of the Omi-32 constructs (`af3/`) and Q-score analysis of the cryo-EM maps (`qfactor/`). The drawings of the two figure panels that use these results are in `Figures/` (Supplementary Figure 15 and Figure 5e); each notebook's header cell states its inputs and outputs.
+
+| folder | contents |
+|---|---|
+| `af3/` | `11OL`, `11OO`, `11OR`, `11OU` experimental structures (`.cif`) and per-structure folders `11OL/`, `11OO/`, `11OR/`, `11OU/` (`structures/`: 100 best-per-seed AF3 models, `scores.csv`, `af_input/`), `TERMS_OF_USE.md`, `af3_multichain_rmsd_alignment.ipynb`, `results/<pdb>_rmsd_results.csv` (one row per seed), `results/baseline_rmsd.csv` (bound-against-unbound experimental RMSDs) |
+| `qfactor/` | per-construct folders (`germline`, `omi32`, `I51Y`, `I51Y-S56G-Y59F`: models and Q-score tables of the raw and sharpened maps), `analyze_loop_flexibility_raw_sharp_pub_11.ipynb`, `results/` (`loop_vs_framework_stats_all_maps.csv`, `raw/`, `sharp/` per-residue tables) |
+
+## 1. What the analysis asks
+
+Is the germline HCDR2 rigid and the Omi-32 HCDR2 flexible, and do the AlphaFold3 predictions place the loop where the experimental structures do? For `af3/`: how far are 100 independent AF3 seeds from the experimental Fab (whole Fab, LCDR1, HCDR2) in the unbound and bound states of the germline and of Omi-32, and how does that compare with the experimental bound-against-unbound difference? For `qfactor/`: is the per-residue Q-score of the HCDR2 loop more variable across the cryo-EM structures of germline, I51Y, I51Y-S56G-Y59F and Omi-32 than that of the framework?
+
+## 2. Methods
+
+**AlphaFold3 seeds** (`af3/af3_multichain_rmsd_alignment.ipynb`). Each experimental structure has many AF3 seeds (100), each reduced to its best-ranked model. For each structure the notebook matches the heavy and light chains of the model to the experimental chains, builds the residue correspondence by sequence alignment, superimposes each seed on the experiment in one joint fit over the pooled atoms of both chains (all-atom fit with outlier rejection, PyMOL-`align` equivalent), and reports per seed the joint RMSD (`H+L`) and the RMSD of named sub-regions (`LCDR1`, `HCDR2`) after that alignment. With `RECOMPUTE = False` (default) it loads the shipped per-seed tables instead of realigning; with `RECOMPUTE = True` it realigns the seed models in the repository (`<ID>/structures/`: the best-ranked of the 5 samples per seed by AF3 `ranking_score`; per-seed scores in `<ID>/scores.csv`; AF3 inputs in `<ID>/af_input/`). The models are from a local AlphaFold 3 run (August 2026) with the standard MSA and template search, 100 seeds x 5 samples; 11OU and 11OR were predicted as heavy + light chain, 11OO and 11OL as heavy + light chain + BA.4 RBD. The outputs are subject to the AlphaFold 3 Output Terms of Use (`af3/TERMS_OF_USE.md`). `results/baseline_rmsd.csv` holds the RMSD between the bound and unbound experimental structures of the same antibody (the expectation lines of the violins). Drawn by `Figures/S_Figure_15/S_Figure_15.ipynb`.
+
+**Q-score analysis** (`qfactor/analyze_loop_flexibility_raw_sharp_pub_11.ipynb`). The Q-score (Pintilie et al.) is a per-atom map-model fit metric used here as a resolution-dependent proxy of local order: well-ordered atoms score near 1, flexible or disordered atoms near 0. Because the expected Q-score depends strongly on map resolution, Q-scores from maps of different resolution are corrected with the published linear resolution-against-expected-Q fit (Pintilie et al. 2020) before they are compared; the per-residue deficit is the observed minus the resolution-expected Q-score. The per-residue standard deviation across the structures is then compared between loop residues and framework residues in two ways: a Mann-Whitney U test (are cross-structure SDs higher in the loop?) and a residue-resampling permutation test (how unusual is the loop's mean SD against random draws of framework residues of the same size?). Raw and sharpened maps are analysed in parallel. Drawn (raw maps) by `Figures/Figure_5-S_Figure_11-S_Figure_16/Figure_5e.ipynb`. The cryo-EM maps are not in this repository: they are at EMDB (accessions in `structure_dynamics/structures.tsv`: germline 11OU / EMD-75893, Omi-32 11OR / EMD-75892, I51Y 40PU / EMD-90360, I51Y-S56G-Y59F 40PW / EMD-90362); `bash envs/fetch_data.sh emdb`. In each EMDB entry the primary map is the sharpened map and the additional map the unsharpened one; Figure 5e uses the unsharpened maps, the sharpened ones are the sensitivity check. The Q-score tables themselves are shipped, so the notebook needs the maps only to recompute them.
+
+**Environment.** `tharp2026-p4` (`envs/environment.yml`).
+
+## 3. Sensitivity checks
+
+- Raw against sharpened maps: both are analysed and tabulated in `qfactor/results/raw/` and `results/sharp/`; `loop_vs_framework_stats_all_maps.csv` lists the tests for all map versions.
+- Resolution correction on or off: an option of the Q-score notebook (see its header).
+- AF3: the spread over 100 seeds is itself the check on seed dependence; a joint heavy + light alignment is used rather than a single-chain alignment.
+- Reproducibility of the AF3 tables on rerun: with `RECOMPUTE = True` the notebook realigns the best-per-seed models shipped in `af3/<ID>/structures/` and reproduces the shipped per-seed tables exactly; by default it reads the shipped tables.

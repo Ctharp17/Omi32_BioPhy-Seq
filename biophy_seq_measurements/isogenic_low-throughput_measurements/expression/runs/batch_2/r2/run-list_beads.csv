@@ -1,0 +1,16 @@
+bead_no,ul_ab,receptor_ct,antibody,voltage
+blank,,0,miltenyi_myc-fitc,lp-volt
+1,,6642,miltenyi_myc-fitc,lp-volt
+2,,33712,miltenyi_myc-fitc,lp-volt
+3,,85879,miltenyi_myc-fitc,lp-volt
+4,,224465,miltenyi_myc-fitc,lp-volt
+blank,,0,miltenyi_myc-fitc,med-volt
+1,,6642,miltenyi_myc-fitc,med-volt
+2,,33712,miltenyi_myc-fitc,med-volt
+3,,85879,miltenyi_myc-fitc,med-volt
+4,,224465,miltenyi_myc-fitc,med-volt
+blank,,0,miltenyi_myc-fitc,high-volt
+1,,6642,miltenyi_myc-fitc,high-volt
+2,,33712,miltenyi_myc-fitc,high-volt
+3,,85879,miltenyi_myc-fitc,high-volt
+4,,224465,miltenyi_myc-fitc,high-volt

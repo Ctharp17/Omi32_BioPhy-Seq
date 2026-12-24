@@ -1,0 +1,133 @@
+dataset	chain	focal_type	focal_id	tier	confuser_excluded	estimator	estimand	region	n_terminal_flag	estimate	ci_low	ci_high	flag	n_antibodies	n_donors	n_clonotypes
+wu	HC	position	1	germline	False	pooled	marginal	FR1	True	8.46606048128553	5.606809951837477	12.12808414275904		255	72.0	223.0
+wu	HC	position	1	family	True	pooled	marginal	FR1	True	4.385974792055841	3.191688539331334	5.466859413662684		3747	161.0	2862.0
+wu	HC	position	31	germline	False	pooled	marginal	CDR-H1	False	3.684002932353166	3.180025203372212	4.199674603266227		255	72.0	223.0
+wu	HC	position	31	family	True	pooled	marginal	CDR-H1	False	2.7417726476618682	2.53530282813224	2.939658285899198		3747	161.0	2862.0
+wu	HC	position	51	germline	False	pooled	marginal	CDR-H2	False	0.31185072486300885	0.13490429465087755	0.5377741732138188		255	72.0	223.0
+wu	HC	position	51	family	True	pooled	marginal	CDR-H2	False	0.5051445850379692	0.41936774042599545	0.6164660666813777		3747	161.0	2862.0
+wu	HC	position	55	germline	False	pooled	marginal	CDR-H2	False	1.4670423916817699	1.099843558970205	1.886774660816633		255	72.0	223.0
+wu	HC	position	55	family	True	pooled	marginal	CDR-H2	False	1.841672388327969	1.6569366689106844	2.0112542519600907		3747	161.0	2862.0
+wu	HC	position	58	germline	False	pooled	marginal	CDR-H2	False	2.9316081148200936	2.1322085350080413	3.924833371332329		255	72.0	223.0
+wu	HC	position	58	family	True	pooled	marginal	CDR-H2	False	2.8085316391235113	2.452935370740994	3.2832255486375366		3747	161.0	2862.0
+wu	HC	position	84	germline	False	pooled	marginal	FR3	False	1.021153279429036	0.6577531256373156	1.4343545775079851		255	72.0	223.0
+wu	HC	position	84	family	True	pooled	marginal	FR3	False	1.1702598047677397	1.0647345195520692	1.28158198647469		3747	161.0	2862.0
+wu	LC	position	1	germline	False	pooled	marginal	FR1	True	1.6654990199024349	0.9071603049793716	2.6860801155035166		522	96.0	366.0
+wu	LC	position	1	family	True	pooled	marginal	FR1	True	1.8519891324742948	1.1307215143403246	2.6842574515247257		1124	127.0	836.0
+wu	LC	position	3	germline	False	pooled	marginal	FR1	True	2.05081530772897	0.9342117486263015	3.4396022159412403		522	96.0	366.0
+wu	LC	position	3	family	True	pooled	marginal	FR1	True	2.7142342401611756	1.0710793069339182	4.241963432833174		1124	127.0	836.0
+wu	LC	position	4	germline	False	pooled	marginal	FR1	True	6.625015885985449	3.9174232686937005	10.235972590178948		522	96.0	366.0
+wu	LC	position	4	family	True	pooled	marginal	FR1	True	5.749023749661132	3.5572576677032455	8.228376777352628		1124	127.0	836.0
+wu	LC	position	28	germline	False	pooled	marginal	CDR-L1	False	2.926389870640381	2.2217251833697866	3.738715584859992		522	96.0	366.0
+wu	LC	position	28	family	True	pooled	marginal	CDR-L1	False	2.5716045644680747	2.04386783237983	3.213113189940067		1124	127.0	836.0
+wu	LC	position	32	germline	False	pooled	marginal	CDR-L1	False	1.3807317933193017	0.9628962435097758	1.7758434303230803		522	96.0	366.0
+wu	LC	position	32	family	True	pooled	marginal	CDR-L1	False	2.0165554282303386	1.5672190398113521	2.5206699216278143		1124	127.0	836.0
+wu	HC	substitution	Q1E	germline	False	pooled	marginal	FR1	True	71.49063520218654	46.48451490875617	102.68322359713603	n_terminal	255	72.0	223.0
+wu	HC	substitution	Q1E	family	True	pooled	marginal	FR1	True	74.22436663868939	56.41622169799007	91.23583815153904	n_terminal	1544	127.0	1245.0
+wu	HC	substitution	S31N	germline	False	pooled	marginal	CDR-H1	False	8.438589348877214	5.429949932437691	11.805362472012678		255	72.0	223.0
+wu	HC	substitution	S31N	family	True	pooled	marginal	CDR-H1	False	4.512427043827485	3.926314869277774	5.152491126134509		3416	158.0	2601.0
+wu	HC	substitution	I51Y	germline	False	pooled	marginal	CDR-H2	False				inaccessible	0		
+wu	HC	substitution	I51Y	family	True	pooled	marginal	CDR-H2	False				inaccessible	0		
+wu	HC	substitution	S55G	germline	False	pooled	marginal	CDR-H2	False	2.199240112018368	0.42916356523571786	4.830486616281131		255	72.0	223.0
+wu	HC	substitution	S55G	family	True	pooled	marginal	CDR-H2	False	3.5739963721941828	2.6071773746727707	4.804422625343608		2093	135.0	1681.0
+wu	HC	substitution	Y58F	germline	False	pooled	marginal	CDR-H2	False	4.996814830390797	2.106172762644453	8.305374712642713		255	72.0	223.0
+wu	HC	substitution	Y58F	family	True	pooled	marginal	CDR-H2	False	13.534092889752856	10.573585539067066	17.296443209605656		3432	159.0	2609.0
+wu	HC	substitution	A84V	germline	False	pooled	marginal	FR3	False	1.561343726513921	0.8537855593241693	2.4365664060366417		255	72.0	223.0
+wu	HC	substitution	A84V	family	True	pooled	marginal	FR3	False	1.8372375463272959	1.5567727588606326	2.135244431629427		3475	159.0	2645.0
+wu	LC	substitution	E1A	germline	False	pooled	marginal	FR1	True	0.0	0.0	0.0	n_terminal	522	96.0	366.0
+wu	LC	substitution	E1A	family	True	pooled	marginal	FR1	True	0.32384209091737487	0.0	1.2089162047401758	n_terminal	1119	126.0	832.0
+wu	LC	substitution	V3R	germline	False	pooled	marginal	FR1	True				inaccessible	0		
+wu	LC	substitution	V3R	family	True	pooled	marginal	FR1	True				inaccessible	0		
+wu	LC	substitution	L4M	germline	False	pooled	marginal	FR1	True	48.33723541886265	27.62785236162766	75.27480748331124	n_terminal	522	96.0	366.0
+wu	LC	substitution	L4M	family	True	pooled	marginal	FR1	True	51.89168931159532	32.44793250026972	82.81706374560113	n_terminal	829	114.0	621.0
+wu	LC	substitution	V28I	germline	False	pooled	marginal	CDR-L1	False	5.456097634840636	3.488144061928442	7.379738721407801		522	96.0	366.0
+wu	LC	substitution	V28I	family	True	pooled	marginal	CDR-L1	False	5.299572563629054	3.44981750101732	7.097042521913299		534	96.0	377.0
+wu	LC	substitution	Y32F	germline	False	pooled	marginal	CDR-L1	False	2.5421665410698306	1.2544268976830144	4.1829672649741685		522	96.0	366.0
+wu	LC	substitution	Y32F	family	True	pooled	marginal	CDR-L1	False	4.735797176965013	3.0016916789756345	6.9181264418326975		829	114.0	621.0
+oas_switched	HC	position	1	germline	False	glmm	marginal	FR1	True	0.04167363033753312	0.018999713136215176	0.09140619403348092		2633	82.0	1910.0
+oas_switched	HC	position	1	family	True	glmm	marginal	FR1	True	0.008057458031708953	0.007140591228618918	0.009092052444137457		35204	91.0	25050.0
+oas_switched	HC	position	31	germline	False	glmm	marginal	CDR-H1	False	2.870916932034151	2.7205011189418595	3.029649197073727		2633	82.0	1910.0
+oas_switched	HC	position	31	family	True	glmm	marginal	CDR-H1	False	2.6775764581735633	2.6775764565026567	2.67757645984447		35204	91.0	25050.0
+oas_switched	HC	position	51	germline	False	glmm	marginal	CDR-H2	False	0.5563946969172011	0.49757250070490044	0.6221707556567448		2633	82.0	1910.0
+oas_switched	HC	position	51	family	True	glmm	marginal	CDR-H2	False	0.6660667971335124	0.6660648896161633	0.6660687046563244		35204	91.0	25050.0
+oas_switched	HC	position	55	germline	False	glmm	marginal	CDR-H2	False	1.5522595104469536	1.4561136434582418	1.6547538020799515		2633	82.0	1910.0
+oas_switched	HC	position	55	family	True	glmm	marginal	CDR-H2	False	2.0700750603549007	2.070075060354742	2.0700750603550593		35204	91.0	25050.0
+oas_switched	HC	position	58	germline	False	glmm	marginal	CDR-H2	False	2.111259094437375	1.9454562535183264	2.2911925959698967		2633	82.0	1910.0
+oas_switched	HC	position	58	family	True	glmm	marginal	CDR-H2	False	2.247214079950341	2.247214079950311	2.2472140799503713		35204	91.0	25050.0
+oas_switched	HC	position	84	germline	False	glmm	marginal	FR3	False	1.7637746727170125	1.6327556894044168	1.905307154221446		2633	82.0	1910.0
+oas_switched	HC	position	84	family	True	glmm	marginal	FR3	False	1.5690176050305722	1.569017605030572	1.5690176050305726		35204	91.0	25050.0
+oas_switched	LC	position	1	germline	False	glmm	marginal	FR1	True	0.7311904179411148	0.6395322566313929	0.835985084012818		4177	28.0	2954.0
+oas_switched	LC	position	1	family	True	glmm	marginal	FR1	True	0.737403038068437	0.6703993566348125	0.8111034641830147		8864	37.0	6065.0
+oas_switched	LC	position	3	germline	False	glmm	marginal	FR1	True	0.8508086423712022	0.690775645990765	1.0479167152676456		4177	28.0	2954.0
+oas_switched	LC	position	3	family	True	glmm	marginal	FR1	True	1.1655591258140456	1.0299615227679901	1.319008570453583		8864	37.0	6065.0
+oas_switched	LC	position	4	germline	False	glmm	marginal	FR1	True	0.3073900359242963	0.20540035403352477	0.46002176885302765		4177	28.0	2954.0
+oas_switched	LC	position	4	family	True	glmm	marginal	FR1	True	0.8913532817972061	0.7689868908576458	1.0331914398235542		8864	37.0	6065.0
+oas_switched	LC	position	28	germline	False	glmm	marginal	CDR-L1	False	2.4791450729517646	2.4520540318538724	2.5065354241375393		4177	28.0	2954.0
+oas_switched	LC	position	28	family	True	glmm	marginal	CDR-L1	False	3.2671751614693676	3.0694569120233015	3.4776293792917574		8864	37.0	6065.0
+oas_switched	LC	position	32	germline	False	glmm	marginal	CDR-L1	False	1.8545960229416605	1.7498306609759116	1.9656338667609923		4177	28.0	2954.0
+oas_switched	LC	position	32	family	True	glmm	marginal	CDR-L1	False	2.1592744515719584	2.0865135931448964	2.2345726251339113		8864	37.0	6065.0
+oas_switched	HC	substitution	Q1E	germline	False	glmm	marginal	FR1	True	0.30170443334313674	0.13323757535732947	0.6831823894631981	n_terminal	2633	82.0	1910.0
+oas_switched	HC	substitution	Q1E	family	True	glmm	marginal	FR1	True	0.1055345837155359	0.058312148770296515	0.19099876432069987	n_terminal	10311	87.0	7543.0
+oas_switched	HC	substitution	S31N	germline	False	glmm	marginal	CDR-H1	False	4.253881490912102	3.858885910850719	4.6893088204142535		2633	82.0	1910.0
+oas_switched	HC	substitution	S31N	family	True	glmm	marginal	CDR-H1	False	3.922661447699782	3.922661446602547	3.9226614487970166		31470	91.0	22113.0
+oas_switched	HC	substitution	I51Y	germline	False	glmm	marginal	CDR-H2	False				inaccessible	0		
+oas_switched	HC	substitution	I51Y	family	True	glmm	marginal	CDR-H2	False				inaccessible	0		
+oas_switched	HC	substitution	S55G	germline	False	glmm	marginal	CDR-H2	False	3.5070987923226657	2.909832690569766	4.2269584704894925		2633	82.0	1910.0
+oas_switched	HC	substitution	S55G	family	True	glmm	marginal	CDR-H2	False	3.6169623197443626	3.262240836713212	4.010254630872495		22666	89.0	15860.0
+oas_switched	HC	substitution	Y58F	germline	False	glmm	marginal	CDR-H2	False	4.154097414521912	3.498416117055423	4.932668028028139		2633	82.0	1910.0
+oas_switched	HC	substitution	Y58F	family	True	glmm	marginal	CDR-H2	False	4.4863839518010815	4.486383165375371	4.4863847382269295		29540	91.0	21091.0
+oas_switched	HC	substitution	A84V	germline	False	glmm	marginal	FR3	False	3.4741112690634393	3.1492034188467644	3.832540329914097		2633	82.0	1910.0
+oas_switched	HC	substitution	A84V	family	True	glmm	marginal	FR3	False	2.659290469887732	2.614618251057724	2.7047259386240654		32784	91.0	23240.0
+oas_switched	LC	substitution	E1A	germline	False	glmm	marginal	FR1	True	0.6649291650433352	0.3726226418717043	1.1865376518838988	n_terminal	4177	28.0	2954.0
+oas_switched	LC	substitution	E1A	family	True	glmm	marginal	FR1	True	0.7308580025250444	0.4917213727607288	1.086292867149414	n_terminal	8864	37.0	6065.0
+oas_switched	LC	substitution	V3R	germline	False	glmm	marginal	FR1	True				inaccessible	0		
+oas_switched	LC	substitution	V3R	family	True	glmm	marginal	FR1	True				inaccessible	0		
+oas_switched	LC	substitution	L4M	germline	False	glmm	marginal	FR1	True	1.078061357333623	0.6019798095247503	1.930656596428969	n_terminal	4177	28.0	2954.0
+oas_switched	LC	substitution	L4M	family	True	glmm	marginal	FR1	True	1.4796403920229095	0.9557879022115521	2.2906082872987925	n_terminal	6328	31.0	4475.0
+oas_switched	LC	substitution	V28I	germline	False	glmm	marginal	CDR-L1	False	4.486904538930997	4.037750803162318	4.986021506258434		4177	28.0	2954.0
+oas_switched	LC	substitution	V28I	family	True	glmm	marginal	CDR-L1	False	4.520005158648041	4.020977406334671	5.080965290185082		4177	28.0	2954.0
+oas_switched	LC	substitution	Y32F	germline	False	glmm	marginal	CDR-L1	False	2.6162193404178185	2.317286205597765	2.953715264278552		4177	28.0	2954.0
+oas_switched	LC	substitution	Y32F	family	True	glmm	marginal	CDR-L1	False	2.7750561233865465	2.5028613625024625	3.076852998459913		6328	31.0	4475.0
+cao_main	HC	position	1	germline	False	glmm	marginal	FR1	True	0.194741096398776	0.043855962333170496	0.8647420466683827	no_donor	101		90.0
+cao_main	HC	position	1	family	True	glmm	marginal	FR1	True	0.19812322627248552	0.1189807720362898	0.3299088761724136	no_donor	1110		1034.0
+cao_main	HC	position	31	germline	False	glmm	marginal	CDR-H1	False	3.7695421562283475	3.0306885424876038	4.688521393201123	no_donor	101		90.0
+cao_main	HC	position	31	family	True	glmm	marginal	CDR-H1	False	2.6699628508730853	2.4707577804287637	2.885228848214029	no_donor	1110		1034.0
+cao_main	HC	position	51	germline	False	glmm	marginal	CDR-H2	False	0.2473326893874836	0.12184686726681769	0.5020519658145095	no_donor	101		90.0
+cao_main	HC	position	51	family	True	glmm	marginal	CDR-H2	False	0.4706322452709053	0.3907488203294255	0.566846779222519	no_donor	1110		1034.0
+cao_main	HC	position	55	germline	False	glmm	marginal	CDR-H2	False	1.6003813771497037	1.1616233084042096	2.2048632579920264	no_donor	101		90.0
+cao_main	HC	position	55	family	True	glmm	marginal	CDR-H2	False	1.7464340658842135	1.7383507745828515	1.7545549443050554	no_donor	1110		1034.0
+cao_main	HC	position	58	germline	False	glmm	marginal	CDR-H2	False	2.2702254392521586	1.6080510769762053	3.2050745270598897	no_donor	101		90.0
+cao_main	HC	position	58	family	True	glmm	marginal	CDR-H2	False	2.6756065113859773	2.433810138343344	2.941425089404866	no_donor	1110		1034.0
+cao_main	HC	position	84	germline	False	glmm	marginal	FR3	False	1.5167567817443715	1.049812881420405	2.1913916048114017	no_donor	101		90.0
+cao_main	HC	position	84	family	True	glmm	marginal	FR3	False	1.3766560956668974	1.2416662912957888	1.5263215398712608	no_donor	1110		1034.0
+cao_main	LC	position	1	germline	False	glmm	marginal	FR1	True	0.42546078639808627	0.2085522273991813	0.8679690599324121	no_donor	233		153.0
+cao_main	LC	position	1	family	True	glmm	marginal	FR1	True	0.4014012796626785	0.2357876431871661	0.6833394029344356	no_donor	467		322.0
+cao_main	LC	position	3	germline	False	glmm	marginal	FR1	True	0.17508542022083848	0.039698131721759775	0.7722001778009291	no_donor	233		153.0
+cao_main	LC	position	3	family	True	glmm	marginal	FR1	True	0.899611807873423	0.5027958028327776	1.609602547009427	no_donor	467		322.0
+cao_main	LC	position	4	germline	False	glmm	marginal	FR1	True	0.23628978757420133	0.05214995438333618	1.070621525408311	no_donor	233		153.0
+cao_main	LC	position	4	family	True	glmm	marginal	FR1	True	0.4795262716606131	0.22229100814766453	1.0344343081119092	no_donor	467		322.0
+cao_main	LC	position	28	germline	False	glmm	marginal	CDR-L1	False	4.026389727490593	3.176982144305365	5.102897498716166	no_donor	233		153.0
+cao_main	LC	position	28	family	True	glmm	marginal	CDR-L1	False	3.958144523124901	3.2209693613229184	4.864035111314728	no_donor	467		322.0
+cao_main	LC	position	32	germline	False	glmm	marginal	CDR-L1	False	2.252765754622244	1.7650082282960795	2.8753143831505166	no_donor	233		153.0
+cao_main	LC	position	32	family	True	glmm	marginal	CDR-L1	False	2.4246125314843243	2.0359158145752425	2.887519162503936	no_donor	467		322.0
+cao_main	HC	substitution	Q1E	germline	False	glmm	marginal	FR1	True	0.27462764671786616	0.024126712599936092	3.1260099787483213	n_terminal;no_donor	101		90.0
+cao_main	HC	substitution	Q1E	family	True	glmm	marginal	FR1	True	0.11714702030259326	0.013992116146386397	0.9807969160776592	n_terminal;no_donor	400		375.0
+cao_main	HC	substitution	S31N	germline	False	glmm	marginal	CDR-H1	False	6.648112127620248	4.588743403494863	9.631698915164867	no_donor	101		90.0
+cao_main	HC	substitution	S31N	family	True	glmm	marginal	CDR-H1	False	4.538224722363654	3.9450484303336757	5.220590822741984	no_donor	999		931.0
+cao_main	HC	substitution	I51Y	germline	False	glmm	marginal	CDR-H2	False				inaccessible	0		
+cao_main	HC	substitution	I51Y	family	True	glmm	marginal	CDR-H2	False				inaccessible	0		
+cao_main	HC	substitution	S55G	germline	False	glmm	marginal	CDR-H2	False	1.8627123627859177	0.6205966595392741	5.590905611788775	no_donor	101		90.0
+cao_main	HC	substitution	S55G	family	True	glmm	marginal	CDR-H2	False	3.711803838087977	2.724769191670767	5.056387078421343	no_donor	606		567.0
+cao_main	HC	substitution	Y58F	germline	False	glmm	marginal	CDR-H2	False	2.1561787687462406	0.823588370887543	5.644939932531985	no_donor	101		90.0
+cao_main	HC	substitution	Y58F	family	True	glmm	marginal	CDR-H2	False	12.767018865548751	11.21574257192454	14.532855909272948	no_donor	1007		941.0
+cao_main	HC	substitution	A84V	germline	False	glmm	marginal	FR3	False	3.2110223826390096	2.050432089971033	5.028532665012262	no_donor	101		90.0
+cao_main	HC	substitution	A84V	family	True	glmm	marginal	FR3	False	2.2274003341745	1.8747952739515628	2.64632214386991	no_donor	1017		951.0
+cao_main	LC	substitution	E1A	germline	False	glmm	marginal	FR1	True	0.21225950966287419	0.02073727231317523	2.1726145445705076	n_terminal;no_donor	233		153.0
+cao_main	LC	substitution	E1A	family	True	glmm	marginal	FR1	True	0.14202284266953288	0.01599128612745341	1.2613424385738892	n_terminal;no_donor	467		322.0
+cao_main	LC	substitution	V3R	germline	False	glmm	marginal	FR1	True				inaccessible	0		
+cao_main	LC	substitution	V3R	family	True	glmm	marginal	FR1	True				inaccessible	0		
+cao_main	LC	substitution	L4M	germline	False	glmm	marginal	FR1	True	0.2947237490258707	0.025086806122785518	3.4624610169474885	n_terminal;no_donor	233		153.0
+cao_main	LC	substitution	L4M	family	True	glmm	marginal	FR1	True	0.2467791642984351	0.022685830210770787	2.6844931556844656	n_terminal;no_donor	340		230.0
+cao_main	LC	substitution	V28I	germline	False	glmm	marginal	CDR-L1	False	8.319284713341268	6.1011734693756345	11.34380107188075	no_donor	233		153.0
+cao_main	LC	substitution	V28I	family	True	glmm	marginal	CDR-L1	False	8.209321618704227	6.020627508193043	11.193677294869065	no_donor	237		156.0
+cao_main	LC	substitution	Y32F	germline	False	glmm	marginal	CDR-L1	False	3.468441900073232	2.2392601002681034	5.3723500957942605	no_donor	233		153.0
+cao_main	LC	substitution	Y32F	family	True	glmm	marginal	CDR-L1	False	3.570501240453864	2.4663836029223636	5.1688955006744255	no_donor	340		230.0

@@ -1,0 +1,33 @@
+stratum	load_bin	n_mutations_range	condition	n	n_has_51	frac_51
+germline_IGHV3-33	(-0.001, 1.0]	0-1	neither	68	0	0.0
+germline_IGHV3-33	(-0.001, 1.0]	0-1	55_only	0	0	
+germline_IGHV3-33	(-0.001, 1.0]	0-1	58_only	3	0	0.0
+germline_IGHV3-33	(-0.001, 1.0]	0-1	both_55_58	0	0	
+germline_IGHV3-33	(1.0, 4.0]	2-4	neither	52	0	0.0
+germline_IGHV3-33	(1.0, 4.0]	2-4	55_only	7	0	0.0
+germline_IGHV3-33	(1.0, 4.0]	2-4	58_only	16	0	0.0
+germline_IGHV3-33	(1.0, 4.0]	2-4	both_55_58	1	0	0.0
+germline_IGHV3-33	(4.0, 6.0]	5-6	neither	33	4	0.12121212121212122
+germline_IGHV3-33	(4.0, 6.0]	5-6	55_only	3	0	0.0
+germline_IGHV3-33	(4.0, 6.0]	5-6	58_only	5	0	0.0
+germline_IGHV3-33	(4.0, 6.0]	5-6	both_55_58	4	0	0.0
+germline_IGHV3-33	(6.0, 28.0]	7-28	neither	19	2	0.10526315789473684
+germline_IGHV3-33	(6.0, 28.0]	7-28	55_only	18	2	0.1111111111111111
+germline_IGHV3-33	(6.0, 28.0]	7-28	58_only	14	2	0.14285714285714285
+germline_IGHV3-33	(6.0, 28.0]	7-28	both_55_58	12	2	0.16666666666666666
+family_IGHV3	(-0.001, 2.0]	0-2	neither	1194	13	0.010887772194304857
+family_IGHV3	(-0.001, 2.0]	0-2	55_only	40	1	0.025
+family_IGHV3	(-0.001, 2.0]	0-2	58_only	132	2	0.015151515151515152
+family_IGHV3	(-0.001, 2.0]	0-2	both_55_58	4	0	0.0
+family_IGHV3	(2.0, 4.0]	3-4	neither	562	32	0.05693950177935943
+family_IGHV3	(2.0, 4.0]	3-4	55_only	115	4	0.034782608695652174
+family_IGHV3	(2.0, 4.0]	3-4	58_only	188	25	0.13297872340425532
+family_IGHV3	(2.0, 4.0]	3-4	both_55_58	9	0	0.0
+family_IGHV3	(4.0, 7.0]	5-7	neither	420	41	0.09761904761904762
+family_IGHV3	(4.0, 7.0]	5-7	55_only	202	10	0.04950495049504951
+family_IGHV3	(4.0, 7.0]	5-7	58_only	196	19	0.09693877551020408
+family_IGHV3	(4.0, 7.0]	5-7	both_55_58	38	1	0.02631578947368421
+family_IGHV3	(7.0, 78.0]	8-78	neither	268	47	0.17537313432835822
+family_IGHV3	(7.0, 78.0]	8-78	55_only	280	28	0.1
+family_IGHV3	(7.0, 78.0]	8-78	58_only	163	24	0.147239263803681
+family_IGHV3	(7.0, 78.0]	8-78	both_55_58	203	48	0.23645320197044334

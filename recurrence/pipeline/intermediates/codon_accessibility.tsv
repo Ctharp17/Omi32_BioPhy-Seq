@@ -1,0 +1,14 @@
+chain	kabat_pos	seq_pos	region	germline_aa	mutant_aa	germline_codon	somatic_codon	n_nt_changes_observed	single_step_reachable	shortest_steps	intermediate_aas
+HC	1	1	framework	Q	E	CAG	GAA	2	True	1	
+HC	31	31	CDR-H1	S	N	AGC	AAC	1	True	1	
+HC	51	51	CDR-H2	I	Y	ATA	TAT	3	False	3	I->F,I->N,K->N,L->F
+HC	55	56	CDR-H2	S	G	AGT	GGT	1	True	1	
+HC	58	59	CDR-H2	Y	F	TAC	TTC	1	True	1	
+HC	84	88	framework	A	V	GCC	GTC	1	True	1	
+LC	1	1	framework	E	A	GAA	GCC	2	True	1	
+LC	3	3	framework	V	R	GTG	CGG	2	False	2	G,L,M
+LC	4	4	framework	L	M	TTG	ATG	1	True	1	
+LC	28	29	CDR-L1	V	I	GTT	ATT	1	True	1	
+LC	32	33	CDR-L1	Y	F	TAC	TTC	1	True	1	
+LC		94	outside V region	S	T	AGC	ACC	1	True	1	
+LC		107	outside V region	E	D	GAG	GAT	1	True	1	

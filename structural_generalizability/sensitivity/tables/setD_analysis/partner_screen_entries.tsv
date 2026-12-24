@@ -1,0 +1,486 @@
+entry	n_antibody_chains	nonantibody_polymer_chains	n_nonantibody_polymer	ligands_specific	n_ligand_residues_specific	additives_ions_attached	n_ions
+1AD9	4		0		0	SO4	0
+1AQK	2		0		0		0
+1B4J	2		0		0		0
+1D5B	4		0		0		1
+1DEE	8		0		0		0
+1DFB	2		0		0		0
+1DQL	2		0		0		0
+1FGV	2		0		0		0
+1FVC	4		0		0		0
+1FVD	4		0		0		0
+1FVE	4		0		0		0
+1HKL	2		0		0		0
+1HZH	4		0	BMA,FUC,GAL,MAN,NAG	18		0
+1IGM	2		0		0		0
+1JPT	2		0		0		0
+1JV5	2		0		0		0
+1L7I	2		0		0	SO4	0
+1MIM	2		0		0		0
+1OPG	2		0		0		0
+1RHH	4		0		0		0
+1RZ7	2		0		0	GOL	0
+1RZ8	4		0		0		0
+1RZI	16		0		0		0
+1T04	4		0		0		0
+1T3F	2		0		0		0
+1UWE	6		0		0		0
+1VGE	2		0		0		0
+1WT5	4		0		0		0
+1ZA6	8		0		0		0
+2A9M	2		0		0		0
+2D7T	2		0		0		0
+2FB4	2		0		0		0
+2FGW	2		0		0		0
+2FJF	24		0		0		0
+2G75	4		0		0		0
+2HFF	4		0		0		0
+2IG2	2		0		0		0
+2RCS	2		0		0		0
+2VXV	2		0	CXS	1	GOL	0
+2VYR	8	A(protein,86):MDM4 PROTEIN;B(protein,86):MDM4 PROTEIN;C(protein,86):MDM4 PROTEIN;D(protein,86):MDM4 PROTEIN	4		0	SO4	0
+31VY	2		0		0	EDO,NAG	0
+31XJ	3		0		0	TRS	5
+31YN	3		0		0	TRS	3
+37II	2		0	NAG	1	NAG	0
+3AUV	6		0		0		0
+3B9V	4		0		0		0
+3BDY	2	V(protein,95):Vascular endothelial growth factor A	1		0	GOL	0
+3CFJ	8		0		0	GOL,SO4	0
+3CFK	16		0	B3P	2	GOL	23
+3D69	4		0		0		0
+3DGG	4		0		0		6
+3DIF	4		0		0		0
+3EO9	2		0		0		0
+3EYO	4		0		0		0
+3EYQ	2		0		0		0
+3F12	4		0		0		0
+3FZU	4		0		0		0
+3G6A	4		0		0		0
+3GIZ	2		0		0		3
+3GJE	4		0		0		0
+3HI5	2		0		0		0
+3HMW	2		0		0		2
+3JUY	6		0		0		0
+3KYM	16		0		0		0
+3LMJ	2		0		0	MPD	0
+3LRS	8		0		0	NAG	0
+3MLT	8	C(protein,14):HIV-1 gp120 third variable region (V3) c;P(protein,14):HIV-1 gp120 third variable region (V3) c	2		0		0
+3MME	6		0	BMA,NAG	3	NAG	0
+3MUG	12		0	NAG	2	NAG	0
+3N9G	2		0		0		0
+3NFS	2		0		0		0
+3O11	4		0		0		0
+3PIQ	12		0		0		0
+3Q6F	12		0		0	PEG	0
+3QEG	2		0		0		0
+3RPI	4		0		0	NAG	0
+3TNN	8		0		0	GOL,SO4	14
+3U0W	2		0		0		0
+3U46	4		0		0		0
+3U4B	2		0		0		0
+3U6R	4		0		0	SO4	0
+3UPC	10		0		0	1PE,PEG,PG4,PGE	0
+3W9D	4		0		0		0
+3ZHD	2		0		0	SO4	0
+4BUH	2		0		0	EDO,PEG	0
+4D9L	8		0		0		0
+4DN3	2		0		0		0
+4EOW	2		0		0		0
+4ERS	2	A(protein,96):Glucagon receptor	1	NAG	2		0
+4EVN	16		0		0		0
+4F57	2		0		0	GOL	0
+4F58	8		0		0	SO4	0
+4FNL	4		0		0	TRS	0
+4FQH	4		0		0	EDO,NO3	0
+4FQL	2		0		0		0
+4FZE	2		0		0		0
+4GW4	4		0		0	NAG	0
+4GXV	4		0		0		0
+4HFW	4		0		0	SO4	0
+4HH9	4		0		0		0
+4HIE	2		0		0		0
+4HK0	4		0		0		0
+4HK3	2		0		0		0
+4HKB	12		0		0		0
+4HQQ	2		0		0		0
+4IMK	4		0		0	GOL,SO4	1
+4IML	4		0		0	GOL	0
+4JDV	4		0	144	2	1PE,GOL,SO4	0
+4JFX	4	P(protein,8):Phosphopeptide	1		0	PG4	0
+4JFY	4		0		0	PG4	0
+4JHA	2		0		0		0
+4JZN	6	K(protein,12):Envelope glycoprotein E2	1		0	SO4	0
+4K7P	4		0		0		0
+4K8R	4	A(protein,92):Proprotein convertase subtilisin/kexin t;B(protein,492):Proprotein convertase subtilisin/kexin t	2		0		0
+4KQ3	2		0		0	EDO,GOL,MES	0
+4KV5	4	A(protein,112):Transforming growth factor beta-1 propro;B(protein,112):Transforming growth factor beta-1 propro;C(protein,112):Transforming growth factor beta-1 propro;D(protein,112):Transforming growth factor beta-1 propro	4		0		0
+4KY1	2		0		0		0
+4LLU	4		0		0	ACT,SO4	0
+4LLV	8		0		0	GOL,SO4	0
+4LLY	4		0		0	GOL	1
+4LRI	4		0		0		0
+4LRN	2		0		0		0
+4M6M	2		0		0	GOL,MLA,PEG	0
+4M6N	2		0		0	FMT	0
+4NHG	12	J(protein,207):Hepatitis B virus receptor binding prote;N(protein,206):Hepatitis B virus receptor binding prote;O(protein,207):Hepatitis B virus receptor binding prote;P(protein,206):Hepatitis B virus receptor binding prote;X(protein,207):Hepatitis B virus receptor binding prote;Y(protein,206):Hepatitis B virus receptor binding prote	6		0		0
+4NM4	4		0		0	PEG	0
+4NRX	6	C(protein,13):Envelope glycoprotein gp41;P(protein,14):Envelope glycoprotein gp41	2		0		0
+4NRY	4		0		0		0
+4NUG	2		0		0	P6G	0
+4NUJ	2		0		0		0
+4NWU	2		0		0		0
+4NYL	8		0		0		0
+4NZT	2	M(protein,375):Protein M TD	1		0		0
+4O5L	2		0		0	PO4	0
+4OCR	2		0		0		0
+4OCS	2		0		0		0
+4OCW	2		0		0		0
+4OD1	2		0		0		0
+4OD3	2		0		0	MES	2
+4ODH	2		0		0		0
+4ORG	8		0		0		0
+4PY7	4		0		0		0
+4RIR	4		0		0		0
+4RQQ	6		0		0		0
+4TOY	2		0		0		0
+4UB0	2		0		0		0
+4UOK	2		0		0		0
+4UOM	2		0		0		0
+4UT7	2		0		0		0
+4WUK	2		0	NHE	2		0
+4X4X	4		0		0		0
+4XBP	8		0		0	GOL	0
+4XCC	2		0		0	GOL	0
+4XCE	6		0		0		0
+4XCN	12		0	44E,UNL	8	GOL,PO4	0
+4XCY	12		0	44G,UNL	7	GOL	0
+4YAQ	4		0	FUC,NAG	4	MES,NAG,PO4	0
+4YGV	4		0		0	GOL	0
+4YHL	2		0		0		0
+4YHN	4		0		0		0
+4YHP	8	P(protein,11):H3K9me3 peptide;Q(protein,11):H3K9me3 peptide	2		0		0
+4ZD3	2		0		0		0
+4ZYK	4		0		0	ACT,EDO,SO4	0
+5AWN	2		0		0		0
+5BK5	8		0		0	GOL	0
+5BQ7	2		0		0	PEG	0
+5BVJ	8		0		0		0
+5C2B	1		0		0		3
+5CD3	8		0		0		0
+5CGY	4		0		0		0
+5CHN	4		0		0		0
+5CIP	4		0		0		0
+5DK3	4		0	BMA,FRU,FUC,GLC,MAN,NAG	18	NAG,SO4	0
+5DR5	2		0		0		0
+5ESA	2		0		0		0
+5EZJ	2		0	BMA,FUC,NAG	3	NAG	0
+5F7E	2		0		0		0
+5F89	4		0		0		0
+5FCS	2		0		0	SO4	0
+5GRV	2		0		0		0
+5GRW	2		0		0		0
+5GRX	2		0		0		0
+5GRY	2		0		0		0
+5GRZ	2		0		0		0
+5GS1	18		0		0		0
+5GZR	4	A(protein,504):structural protein E;B(protein,504):structural protein E;C(protein,504):structural protein E;D(protein,75):strutural protein M;E(protein,75):strutural protein M;F(protein,75):strutural protein M	6		0		0
+5I16	4		0		0	GOL,MES	0
+5I17	4		0		0	SO4	0
+5I19	2		0		0		0
+5I1A	4		0		0	ACT,GOL,SO4	0
+5I1D	4		0		0	SO4	0
+5I1J	2		0		0	GOL	0
+5I1L	4		0		0	GOL	0
+5IBT	2		0		0	GOL	0
+5IBU	4		0		0		0
+5IFH	2		0		0		0
+5IHZ	8		0		0		0
+5IT2	2		0		0		0
+5JO4	4		0		0	SO4	0
+5JOF	8		0		0	SO4	0
+5JQD	4		0		0		0
+5N2K	16		0		0	EDO	0
+5N4J	2		0		0		0
+5OD8	2		0		0		0
+5ODB	2		0		0	GOL,SO4	0
+5TDN	4		0		0	GOL	0
+5TDO	4		0		0	GOL	0
+5TDP	4		0		0	GOL	0
+5TF1	2		0		0		0
+5TGB	4		0		0		0
+5TPL	2		0		0		0
+5TQA	4		0		0		0
+5U0R	2		0		0	SO4	0
+5U0U	4		0		0		0
+5U15	4		0		0		0
+5U3D	3	E(protein,63):Protein L	1	MRY	1		0
+5U4R	4		0		0		0
+5UIX	2		0		0		0
+5UR8	2		0		0		0
+5UXQ	4		0		0		0
+5UY3	4		0		0		0
+5V7R	2		0		0		0
+5VKK	4		0		0		0
+5VR9	4		0		0		0
+5VSH	8		0		0	SO4	0
+5VZ1	4		0		0		2
+5W1G	2		0		0		0
+5WCA	2		0		0		0
+5WHJ	2		0		0		0
+5WL2	4		0		0		0
+5WUV	2		0		0		0
+5XAJ	8		0		0		0
+5XJ3	8	C(protein,115):Cytotoxic T-lymphocyte protein 4;F(protein,115):Cytotoxic T-lymphocyte protein 4;I(protein,115):Cytotoxic T-lymphocyte protein 4;L(protein,115):Cytotoxic T-lymphocyte protein 4	4		0		0
+5XJ4	2	A(protein,206):Programmed cell death 1 ligand 1	1		0		0
+5XRQ	4		0		0		0
+5Y2K	8		0		0		0
+5Y2M	4	A(protein,319):Hemagglutinin;B(protein,319):Hemagglutinin;C(protein,319):Hemagglutinin;D(protein,172):Hemagglutinin;E(protein,172):Hemagglutinin;F(protein,172):Hemagglutinin	6	NAG	6		0
+5Y9K	2		0		0		0
+6AL4	6		0		0		0
+6AMJ	4		0		0	PEG	1
+6AMM	2		0		0		0
+6AND	2		0		0	GOL	0
+6ANI	4		0		0	GOL	0
+6ANP	4		0		0		0
+6APC	2		0		0	SO4	0
+6AZX	4		0		0		0
+6B6Z	4		0		0		3
+6BHZ	4		0		0	EDO	0
+6BI0	4		0		0	EDO	0
+6BI2	4		0	BTN	2	EDO	0
+6BJZ	2		0		0		0
+6BTJ	4		0		0		0
+6CW2	2	C(protein,115):Transcriptional adapter 2;D(protein,241):Histone acetyltransferase GCN5	2		0		2
+6D11	4	E(protein,19):NANP5	1		0		0
+6DCV	4		0		0	GOL	0
+6DL8	4		0		0		0
+6DLA	2		0		0	SO4	0
+6DLB	2		0		0	SO4	0
+6DSI	1		0		0		0
+6DWC	4		0		0	ACT,GOL	0
+6DWI	16		0	HD4	4	FLC,GOL	6
+6E65	2		0		0		0
+6EA5	6	A(protein,162):Envelope glycoprotein;B(protein,104):Glycoprotein;C(protein,158):Envelope glycoprotein;D(protein,104):Glycoprotein;E(protein,155):Envelope glycoprotein;F(protein,103):Glycoprotein	6	BMA,MAN,NAG	13		0
+6EA7	6	A(protein,163):Envelope glycoprotein;B(protein,106):Envelope glycoprotein;C(protein,159):Envelope glycoprotein;D(protein,104):Envelope glycoprotein;E(protein,156):Envelope glycoprotein;F(protein,103):Envelope glycoprotein	6	BMA,FUC,GAL,MAN,NAG	28		0
+6EHV	1		0		0		0
+6EHW	1		0		0		0
+6EHX	1		0		0		0
+6EHY	2		0		0		0
+6ELE	4		0		0	EDO	1
+6ELJ	4		0		0		0
+6ELL	4		0		0		0
+6EMJ	4		0		0		1
+6FFJ	4		0		0		0
+6FG1	4		0		0	GOL	0
+6FG2	8		0	NAG	1	NAG	0
+6FOE	4		0		0		0
+6GC2	2		0		0		0
+6GHG	4		0		0	P6G	6
+6J9O	2		0		0		0
+6KR0	4		0		0		0
+6LUN	4		0		0		0
+6MEE	4		0		0		0
+6MEF	2		0		0		0
+6MEG	2		0		0		0
+6MFJ	4		0		0	NAG	0
+6MH2	4		0		0		0
+6MNF	4		0	BMA,MAN	8		0
+6MY4	4		0		0	EDO	0
+6MY5	4		0		0	EDO	0
+6N32	4		0		0	SO4	0
+6NB8	2		0		0		0
+6NOU	1		0		0	GOL	0
+6NOV	4		0		0	12P	0
+6O41	9		0		0	GOL	0
+6OC7	3		0		0		0
+6OED	6		0		0		0
+6OKQ	6		0		0		0
+6P9I	4		0		0		0
+6P9J	4		0	TAM	1		0
+6PE9	10	G(protein,121):Tumor necrosis factor receptor superfami;I(protein,97):Tumor necrosis factor receptor superfami;J(protein,81):Tumor necrosis factor receptor superfami;U(protein,119):Tumor necrosis factor receptor superfami;V(protein,78):Tumor necrosis factor receptor superfami	5		0	SO4	0
+6PHG	2		0		0	GOL	0
+6PZG	2		0		0		0
+6PZH	4		0		0		0
+6QB9	2		0		0	TLA	0
+6QBC	2		0		0		0
+6QF6	4		0		0		0
+6QF9	2		0		0		0
+6RCO	4		0		0	ACT,GOL	0
+6RCS	2		0		0	ACT,SO4	0
+6RLM	16		0		0		4
+6TKB	4		0		0		0
+6TKC	2		0		0		0
+6TKD	2		0		0		0
+6TKE	2		0		0		0
+6TKF	2		0		0		0
+6U8C	4	A(protein,57):Protein G;B(protein,58):Protein G	2		0		0
+6UTE	10	S(protein,98):Envelope domain III	1		0	GOL	0
+6VI2	4		0		0		0
+6W4W	2		0		0		0
+6W51	8	A(protein,268):MHC class I antigen;B(protein,99):Beta-2-microglobulin;C(protein,9):Cellular tumor antigen p53 peptide;D(protein,274):MHC class I antigen;E(protein,100):Beta-2-microglobulin;F(protein,9):Cellular tumor antigen p53 peptide;G(protein,272):MHC class I antigen;H(protein,100):Beta-2-microglobulin;I(protein,9):Cellular tumor antigen p53 peptide;J(protein,275):MHC class I antigen;K(protein,99):Beta-2-microglobulin;L(protein,9):Cellular tumor antigen p53 peptide	12		0	PO4	0
+6W5A	2		0		0		0
+6W5D	4		0		0		0
+6W73	2		0		0		2
+6W7Y	4		0		0		0
+6WGB	4		0		0		0
+6WGJ	8		0		0		0
+6WGK	8		0		0		0
+6WLA	6		0		0	GOL	0
+6WOR	2		0		0		0
+6WOS	2		0		0		0
+6WS6	6		0	JEF	1		0
+6WYR	4		0	BMA,NAG	3	EDO,NAG	0
+6XRJ	8		0		0		0
+6XUL	12		0		0		0
+6ZTD	2		0		0		0
+7BM5	12		0		0		0
+7DF1	12		0		0		0
+7DUN	2		0		0		0
+7JKM	3		0		0		0
+7JXD	4		0		0		0
+7JXE	2		0		0		0
+7K8P	2		0		0		0
+7K8Q	2		0		0	GOL	0
+7KBP	4		0		0	GOL	0
+7KFG	2		0		0	PEG	0
+7KZC	4		0		0		2
+7L79	4		0		0		9
+7LSB	2		0		0		0
+7LSI	4		0		0		0
+7LUD	4		0		0	SO4	0
+7LYW	6		0		0		0
+7M1C	2		0		0		0
+7N04	2		0	GLC	1		0
+7N3E	2		0		0		0
+7N3F	2		0		0		0
+7N6P	4		0		0		0
+7NC0	2		0		0		0
+7NFA	4		0		0		0
+7RE9	4		0		0	PEG	0
+7RPT	8		0		0		0
+7RQP	2		0		0		0
+7S8G	4		0		0		0
+7SEN	2		0		0		0
+7SJM	2		0		0	GOL,SO4	0
+7SN1	2		0		0		0
+7T97	8		0		0		0
+7T98	4		0		0		0
+7T99	8		0		0	PO4	0
+7TQG	2		0		0		0
+7U04	2		0		0	GOL	0
+7U0B	2		0		0		0
+7U0C	6		0		0		0
+7UCE	2		0	NAG	1	NAG	0
+7UGM	2		0		0		0
+7UI1	4	A(protein,308):Gametocyte surface protein P230;B(protein,308):Gametocyte surface protein P230;C(protein,308):Gametocyte surface protein P230;D(protein,308):Gametocyte surface protein P230	4		0	SO4	0
+7VEN	2		0		0		0
+7VMZ	2		0		0		0
+7WC0	4		0		0		0
+7WS1	8	A(protein,1041):Spike glycoprotein;B(protein,1038):Spike glycoprotein;C(protein,1039):Spike glycoprotein	3	NAG	66		0
+7WS7	4	B(protein,205):Spike protein S1	1	NAG	2		0
+7WVI	4		0		0		0
+7XQ8	4	A(protein,139):B-cell antigen receptor complex-associat;B(protein,140):B-cell antigen receptor complex-associat	2	NAG	8	NAG	0
+7YD3	8		0		0	EDO,PEG	1
+7ZFF	2		0		0	GOL	0
+7ZOR	4		0		0		0
+8AWL	2		0		0	CIT	0
+8C67	8		0		0		0
+8DKF	4		0		0		0
+8DXS	6	A(protein,1021):Spike glycoprotein;B(protein,1047):Spike glycoprotein;C(protein,1033):Spike glycoprotein	3	NAG	44		0
+8DY0	2		0		0		0
+8DY2	4		0		0	SO4	0
+8DY4	1		0		0		0
+8EK6	2		0		0		0
+8EKH	2		0		0		0
+8F2V	6		0		0	MES	0
+8FAB	4		0		0		0
+8G1B	4		0		0		0
+8G1C	4		0		0		0
+8G2O	2		0		0	NAG	0
+8GDO	2		0		0		0
+8GSI	3		0		0		0
+8GV0	8		0		0		0
+8GV4	4		0		0		0
+8H3B	2		0		0	GOL	0
+8H3C	5	F(protein,10):Matrix protein 2;G(protein,10):Matrix protein 2	2		0		0
+8IA6	2		0		0	GOL,PEG	0
+8JBJ	4		0		0		0
+8JEP	4		0		0		0
+8JSB	4		0		0		0
+8OJS	4		0		0	EDO,PO4	0
+8P2E	8		0		0		0
+8PUK	2		0		0	SO4	0
+8PUL	4		0		0	GOL	0
+8R3W	2		0		0		0
+8RY2	4		0		0		0
+8SHV	2		0		0	EPE	0
+8T6I	3		0		0	GOL	0
+8T7F	12		0		0	EPE,SO4	0
+8T7I	2		0		0	EDO	11
+8T7R	24	0(protein,9):peptide;1(protein,9):peptide;2(protein,9):peptide;3(protein,9):peptide;4(protein,9):peptide;5(protein,9):peptide;6(protein,9):peptide;7(protein,9):peptide;8(protein,9):peptide;C(protein,274):MHC class I antigen (Fragment);D(protein,99):Beta-2-microglobulin;G(protein,274):MHC class I antigen (Fragment);H(protein,99):Beta-2-microglobulin;K(protein,274):MHC class I antigen (Fragment);L(protein,99):Beta-2-microglobulin;O(protein,274):MHC class I antigen (Fragment);P(protein,99):Beta-2-microglobulin;S(protein,274):MHC class I antigen (Fragment);T(protein,99):Beta-2-microglobulin;W(protein,274):MHC class I antigen (Fragment);X(protein,99):Beta-2-microglobulin;a(protein,182):MHC class I antigen (Fragment);b(protein,99):Beta-2-microglobulin;e(protein,182):MHC class I antigen (Fragment);f(protein,99):Beta-2-microglobulin;i(protein,182):MHC class I antigen (Fragment)	26		0		0
+8TFE	4		0		0	EDO,FLC	0
+8TGV	8	A(protein,218):envelope glycoprotein E2;D(protein,174):envelope glycoprotein E2;G(protein,170):envelope glycoprotein E2	3	BMA,NAG	10		0
+8TI4	2		0		0	GOL	0
+8TJF	4		0		0		0
+8TJT	8		0		0		0
+8TZY	4	C(protein,168):envelope glycoprotein E2	1		0		0
+8U70	12		0		0		0
+8UKI	2		0		0		0
+8ULH	2		0		0		0
+8VFU	2		0		0		0
+8VK2	4		0		0		0
+8VLT	2		0	MAN	1		0
+8VU1	2		0		0		0
+8VU4	4		0		0	EDO,PEG	22
+8VUA	2		0		0		0
+8VUC	4		0		0	EDO,SO4	4
+8VVO	4	I(protein,202):Erythropoietin receptor	1		0		2
+8W70	2		0		0		0
+8XJ0	8		0		0		0
+8Z95	4		0		0	IPA,PEU	0
+9D7U	1		0		0		0
+9D7V	1		0		0	SPD	0
+9D7W	1		0	YHL	1		0
+9D7X	1		0		0	SPM	0
+9DQ5	6	C(protein,108):Cytotoxic T-lymphocyte protein 4;D(protein,110):Cytotoxic T-lymphocyte protein 4	2		0		0
+9DS2	6	A(protein,328):Hemagglutinin HA1 chai;B(protein,175):Hemagglutinin HA2 chain;C(protein,328):Hemagglutinin HA1 chai;D(protein,175):Hemagglutinin HA2 chain;E(protein,326):Hemagglutinin HA1 chai;F(protein,175):Hemagglutinin HA2 chain	6	BMA,NAG	12		0
+9DS3	4		0		0		0
+9DSC	4		0		0		0
+9ECX	4		0		0	GOL,SO4	0
+9FQO	2		0	BTB	1		0
+9FXF	1		0	12H	1	PO4	0
+9GFF	2		0	FUC,NAG	2	NAG	0
+9GFG	8		0	NAG	2	GOL,NAG	0
+9GFH	8		0	FUC,NAG	2	CIT,NAG	0
+9HXO	4	A(protein,71):Alpha-cobratoxin;B(protein,71):Alpha-cobratoxin	2		0	GOL,SO4,TRS	2
+9I3X	4		0		0	EDO,FMT,IMD	0
+9I45	2		0		0	EDO,SO4	0
+9I4B	4		0		0	GOL	0
+9I4E	4		0		0	EDO	0
+9IA4	2		0		0		0
+9M5D	4		0		0		0
+9MJ6	4		0		0		0
+9MJC	4		0		0		0
+9MJD	8		0		0		0
+9MJI	4		0		0		0
+9MK4	4		0		0		0
+9MSN	4	E(protein,86):Protein OPG161;F(protein,86):Protein OPG161;J(protein,86):Protein OPG161;K(protein,83):Protein OPG161	4		0		0
+9MZ9	2		0		0		0
+9NOA	4		0		0		0
+9NQ3	4		0		0		0
+9PU2	2		0		0		0
+9PUK	4		0		0		0
+9PZI	6	G(protein,122):Heat-labile enterotoxin B chain;H(protein,126):Heat-labile enterotoxin B chain;I(protein,123):Heat-labile enterotoxin B chain	3		0		0
+9Q0P	2		0		0	GOL	0
+9QR9	4		0		0		0
+9R6H	2		0		0	PG4	0
+9ULN	3		0		0		0
+9V5N	4		0		0	GOL,PEG,PO4	0
+9VXL	2	A(protein,229):ADP-ribosyl cyclase/cyclic ADP-ribose hy	1		0		0
+9XL8	3		0		0		0
+9YJS	2		0		0		0
+9YK6	2		0		0		0
+9Z1G	8	N(protein,197):NJ spike protein S1;O(protein,196):NJ spike protein S1;Z(protein,195):NJ spike protein S1	3	BMA,MAN,NAG	18	EDO,SO4	0
+9Z5G	4	C(protein,59):Protein OPG190;D(protein,59):Protein OPG190	2		0	GOL	0
+9Z5H	4	X(protein,10):Protein OPG190	1	NHE	1		0

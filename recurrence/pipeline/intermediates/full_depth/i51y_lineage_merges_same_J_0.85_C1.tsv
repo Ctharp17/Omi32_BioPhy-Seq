@@ -1,0 +1,3 @@
+n_I51Y_clones_in_lineage	lineage	clone_id	donor_id	v_allele	j_gene	cdr3_aa	cdr3_len	germline_aa	n_mutations	scope_germline	scope_family	in_s5f_product_observed	in_empirical_observed
+2	406641	Kim_2020:Subject-A|HC|IGHV4-4|IGHJ3|14|c22	Kim_2020:Subject-A	IGHV4-4*07	IGHJ3	AIITHYMGVSVFDI	14	I	7.0	False	False	True	True
+2	406641	Kim_2020:Subject-A|HC|IGHV4-4|IGHJ3|14|c25	Kim_2020:Subject-A	IGHV4-4*07	IGHJ3	ATVTHYMGVSVFDI	14	I	11.0	False	False	True	True

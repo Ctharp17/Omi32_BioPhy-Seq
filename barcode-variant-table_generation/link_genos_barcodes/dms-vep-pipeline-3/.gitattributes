@@ -1,7 +1,5 @@
-*.ipynb filter=nbstripout
-*.zpln filter=nbstripout
+# Upstream dms-vep-pipeline-3 attributes, neutralized for the Omi32 release (Phase 6):
+# the original `filter=nbstripout` lines (would strip stored notebook outputs on commit) and the four
+# `filter=lfs` lines for test_example/sequencing_data/*.fastq.gz (paths that are not in this repository;
+# a broken LFS setup would write pointers) were removed.
 *.ipynb diff=ipynb
-test_example/sequencing_data/211105_demultiplex.bc1001_BAK8A_OA--bc1001_BAK8A_OA.hifi_reads.fastq.gz filter=lfs diff=lfs merge=lfs -text
-test_example/sequencing_data/211105_demultiplex.bc1003_BAK8A_OA--bc1003_BAK8A_OA.hifi_reads.fastq.gz filter=lfs diff=lfs merge=lfs -text
-test_example/sequencing_data/220120_demultiplex.bc1001_BAK8A_OA--bc1001_BAK8A_OA.hifi_reads.fastq.gz filter=lfs diff=lfs merge=lfs -text
-test_example/sequencing_data/220120_demultiplex.bc1003_BAK8A_OA--bc1003_BAK8A_OA.hifi_reads.fastq.gz filter=lfs diff=lfs merge=lfs -text

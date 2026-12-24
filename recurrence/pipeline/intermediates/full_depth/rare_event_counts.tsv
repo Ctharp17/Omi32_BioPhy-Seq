@@ -1,0 +1,41 @@
+dataset	substitution	chain	scope	rare_in_scope	n_clones_event	n_donors_event	donors
+cao	A84V	HC	germline	True	17	1	cao
+cao	A84V	HC	family	False	17	1	cao
+cao	A84V	HC	broad	False	17	1	cao
+cao	S31N	HC	germline	True	23	1	cao
+cao	S31N	HC	family	False	23	1	cao
+cao	S31N	HC	broad	False	23	1	cao
+cao	S55G	HC	germline	True	2	1	cao
+cao	S55G	HC	family	True	30	1	cao
+cao	S55G	HC	broad	True	38	1	cao
+cao	V28I	LC	germline	True	16	1	cao
+cao	V28I	LC	family	True	40	1	cao
+cao	V28I	LC	broad	True	46	1	cao
+cao	Y32F	LC	germline	True	10	1	cao
+cao	Y32F	LC	family	True	18	1	cao
+cao	Y32F	LC	broad	False	18	1	cao
+cao	Y58F	HC	germline	True	4	1	cao
+cao	Y58F	HC	family	False	4	1	cao
+cao	Y58F	HC	broad	False	4	1	cao
+oas	I51Y	HC	germline	True	5	4	Bernardes_2020:Patient-004;Galson_2020:Patient-13;Jaffe_2022:Donor-1;Kim_2020:Subject-A
+oas	I51Y	HC	family	False	211	50	
+oas	I51Y	HC	broad	False	1594	74	
+wu	A84V	HC	germline	True	12	11	
+wu	A84V	HC	family	False	12	11	
+wu	A84V	HC	broad	False	12	11	
+wu	I51Y	HC	broad	True	1	1	IML3564
+wu	S31N	HC	germline	True	43	25	
+wu	S31N	HC	family	False	43	25	
+wu	S31N	HC	broad	False	43	25	
+wu	S55G	HC	germline	True	3	3	IML3549;Turner-22;Wang-C004
+wu	S55G	HC	family	False	3	3	IML3549;Turner-22;Wang-C004
+wu	S55G	HC	broad	False	3	3	IML3549;Turner-22;Wang-C004
+wu	V28I	LC	germline	True	21	17	
+wu	V28I	LC	family	False	21	17	
+wu	V28I	LC	broad	False	21	17	
+wu	Y32F	LC	germline	True	13	10	
+wu	Y32F	LC	family	True	40	25	
+wu	Y32F	LC	broad	False	40	25	
+wu	Y58F	HC	germline	True	9	7	Crowe_mix;IML3548;IML3550;Li_SARS2_26;Veesler_S2X;Wang-MOD11;Wang-MOD3
+wu	Y58F	HC	family	False	9	7	Crowe_mix;IML3548;IML3550;Li_SARS2_26;Veesler_S2X;Wang-MOD11;Wang-MOD3
+wu	Y58F	HC	broad	False	9	7	Crowe_mix;IML3548;IML3550;Li_SARS2_26;Veesler_S2X;Wang-MOD11;Wang-MOD3

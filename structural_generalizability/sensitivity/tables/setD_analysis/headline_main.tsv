@@ -1,0 +1,9 @@
+layer	set	n_distinct_VH	<=1.5A germline_unbound	<=1.5A I51Y_unbound	<=1.5A triple_unbound	<=1.5A Omi32_unbound	<=1.5A germline_BA4	<=1.5A Omi32_BA4	closest to 11OL	frame 11OU: <=1.5A of 11OL
+main	B	9	8	0	0	0	0	0	7RQP IGHV3-30-5 2.25 A	0
+main	A	47	45	0	0	0	0	0	7RQP IGHV3-30-5 2.25 A	0
+main	C	169	124	4	0	0	3	0	8G2O IGHV3-23 1.71 A	0
+main	D	367	125	4	0	0	3	0	6MEF IGHV1-69 1.65 A	0
+sensitivity (i)+(ii)	B	9	8	0	0	0	0	0	7RQP IGHV3-30-5 2.25 A	0
+sensitivity (i)+(ii)	A	50	48	0	0	0	0	0	7RQP IGHV3-30-5 2.25 A	0
+sensitivity (i)+(ii)	C	177	129	4	0	0	3	0	8G2O IGHV3-23 1.71 A	0
+sensitivity (i)+(ii)	D	379	130	4	0	0	3	0	6MEF IGHV1-69 1.65 A	0
